@@ -1,0 +1,1 @@
+The following devices are produced by Tuya and succesfully flashed with Tasmota:
