@@ -2,13 +2,15 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 
 ## Sockets/Multi-sockets
 
-|Vendor|Area|Device Name|Device ID|GPIOs|Notes|2nd MCU|Flash mode/size
+|Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
-|Maxico|EU|Wifi Smart Socket|W-DE004|--|--|N|?|
-|BlitzWolf|EU|Smart Socket|BW-SHP2|--|Device profile already included in Tasmota|N|?|
-|Lingan SWA1| EU | QIO 1 MByte | GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button |
-|Gosund SP111| EU | DOUT 1 MByte | works with Tasmota profile `#45 (BlitzWolf SHP2)`
-|Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|DOUT/1MB|
+|BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|?
+|Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
+|Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
+|Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
+|Maxico|EU|Wifi Smart Socket|W-DE004|?|--|N|?|
+|Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|?|--|?|1M DOUT
+|
 
 ## Battery-powered Sensors
 
