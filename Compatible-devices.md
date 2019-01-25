@@ -10,10 +10,14 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
 |Maxico|EU|Wifi Smart Socket|W-DE004|?|--|N|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
-|
+
+
+##Lights
+|Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
+|Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
 
 ## Battery-powered Sensors
 
-|Vendor|Area|Device Name|Device ID|GPIOs|Notes|2nd MCU|Flash mode/size
-|---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
+|Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
+|---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
 |Luminea|EU|WLAN-PIR-Bewegungsmelder|XMD-101.app|--|STM32 as 2nd MCU|Y|?|
