@@ -12,8 +12,10 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
 
 
-##Lights
+## Lights
+
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
+|---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
 |Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
 
 ## Battery-powered Sensors
