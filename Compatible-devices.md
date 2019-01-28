@@ -12,7 +12,9 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Gosund|US|Smart Plug|WP3|?|?|?|?| 
 |Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
-|Maxico|EU|Wifi Smart Socket|W-DE004|?|--|N|?|
+|Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1
+GPIO13 = Led1i
+GPIO14 = Relay1|--|N|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
 
 
