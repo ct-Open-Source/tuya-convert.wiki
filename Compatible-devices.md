@@ -23,6 +23,7 @@ GPIO14 = Relay1|--|N|?|
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
 |Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
+|Globe|??|??|??|?|?|?|1M QIO
 
 ## Battery-powered Sensors
 
