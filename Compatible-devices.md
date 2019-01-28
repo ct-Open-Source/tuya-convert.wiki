@@ -5,6 +5,7 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
 |ablue|EU|Smart Plug|SP1|?|?|?|?|
+|Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|?
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
