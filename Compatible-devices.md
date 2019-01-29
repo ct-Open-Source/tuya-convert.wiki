@@ -19,7 +19,6 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|--|N|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
 
-
 ## Lights
 
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
@@ -27,6 +26,12 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Globe|??|??|??|?|?|?|1M QIO
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
 |Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
+
+## Switches/Dimmers
+
+|Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
+|---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
+|Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
 
 ## Battery-powered Sensors
 
