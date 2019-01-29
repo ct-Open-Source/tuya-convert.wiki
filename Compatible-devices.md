@@ -10,7 +10,7 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
 |Gosund|EU|Smart Plug|SP1|?|?|?|?| 
-|Gosund|US|Smart Plug|WP3|?|?|?|?|
+|Gosund|US|Smart Plug|WP3|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|?|?|?|
 |Gosund|US|Smart Plug|WP5|?|?|?|?|
 |Hama|EU|WLAN-/Smart Home Steckdose|176533|GPIO12 = Relay1, GPIO13 = Button1|-|?|?
 |Hyleton 313|UK|wifi smart plug|HLT-313|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
