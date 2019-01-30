@@ -43,3 +43,4 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
 |Luminea|EU|WLAN-PIR-Bewegungsmelder|XMD-101.app|--|STM32 as 2nd MCU|Y|?|
+|Luminea|EU|WLAN-Door/Window Sensor|NX-4470-675|--|?|?|?|
