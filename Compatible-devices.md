@@ -9,15 +9,17 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|?
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
-|Gosund|EU|Smart Plug|SP1|?|?|?|?| 
-|Gosund|US|Smart Plug|WP3|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|?|?|?|
-|Gosund|US|Smart Plug|WP5|?|?|?|?|
+|Gosund|EU|Smart Plug|SP1|?|-|?|?| 
+|Gosund|US|Smart Plug|WP3|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|-|?|?|
+|Gosund|US|Smart Plug|WP5|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|-|?|?|
 |Hama|EU|WLAN-/Smart Home Steckdose|176533|GPIO12 = Relay1, GPIO13 = Button1|-|?|?
 |Hyleton 313|UK|wifi smart plug|HLT-313|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
 |Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
+|Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|-|?|?|
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|--|N|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
+|Zhilde|EU|Smart-Power-Strip|ZLD-44EU-W|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|-|?|?|
 
 ## Lights
 
