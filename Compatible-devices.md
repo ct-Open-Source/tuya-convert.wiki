@@ -41,7 +41,7 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
 
-## Battery-powered Sensors
+## Battery-powered Sensors (**Note** Tasmota is not designed to run on battery powered devices. There is NO deep sleep)
 
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
