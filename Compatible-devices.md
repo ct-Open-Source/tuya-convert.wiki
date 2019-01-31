@@ -1,5 +1,5 @@
 The following devices are produced by Tuya and can be flashed with 3rd party firmware
-- Flashing Tasmota to a devices does not mean the will work with.
+- Flashing Tasmota onto a device DOES NOT GUARANTEE it will work with it.
 - Tasmota supported devices are listed in Tasmota [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki)
 
 ## Sockets/Multi-sockets
