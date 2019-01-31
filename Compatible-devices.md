@@ -35,7 +35,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Globe|??|??|??|?|?|?|1M QIO
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
 |Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
-|Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO5=PWM1 (warm White), GPIO13=??? (color leds)|have not identified control of individual color channels|-|?|1M QIO
+|Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO5=PWM1 (warm White), GPIO13=??? (color leds)|GPIO13 controls all 3 colors. I have not separated colors yet|-|?|1M QIO
 
 ## Switches/Dimmers
 
