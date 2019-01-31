@@ -1,4 +1,6 @@
-The following devices are produced by Tuya and successfully flashed with Tasmota:
+The following devices are produced by Tuya and successfully flashed with Tasmota
+Note this means NOT the will work with Tasmota (could?!)
+Tasmota supported devices are listed in Tasmota [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki)
 
 ## Sockets/Multi-sockets
 
