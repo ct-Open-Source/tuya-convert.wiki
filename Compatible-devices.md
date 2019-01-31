@@ -20,7 +20,7 @@ The following devices are produced by Tuya and successfully flashed with Tasmota
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|--|N|?|
 |Merkury|US|Outdoor Wifi Smart Plug|MI-OW101-101W|GPIO0 = Button1, GPIO5=LED1i, GPIO13=LED2, GPIO14=Relay1|Same As Geeni GN-OW101-101|?|1M QIOMoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
-|Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||1M QIO
+|Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
 |Unknown|EU|Wifi Smart Plug|BSD23|GPIO4 = Led1, GPIO12 = Relay1, GPIO13 = Button1|-|?|1M QIO|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
