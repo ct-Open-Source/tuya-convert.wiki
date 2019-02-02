@@ -10,7 +10,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|?
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
-|Geekbes|EU|Mini Smart Socket|YM-WS-1|GPIO14 = Relay1|Button is not working reliably|?|?|1M ???
+|Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
 |Gosund|EU|Smart Plug|SP1|?|-|?|?|
 |Gosund|US|Smart Plug|WP3|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|-|?|?|
