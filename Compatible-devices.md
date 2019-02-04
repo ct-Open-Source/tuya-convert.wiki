@@ -11,6 +11,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|?
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
+|Coosa|EU|WiFi Smart Socket|?|GPIO4: LED2, GPIO5: LED1i, GPIO12:Relais 1, GPIO13:Button 1|Tasmota Generic|?|1M DOUT|
 |Epicka|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
 |Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
@@ -20,6 +21,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |HoveBeaty|US|WiFi Smart Outlet|SM-PW701U|GPIO2=LED1i(bright blue), GPIO4=LED2i(dim blue), GPIO12=Relay1, GPIO13=Button1, Red LED tied to relay (no GPIO control)|Tasmota Generic|
 |Hama|EU|WLAN-/Smart Home Steckdose|176533|GPIO12 = Relay1, GPIO13 = Button1|-|?|?
 |Hyleton 313|UK|wifi smart plug|HLT-313|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
+|Hyleton 314|EU|wifi smart plug|HLT-314|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|LEDs do not show state of relais|?|1M QIO
 |Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
 |Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|-|?|?|
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
