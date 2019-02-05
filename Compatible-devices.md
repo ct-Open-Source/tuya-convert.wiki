@@ -36,6 +36,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |ZOOZEE (Wide Plug)|US|Smart Plug with monitoring|SA102|?|Teckin US preset works|?|1M DOUT|
 |[KING-LINK](https://www.amazon.com/gp/product/B0776T26Q3)|US|OutDoor Smart Plug|C128|GPIO04: Relay2, GPIO12: Relay1, GPIO14: Button1, GPIO15: Relay3, GPIO16: Led1i|Generic Config|?|1M QIO|
 |[Slitinto](https://www.amazon.de//dp/B07JGTGGXC)|EU|WiFi Smart Plug|NX-SP202|GPIO12: Relay1, GPIO15: Relay2, The rest: ? |Generic Config|?|?|
+|[Yeron](https://www.amazon.com/gp/product/B07DP12DQP/ref=oh_aui_search_asin_title)|US|Wifi Smart Plug with Power Monitoring|US101|GPIO03: Button1, GPI04: HLW812 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: LED1i, GPIO14: Relay1|Generic Module - Developer Branch Tasmota 02052019|
 
 ## Lights
 
