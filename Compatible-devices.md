@@ -42,6 +42,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |[Slitinto](https://www.amazon.de//dp/B07JGTGGXC)|EU|WiFi Smart Plug|NX-SP202|GPIO12: Relay1, GPIO15: Relay2, The rest: ? |Generic Config|?|?|
 |[Yeron](https://www.amazon.com/gp/product/B07DP12DQP)|US|Wifi Smart Plug with Power Monitoring|US101|GPIO03: Button1, GPI04: HLW812 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: LED1i, GPIO14: Relay1|Generic Module - Developer Branch Tasmota 02052019|?
 |[Slitinto](https://www.amazon.com/gp/product/B07F6X4KX3)|US|WiFi Dual Smart Plug with Power Monitoring|NX-SP201|GPIO0: Led1i, GPIO4: Button1, GPIO5: HLW8012 CF, GPIO12: Relay1, GPIO13: Button2, GPIO14: HLWBL CF1, GPIO15: Relay2, GPIO16 HLWBL SEL |Generic Module - Developer Branch Tasmota 02052019|?
+|[Pearl](https://www.pearl.de/a-NX4458-3103.shtml)|EU|Luminea Home Control WLAN Steckdose aussen|SF-550.avs|?|Luminea ZX2820 - Developer Branch 6.4.1.14 including power monitoring|?|?|
 
 
 
