@@ -34,6 +34,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO
 |TECKIN|EU|Smart Plug|SP21|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
+|TECKIN|EU|Smart Plug|SP23 (UK)|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|?|
 |Unknown|EU|Wifi Smart Plug|BSD23|GPIO4 = Led1, GPIO12 = Relay1, GPIO13 = Button1|-|?|1M QIO|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
 |Zhilde|EU|Smart-Power-Strip|ZLD-44EU-W|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|-|?|?|
@@ -43,6 +44,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |[Yeron](https://www.amazon.com/gp/product/B07DP12DQP)|US|Wifi Smart Plug with Power Monitoring|US101|GPIO03: Button1, GPI04: HLW812 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: LED1i, GPIO14: Relay1|Generic Module - Developer Branch Tasmota 02052019|?
 |[Slitinto](https://www.amazon.com/gp/product/B07F6X4KX3)|US|WiFi Dual Smart Plug with Power Monitoring|NX-SP201|GPIO0: Led1i, GPIO4: Button1, GPIO5: HLW8012 CF, GPIO12: Relay1, GPIO13: Button2, GPIO14: HLWBL CF1, GPIO15: Relay2, GPIO16 HLWBL SEL |Generic Module - Developer Branch Tasmota 02052019|?
 |[Pearl](https://www.pearl.de/a-NX4458-3103.shtml)|EU|Luminea Home Control WLAN Steckdose aussen|SF-550.avs|?|Luminea ZX2820 - Developer Branch 6.4.1.14 including power monitoring|?|?|
+
 
 
 
