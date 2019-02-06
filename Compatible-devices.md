@@ -57,6 +57,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
+|Costco/CE|CA|Smart Dimmer Switch|WF500D|Tuya Dimmer (54) GPIO13 - Tuya RX, GPIO15 - Tuya TX|-|?|?
 
 ## Battery-powered Sensors (**Note** Tasmota is not designed to run on battery powered devices. There is NO deep sleep)
 
