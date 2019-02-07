@@ -31,7 +31,8 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Merkury|US|Outdoor Wifi Smart Plug|MI-OW101-101W|GPIO0 = Button1, GPIO5=LED1i, GPIO13=LED2, GPIO14=Relay1|Same As Geeni GN-OW101-101|?|1M QIO
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
-|Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO
+|Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
+|TECKIN|CA|Smart Plug with Power Monitorng|SP20 |?|Tasmota 59 (Teckin US)|?|?|
 |TECKIN|EU|Smart Plug|SP21|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
 |TECKIN|EU|Smart Plug|SP23 (UK)|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|?|
