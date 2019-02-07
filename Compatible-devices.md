@@ -7,6 +7,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
 |ablue|EU|Smart Plug|SP1|?|?|?|?|
+|AISIRER|EU|Smart Plug|AWP07L|?||?|works with Tasmota profile #45 (Blitzwolf)|
 |Alfawise|EU|Smart Plug|PE1004T|GPIO4: LED2, GPIO5: LED1i, GPIO12: Relay1, GPIO13:Button1|Works with Tasmota Generic Module|?|1M ???
 |Aneken|US|Smart Socket|SWA5|GPIO15: Relay1, GPIO13: Button1, GPIO2: LED1i|Tasmota Generic||1M DOUT|
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
