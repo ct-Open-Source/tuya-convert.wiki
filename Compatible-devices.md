@@ -26,7 +26,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Hyleton 313|UK|wifi smart plug|HLT-313|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
 |Hyleton 314|EU|wifi smart plug|HLT-314|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|LEDs do not show state of relais|?|1M QIO
 |Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
-|Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|-|?|?|
+|Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|--|N|?|
 |Maxcio|UK|Wifi Smart Plug w/ Energy Monitoring|W-UK007|GPIO0=Led1i, GPIO13=Button1, GPIO15=Relay1|Relay & power monitoring works with BlitzWolf SHP profile, but not LED (as GPIO0=Led2i)|?|?|
@@ -43,7 +43,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Unknown|US|Wi-Fi Smart Plug|X6|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|No Manufacturer Information on Plug.  Used Tasmota Generic Module|?|1M QIO|
 |JOMARTO|EU|Mini Smart WiFi Plug|?|GPIO2=LED1, GPIO13=Button1, GPIO15=Relay1|-|?|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
-|Zhilde|EU|Smart-Power-Strip|ZLD-44EU-W|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|-|?|?|
+|Zhilde|EU|Smart-Power-Strip|ZLD-44EU-W|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
 |ZOOZEE (Wide Plug)|US|Smart Plug with monitoring|SA102|?|Teckin US preset works|?|1M DOUT|
 |[KING-LINK](https://www.amazon.com/gp/product/B0776T26Q3)|US|OutDoor Smart Plug|C128|GPIO04: Relay2, GPIO12: Relay1, GPIO14: Button1, GPIO15: Relay3, GPIO16: Led1i|Generic Config|?|1M QIO|
 |[Slitinto](https://www.amazon.de//dp/B07JGTGGXC)|EU|WiFi Smart Plug|NX-SP202|GPIO12: Relay1, GPIO15: Relay2, The rest: ? |Generic Config|?|?|
