@@ -26,6 +26,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Hyleton 313|UK|wifi smart plug|HLT-313|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
 |Hyleton 314|EU|wifi smart plug|HLT-314|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|LEDs do not show state of relais|?|1M QIO
 |Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
+|Joinrun|EU|Smart Socket|W-DEXI|GPIO1: Button1n GPIO13: Led1 GPIO14: Relay1|?|?|?
 |KMC|US|4 Outlet WiFi|KT-KMC|GPIO 13 Relay 2, GPIO 14 Relay 3, GPIO 15 Relay 1, GPIO 16 Button|?|?|?
 |Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
@@ -64,6 +65,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|N/A|1MB
 |Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO4=CLK, GPIO5=PWM1 (warm White), GPIO13=ENABLE (color leds), GPIO14=DATA||-|?|1M QIO
+|Merkury|E27|BR30 Smart Light Bulb  65W Tunable White LED|?|GPIO4 PWM1 GPIO5 PWM1 GPIO12 PWM2|-|?|?|
 |Merkury|E26|A19 Smart Light Bulb 9W White Dimmable|MIC-BW902-999W|GPIO5=PWM1|US model number maybe MI-BW902-999WS|?|?
 |Queo|E27|??|??|GPI/O 4 = white ( and blue ? ) GPI/O 12 =green GPI/O 13 =blue GPI/O 14 - red|?|?|?
 |Syska|B22|Smartlight Wi-fi Enabled Bulb|SSK-SMW-7W|Generic GPIO4=PWM1, GPIO5=PWM4, GPIO12=PWM2, GPIO14=PWM3 & GPIO15=PWM5(temperature)| Use Tasmota RGBWW config and SetOption17 1 & SetOption59 1 |N|1M QIO
@@ -73,7 +75,9 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
+|Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
+
 
 ## Battery-powered Sensors (**Note** Tasmota is not designed to run on battery powered devices. There is NO deep sleep)
 
