@@ -49,7 +49,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |JOMARTO|EU|Mini Smart WiFi Plug|?|GPIO2=LED1, GPIO13=Button1, GPIO15=Relay1|-|?|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
 |Zhilde|EU|Smart-Power-Strip|ZLD-44EU-W|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
-|ZOOZEE|US|Smart Plug|SA101|GPIO0: LED1i-Red, GPIO2: Led2i-Blue, GPIO13: Button1, GPIO15: Relay1|-|?|1M DOUT|
+|ZOOZEE|US|Smart Plug|SA101|GPIO0: LED2i-Red, GPIO2: Led1i-Blue, GPIO13: Button1, GPIO15: Relay1|-|?|1M DOUT|
 |ZOOZEE (Wide Plug)|US|Smart Plug with monitoring|SA102|?|Teckin US preset works|?|1M DOUT|
 |[KING-LINK](https://www.amazon.com/gp/product/B0776T26Q3)|US|OutDoor Smart Plug|C128|GPIO04: Relay2, GPIO12: Relay1, GPIO14: Button1, GPIO15: Relay3, GPIO16: Led1i|Generic Config|?|1M QIO|
 |[Slitinto](https://www.amazon.de//dp/B07JGTGGXC)|EU|WiFi Smart Plug|NX-SP202|GPIO12: Relay1, GPIO15: Relay2, The rest: ? |Generic Config|?|?|
