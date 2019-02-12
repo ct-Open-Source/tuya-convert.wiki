@@ -57,7 +57,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |[Slitinto](https://www.amazon.com/gp/product/B07F6X4KX3)|US|WiFi Dual Smart Plug with Power Monitoring|NX-SP201|GPIO0: Led1i, GPIO4: Button1, GPIO5: HLW8012 CF, GPIO12: Relay1, GPIO13: Button2, GPIO14: HLWBL CF1, GPIO15: Relay2, GPIO16 HLWBL SEL |Generic Module - Developer Branch Tasmota 02052019|?
 |[Pearl](https://www.pearl.de/a-NX4458-3103.shtml)|EU|Luminea Home Control WLAN Steckdose aussen|SF-550.avs|?|Luminea ZX2820 - Developer Branch 6.4.1.14 including power monitoring|?|?|
 |[Neo Coolcam 16A](https://www.aliexpress.com/i/32966183521.html)|EU|Smart Plug 3680W/16A with power monitoring|?|GPIO0: Button1 (17), GPIO04: HWL8012 CF (133), GPIO05: HWLBL CF1 (132), GPIO12: HWLBL SELi(132), GPIO13: Led1i (56), GPIO14: Relay1 (21) |Sonoff Classic 6.4.1.15 / Generic Module. Works also on KMC70011, only w/o power monitoring. |?|499kB|
-|[ANCCY Smart Socket](https://www.amazon.de/gp/product/B07CSL6ZT9/)|SP1|GPIO1: Led1i, GPIO3: Button1, GPIO4: HLW8012 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: Led2i, GPIO14: Relay1|Sonoff-sensors||1M|
+|[ANCCY](https://www.amazon.de/gp/product/B07CSL6ZT9/)|EU|Smart Socket|SP1|GPIO1: Led1i, GPIO3: Button1, GPIO4: HLW8012 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: Led2i, GPIO14: Relay1|Sonoff-sensors||1M|
 
 
 ## Lights
