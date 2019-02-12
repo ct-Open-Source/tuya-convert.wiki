@@ -58,6 +58,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |[Pearl](https://www.pearl.de/a-NX4458-3103.shtml)|EU|Luminea Home Control WLAN Steckdose aussen|SF-550.avs|?|Luminea ZX2820 - Developer Branch 6.4.1.14 including power monitoring|?|?|
 |[Neo Coolcam 16A](https://www.aliexpress.com/i/32966183521.html)|EU|Smart Plug 3680W/16A with power monitoring|?|GPIO0: Button1 (17), GPIO04: HWL8012 CF (133), GPIO05: HWLBL CF1 (132), GPIO12: HWLBL SELi(132), GPIO13: Led1i (56), GPIO14: Relay1 (21) |Sonoff Classic 6.4.1.15 / Generic Module. Works also on KMC70011, only w/o power monitoring. |?|499kB|
 |[ANCCY](https://www.amazon.de/gp/product/B07CSL6ZT9/)|EU|Smart Socket with power monitoring|SP1|GPIO1: Led1i, GPIO3: Button1, GPIO4: HLW8012 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: Led2i, GPIO14: Relay1|Sonoff-sensors||1M|
+|[Oittm](https://www.amazon.ca/gp/product/B074W8GYY6/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)|CA/US|Outdoor Smart Socket with power monitoring|Smart-Plug-Outdoor|GPIO1: Button1 (17), GPI14: Led1i (56), GPI15: Relay1 (21)|Missing GPI for the energy monitoring|||
 
 
 ## Lights
