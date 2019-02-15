@@ -60,9 +60,9 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |[Neo Coolcam 16A](https://www.aliexpress.com/i/32966183521.html)|EU|Smart Plug 3680W/16A with power monitoring|?|GPIO0: Button1 (17), GPIO04: HWL8012 CF (133), GPIO05: HWLBL CF1 (132), GPIO12: HWLBL SELi(132), GPIO13: Led1i (56), GPIO14: Relay1 (21) |Sonoff Classic 6.4.1.15 / Generic Module. Works also on KMC70011, only w/o power monitoring. |?|499kB|
 |[ANCCY](https://www.amazon.de/gp/product/B07CSL6ZT9/)|EU|Smart Socket with power monitoring|SP1|GPIO1: Led1i, GPIO3: Button1, GPIO4: HLW8012 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: Led2i, GPIO14: Relay1|Sonoff-sensors||1M|
 |[Oittm](https://www.amazon.ca/gp/product/B074W8GYY6/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)|CA/US|Outdoor Smart Socket with power monitoring|Smart-Plug-Outdoor|USE SK03 outdoor module||||
-|PRIME Cable|CA/US|CCRCWFIO2PK|SOld by Costco in canada|GPIO4: LED2 (53), GPIO5: Led1i (56), GPIO12: Button1 (21), GPIO135: Button1 (17)|This item was sold in Costco Wharehouse in canada only, did not find any online reference|-|-|
+|PRIME Cable|CA/US|CCRCWFIO2PK|Sold by Costco in canada|GPIO4: LED2 (53), GPIO5: Led1i (56), GPIO12: Button1 (21), GPIO135: Button1 (17)|This item was sold in Costco Wharehouse in canada only, did not find any online reference|-|-|
 |[Costco/CE](https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Plug%2c-2-pack.product.100417575.html)|CA/US|CE smart Home LA-WF3|Wi-Fi Smart Plug|GPIO4: Led1i (56), GPI05: Led2i (57), GPI12: Relay1 (21), GPI13: Button1 (17)
-|[OxaOxe](https://www.amazon.com/dp/B07G2NQMGX/ref=cm_sw_em_r_mt_dp_U_LeyzCbPB7YAXE)|US|NX-SM800/NX-SP201|Module 18; gpio0 57; gpio12 21; gpio13 17; gpio15 52; gpio4 131; gpio5 134; gpio14 132|Wi-Fi Smart Plug with Energy Monitor & Overload Protection
+|[OxaOxe](https://www.amazon.com/dp/B07G2NQMGX/ref=cm_sw_em_r_mt_dp_U_LeyzCbPB7YAXE)|US|NX-SM800/NX-SP201|Wi-Fi Smart Plug with Energy Monitor & Overload Protection|Module 18; gpio0 57; gpio12 21; gpio13 17; gpio15 52; gpio4 131; gpio5 134; gpio14 132
 
 ## Lights
 
