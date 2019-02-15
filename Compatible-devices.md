@@ -61,7 +61,9 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 |[ANCCY](https://www.amazon.de/gp/product/B07CSL6ZT9/)|EU|Smart Socket with power monitoring|SP1|GPIO1: Led1i, GPIO3: Button1, GPIO4: HLW8012 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: Led2i, GPIO14: Relay1|Sonoff-sensors||1M|
 |[Oittm](https://www.amazon.ca/gp/product/B074W8GYY6/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)|CA/US|Outdoor Smart Socket with power monitoring|Smart-Plug-Outdoor|USE SK03 outdoor module||||
 |PRIME Cable|CA/US|CCRCWFIO2PK|SOld by Costco in canada|GPIO4: LED2 (53), GPIO5: Led1i (56), GPIO12: Button1 (21), GPIO135: Button1 (17)|This item was sold in Costco Wharehouse in canada only, did not find any online reference|-|-|
-|[Costco/CE](https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Plug%2c-2-pack.product.100417575.html)|CA/US|CE smart Home LA-WF3|Wi-Fi Smart Plug|GPIO4: Led1i (56), GPI05: Led2i (57), GPI12: Relay1 (21), GPI13: Button1 (17)|Was 24,99CA$ for 2 in store, really good deal|||
+|[Costco/CE](https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Plug%2c-2-pack.product.100417575.html)|CA/US|CE smart Home LA-WF3|Wi-Fi Smart Plug|GPIO4: Led1i (56), GPI05: Led2i (57), GPI12: Relay1 (21), GPI13: Button1 (17)
+|[OxaOxe](https://www.amazon.com/dp/B07G2NQMGX/ref=cm_sw_em_r_mt_dp_U_LeyzCbPB7YAXE)|NX-SM800/NX-SP201/NX-SM100/NX-SP202|Module 18; gpio0 57; gpio12 21; gpio13 17; gpio15 52; gpio4 131; gpio5 134; gpio14 132
+
 ## Lights
 
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
