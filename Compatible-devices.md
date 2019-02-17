@@ -93,7 +93,7 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
-|Oittm|CN|Smart Mosquito Killer Model MK-01|MK-01|GPIO2=Button1, GPIO15=Led1i (Blue LED), GPIO5=Fan, GPIO12=UV LEDs, GPIO16=White LEDs|Tasmota Generic Module|no|1M QIO
+|[Oittm](https://www.aliexpress.com/item/Oittm-USB-Smart-WiFi-LED-Mosquito-Killer-Light-Trap-Zapper-Works-with-Alexa-Google-Assistant/32879811540.html)|CN|Smart Mosquito Killer|MK-01|GPIO2=Button1, GPIO15=Led1i (Blue LED), GPIO5=Fan, GPIO12=UV LEDs, GPIO16=White LEDs|Tasmota Generic Module|no|1M QIO
 
 ## Battery-powered Sensors (**Note** Tasmota is not designed to run on battery powered devices. There is NO deep sleep)
 
