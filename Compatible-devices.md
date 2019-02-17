@@ -2,7 +2,7 @@ The following devices are produced by Tuya and can be flashed with 3rd party fir
 
 Since version 6.4.1.16 Sonoff-Tasmota supports [templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates)  for configuring unsupported devices. With version 6.4.1.17 templates are easily configurable in the web UI. 
 
-It is recommended to use templates instead of changing `Module 18` GPIO assignments. Tasmota wiki has started maintaining a list of [user created templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates).
+It is recommended to use templates instead of changing `Module 18` GPIO assignments. Tasmota wiki has started maintaining a list of [user created templates](https://github.com/arendst/Sonoff-Tasmota/wiki/User-created-templates).
 
 ## Sockets/Multi-sockets
 
