@@ -89,6 +89,11 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|CE smart Home WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
 
+## Miscellaneous
+
+|Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
+|---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
+|Oittm|CN|Smart Mosquito Killer Model MK-01|MK-01|GPIO2=Button1, GPIO15=Led1i (Blue LED), GPIO5=Fan, GPIO12=UV LEDs, GPIO16=White LEDs|Tasmota Generic Module|no|1M QIO
 
 ## Battery-powered Sensors (**Note** Tasmota is not designed to run on battery powered devices. There is NO deep sleep)
 
