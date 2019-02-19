@@ -76,6 +76,7 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
 |Globe|??|??|??|?|?|?|1M QIO
+|Luminea|E27|Home Control|ZK-2831-675|GPIO5: PWM1, GPIO12: PWM2|Produced for PEARL GmbH| | 1M QIO
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
 |Mirabella|??|Genio Wifi ?|?|?|?|--|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|N/A|1MB
