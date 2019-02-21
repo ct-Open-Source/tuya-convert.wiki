@@ -83,7 +83,7 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO4=CLK, GPIO5=PWM1 (warm White), GPIO13=ENABLE (color leds), GPIO14=DATA||-|?|1M QIO
 |Merkury|E27|BR30 Smart Light Bulb  65W Tunable White LED|?|GPIO4 PWM1 GPIO5 PWM1 GPIO12 PWM2|-|?|?|
 |Merkury|E26|A19 Smart Light Bulb 9W White Dimmable|MIC-BW902-999W|GPIO5=PWM1|US model number maybe MI-BW902-999WS|?|?
-|Queo|E27|??|??|GPIO 4 PWM 5 = white GPIO 12 PWM 2 = green GPIO 13 PWM 3= blue GPIO 14 PWM 1  = red GPIO 2  PWM 4  to get slider (PWM 4 or 5 can be swapped seems same result)|?|?|?
+|Queo|E27|??|??|GPIO 4 PWM 5 = white GPIO 12 PWM 2 = green GPIO 13 PWM 3= blue GPIO 14 PWM 1  = red GPIO 2  PWM 4  to get slider (PWM 4 or 5 can be swapped seems same result)|?|?|1M DOUT @ 40MHz
 |Syska|B22|Smartlight Wi-fi Enabled Bulb|SSK-SMW-7W|Generic GPIO4=PWM1, GPIO5=PWM4, GPIO12=PWM2, GPIO14=PWM3 & GPIO15=PWM5(temperature)| Use Tasmota RGBWW config and SetOption17 1 & SetOption59 1 |N|1M QIO
 
 ## Switches/Dimmers
