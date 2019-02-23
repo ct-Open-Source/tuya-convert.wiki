@@ -96,6 +96,8 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
 |Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|CE smart Home WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
+|SRL|AU|Smart Light Switch - 1 Gang|SRL 1WW|GPIO12: Buttton1, GPIO13: Relay1, GPIO14: Led1,|Works with Tasmota Generic Module|?|1M ???
+
 
 ## Miscellaneous
 
