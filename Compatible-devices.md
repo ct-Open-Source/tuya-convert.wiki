@@ -51,6 +51,7 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |TECKIN|EU|Smart Plug|SP21|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
 |TECKIN|EU|Smart Plug|SP23 (UK)|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|?|
+|TECKIN|US|Smart Plug|SP25 |GPIO0 = Led1i, GPIO12 = Relay2, GPIO13 = Button1, GPIO15 = Relay1| USB Power is Relay2||1M|
 |Tellur|EU|Powerstrip|TLL331031|?|works with Tasmota profile `#60 (Manzoku strip)`|?|?|
 |Unknown|EU|Wifi Smart Plug|BSD23|GPIO4 = Led1, GPIO12 = Relay1, GPIO13 = Button1|-|?|1M QIO|
 |Unknown|US|Wi-Fi Smart Plug|X6|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|No Manufacturer Information on Plug.  Used Tasmota Generic Module|?|1M QIO|
