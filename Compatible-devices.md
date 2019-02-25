@@ -97,7 +97,10 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
 |Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|CE smart Home WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
-|SRL|AU|Smart Light Switch - 1 Gang|SRL 1WW|GPIO12: Buttton1, GPIO13: Relay1, GPIO14: Led1,|Works with Tasmota Generic Module|?|1M ???
+|SRL|AU|Smart Light Switch - 1 Gang|SRL 1WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1,|Works with Tasmota Generic Module|?|1M
+|SRL|AU|Smart Light Switch - 2 Gang|SRL 2WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1, GPIO5: Button2, GPIO15: Relay2, GPIO16: Led2|Works with Tasmota Generic Module|?|1M
+|SRL|AU|Smart Light Switch - 3 Gang|SRL 3WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1, GPIO5: Button2, GPIO15: Relay2, GPIO16: Led2, GPIO3: button3, GPIO4: relay3, GPIO??: Led3|Works with Tasmota Generic Module|?|1M
+|SRL|AU|Smart Light Switch - 4 Gang|SRL 4WW|GPIO16: Button1, GPIO14: Relay1, GPIO??: Led1, GPIO3: Button2, GPIO4: Relay2, GPIO??: Led2, GPIO5: button3, GPIO5: relay3, GPIO??: Led3, GPIO12: button4, GPIO13: relay4, GPIO??: Led4|Works with Tasmota Generic Module|?|1M
 
 
 ## Miscellaneous
