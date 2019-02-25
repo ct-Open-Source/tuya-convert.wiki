@@ -43,8 +43,9 @@ It is recommended to use templates instead of changing `Module 18` GPIO assignme
 |Merkury|CA|Indoor Wifi Smart Plug|MI-WW105|GPIO4=LED2, GPIO5=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|?|
 |Merkury|US|Outdoor Wifi Smart Plug|MI-OW101-101W|GPIO0 = Button1, GPIO5=LED1i, GPIO13=LED2, GPIO14=Relay1|Same As Geeni GN-OW101-101|?|1M QIO
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
-|MoesHouse|US|Smart Wall Switch 1-Gang|?|-|-|?|?|
-|MoesHouse|US|Smart Wall Switch 3-Gang|?|-|-|?|?|
+|MoesHouse|US|Smart Wall Switch 1-Gang|?|GPIO3 = Button1, GPIO4 = Relay1|-|?|?|
+|MoesHouse|US|Smart Wall Switch 2-Gang|?|GPIO2 = Led2, GPIO5 = Button2, GPIO12 = Button1, GPIO13 = Relay1, GPIO15 = Relay2, GPIO16 = Led1|-|?|?|
+|MoesHouse|US|Smart Wall Switch 3-Gang|?|GPIO2 = Led3, GPIO3 = Button2, GPIO4 = Relay2, GPIO5 = Button3, GPIO12 = Button1, GPIO13 = Relay1, GPIO14 = Led2, GPIO15 = Relay3, GPIO16 = Led1|-|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
 |TECKIN|CA|Smart Plug with Power Monitorng|SP20 |?|Tasmota 59 (Teckin US)|?|?|
