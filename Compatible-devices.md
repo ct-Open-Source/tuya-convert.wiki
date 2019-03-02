@@ -22,8 +22,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
 |Gosund|EU|Smart Plug|SP1|?|-|?|?|
-|Gosund|US|Smart Plug|WP3|GPIO4: Button1, GPIO12: LED1i, GPIO13: LED2i, GPIO14: Relay1|-|?|?|
-|Gosund|US|Smart Plug|WP5|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|Switch1 / Button1 are interchangable.|?|1M DOUT @ 40mhz (ESP8285)|
+|Gosund|US|Smart Plug|WP3| [Template](https://blakadder.github.io/templates/gosund_wp3.html) |-|?|?|
+|Gosund|US|Smart Plug|WP5|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|Switch1 / Button1 are interchangeable.|?|1M DOUT @ 40mhz (ESP8285)|
 |Hama|EU|WLAN-/Smart Home Steckdose|176533|GPIO12 = Relay1, GPIO13 = Button1|-|?|?
 |HoveBeaty|US|WiFi Smart Outlet|SM-PW701U|GPIO2=LED1i(bright blue), GPIO4=LED2i(dim blue), GPIO12=Relay1, GPIO13=Button1, Red LED tied to relay (no GPIO control)|Tasmota Generic|
 |HugoAI|US|Mini Smart Socket|AWP02L-N|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|Tasmota Generic Module|?|1M DOUT|
@@ -43,7 +43,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
-|TECKIN|CA|Smart Plug with Power Monitorng|SP20 |?|Tasmota 59 (Teckin US)|?|?|
+|TECKIN|CA|Smart Plug with Power Monitoring|SP20 |?|Tasmota 59 (Teckin US)|?|?|
 |TECKIN|EU|Smart Plug|SP21|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
 |TECKIN|EU|Smart Plug|SP23 (UK)|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|?|
@@ -85,7 +85,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Merkury|E27|BR30 Smart Light Bulb  65W Tunable White LED|?|GPIO4 PWM1 GPIO5 PWM1 GPIO12 PWM2|-|?|?|
 |Merkury|E26|A19 Smart Light Bulb 9W White Dimmable|MIC-BW902-999W|GPIO5=PWM1|US model number maybe MI-BW902-999WS|?|?
 |Queo|E27|Fcmila Bulb|??|GPIO 4 PWM 5 = white GPIO 12 PWM 2 = green GPIO 13 PWM 3= blue GPIO 14 PWM 1  = red GPIO 2  PWM 4  to get slider (PWM 4 or 5 can be swapped seems same result)|Tasmota Generic 18|?|1M DOUT @ 40MHz
-|Syska|B22|Smartlight Wi-fi Enabled Bulb|SSK-SMW-7W|Generic GPIO4=PWM1, GPIO5=PWM4, GPIO12=PWM2, GPIO14=PWM3 & GPIO15=PWM5(temperature)| Use Tasmota RGBWW config and SetOption17 1 & SetOption59 1 |N|1M QIO
+|Syska|B22|Smartlight Wi-fi Enabled Bulb|SSK-SMW-7W|Generic GPIO4=PWM1, GPIO5=PWM4, GPIO12=PWM2, GPIO14=PWM3 & GPIO15=PWM5(temperature)| Use Tasmota RGBWW config and [`SetOption17 1`](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#setoption17) & [`SetOption59 1`](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#setoption19) |N|1M QIO
 
 ## Switches/Dimmers
 
