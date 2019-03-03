@@ -86,6 +86,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Merkury|E26|A19 Smart Light Bulb 9W White Dimmable|MIC-BW902-999W|GPIO5=PWM1|US model number maybe MI-BW902-999WS|?|?
 |Queo|E27|Fcmila Bulb|??|GPIO 4 PWM 5 = white GPIO 12 PWM 2 = green GPIO 13 PWM 3= blue GPIO 14 PWM 1  = red GPIO 2  PWM 4  to get slider (PWM 4 or 5 can be swapped seems same result)|Tasmota Generic 18|?|1M DOUT @ 40MHz
 |Syska|B22|Smartlight Wi-fi Enabled Bulb|SSK-SMW-7W|Generic GPIO4=PWM1, GPIO5=PWM4, GPIO12=PWM2, GPIO14=PWM3 & GPIO15=PWM5(temperature)| Use Tasmota RGBWW config and [`SetOption17 1`](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#setoption17) & [`SetOption59 1`](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#setoption19) |N|1M QIO
+|[Teckin SB50](https://www.amazon.ca/dp/B07KYJZ523/ref=twister_B07KD3W53F?_encoding=UTF8&psc=1)|E27|Smart LED Bulb|?|GPIO4: PWM4 (40), GPI12: PWM2 (38), GPI13: PWM3 (39), GPI14: PWM1 (37)|[Template](https://blakadder.github.io/templates/teckin-sb50.html)|?|1M DOUT @ 40MHz
 
 ## Switches/Dimmers
 
