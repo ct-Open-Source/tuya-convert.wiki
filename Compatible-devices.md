@@ -21,7 +21,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Etlephe|EU|Powerstrip|?|GPIO3=LED1i, GPIO4=Relay 4i, GPIO5=Button1, GPIO12=Relay2i, GPIO13=Relay3i, GPIO14=Relay1i, GPIO16=Relay5|?|?|?
 |Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
-|Gosund|EU|Smart Plug|SP1|?|-|?|?|
+|Gosund|EU|Smart Plug|SP1|GPIO1: Blue LED, GPIO13: Red LED, GPIO14: Relay, GPIO3: Button, GPIO4&5: hlw8012|-|?|?|
 |Gosund|US|Smart Plug|WP3| [Template](https://blakadder.github.io/templates/gosund_wp3.html) |-|?|?|
 |Gosund|US|Smart Plug|WP5|GPIO4?: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO2: Relay1|Switch1 / Button1 are interchangeable.|?|1M DOUT @ 40mhz (ESP8285)|
 |Hama|EU|WLAN-/Smart Home Steckdose|176533|GPIO12 = Relay1, GPIO13 = Button1|-|?|?
