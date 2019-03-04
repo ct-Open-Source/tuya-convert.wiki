@@ -20,7 +20,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Epicka|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
 |Etlephe|EU|Powerstrip|?|GPIO3=LED1i, GPIO4=Relay 4i, GPIO5=Button1, GPIO12=Relay2i, GPIO13=Relay3i, GPIO14=Relay1i, GPIO16=Relay5|?|?|?
 |Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
-|Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT| 
+|Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
+|Gosund|EU|Smart Plug|SP1 (2200W/10A)|GPIO15: Relay|?|?|?|
 |Gosund|EU|Smart Plug|SP1|GPIO1: Blue LED, GPIO13: Red LED, GPIO14: Relay, GPIO3: Button, GPIO4&5: hlw8012|-|?|1M DOUT @ 40mhz (ESP8285)|
 |Gosund|US|Smart Plug|WP3| [Template](https://blakadder.github.io/templates/gosund_wp3.html) |-|?|?|
 |Gosund|US|Smart Plug|WP5|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|Switch1 / Button1 are interchangeable.  In an arduino sketch, use pins 4, 12, 13, and 14.|?|1M DOUT @ 40mhz (ESP8285)|
