@@ -54,6 +54,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Unknown|EU|Wifi Smart Plug|BSD23|GPIO4 = Led1, GPIO12 = Relay1, GPIO13 = Button1|-|?|1M QIO|
 |Unknown|EU|Wifi Smart Plug|BSD29 (UK)|GPIO12 = Relay1, GPIO13 = Button1, GPIO14 = LED1i,GPIO4 = BL0937 CF,GPIO5 = HLWBL CF1, GPIO15 = HLWBL SELi|Tasmota Template https://blakadder.github.io/templates/bsd29.html|?|1M DOUT|
 |Unknown|US|Wi-Fi Smart Plug|X6|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|No Manufacturer Information on Plug.  Used Tasmota Generic Module|?|1M QIO|
+|Unknown|US|Smart-Plug|YX-WS01|GPIO1 = Switch1, GPIO13 + Led1i, Gpio14 = Relay1|?|?
 |JOMARTO|EU|Mini Smart WiFi Plug|?|GPIO2=LED1, GPIO13=Button1, GPIO15=Relay1|-|?|?|
 |WAZA|EU|Wi-Fi Smart Plug|JH-G01E|GPIO4=Relay1, GPIO5=Button1, GPIO12=LED1i|-|?|?|
 |Woox|EU|Smart Power Strip EU Type 16A 3 Ports|R4028|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
