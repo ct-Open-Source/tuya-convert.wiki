@@ -115,5 +115,5 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
-|Luminea|EU|WLAN-PIR-Bewegungsmelder|XMD-101.app|--|STM32 as 2nd MCU|Y|?|
+|Luminea|EU|WLAN-PIR-Bewegungsmelder|XMD-101.app|--|STM32 as 2nd MCU|Y|1M QIO @ 40MHz|
 |Luminea|EU|WLAN-Door/Window Sensor|NX-4470-675|--|?|?|?|
