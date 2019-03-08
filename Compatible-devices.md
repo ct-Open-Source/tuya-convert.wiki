@@ -13,7 +13,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Aneken|US|Smart Socket|SWA5|GPIO15: Relay1, GPIO13: Button1, GPIO2: LED1i|Tasmota Generic||1M DOUT|
 |ANIKUV|US|Mini Smart Outlet|YM-WS-1|GPIO12: LED1i GPIO13: Button1 GPIO15: Relay1|[Wifi-Smart-Plug-ANIKUV-Outlet](https://www.amazon.com/Wifi-Smart-Plug-ANIKUV-Outlet/dp/B075FVRSW6) Works with Tasmota Generic Module|?|1M DOUT|
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
-|BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|?
+|BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|1M DOUT
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
 |Brillant|AU|Smart Wifi Plug and USB Charger|20676/05|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic|?|1M DOUT
 |Coosa|EU|WiFi Smart Socket|?|GPIO4: LED2, GPIO5: LED1i, GPIO12:Relais 1, GPIO13:Button 1|Tasmota Generic|?|1M DOUT|
