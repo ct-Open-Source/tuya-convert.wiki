@@ -105,6 +105,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |SRL|AU|Smart Light Switch - 2 Gang|SRL 2WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1, GPIO5: Button2, GPIO15: Relay2, GPIO16: Led2|Works with Tasmota Generic Module|?|1M
 |SRL|AU|Smart Light Switch - 3 Gang|SRL 3WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1, GPIO5: Button2, GPIO15: Relay2, GPIO16: Led2, GPIO3: button3, GPIO4: relay3, GPIO??: Led3|Works with Tasmota Generic Module|?|1M
 |SRL|AU|Smart Light Switch - 4 Gang|SRL 4WW|GPIO16: Button1, GPIO14: Relay1, GPIO??: Led1, GPIO3: Button2, GPIO4: Relay2, GPIO??: Led2, GPIO5: button3, GPIO5: relay3, GPIO??: Led3, GPIO12: button4, GPIO13: relay4, GPIO??: Led4|Works with Tasmota Generic Module|?|1M
+|[Smart Life](https://www.aliexpress.com/item/All-compatible-Smart-WiFi-wall-switch-for-home-light-remote-control-Alexa-compatible-switch-for-intelligent/32947679016.html?spm=a2g0s.9042311.0.0.f6f24c4d2ei9cP)|EU|Smart Wall Switch 3 Gang|CD302|GPIO13=Relay1, GPIO13(RX)=Button1, GPIO16=Led1i, GPIO15=Relay2, GPIO12=Button2, GPIO1=Led2i, GPIO4=Relay3, GPIO5=Button3, GPIO14=Led3i, GPIO0=Led4 (Red)|Works with Tasmota Generic Module|?|1M QIO
 
 
 ## Miscellaneous
