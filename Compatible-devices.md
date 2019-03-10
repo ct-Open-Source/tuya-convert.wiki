@@ -47,7 +47,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |TECKIN|CA|Smart Plug with Power Monitoring|SP20 |?|Tasmota 59 (Teckin US)|?|1M DOUT @ 40MHz|
 |TECKIN|EU|Smart Plug|SP21|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
-|TECKIN|EU|Smart Plug|SP23 (UK)|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|?|
+|TECKIN|EU|Smart Plug|SP23 (UK)|GPIO15 = Relay, GPIO02 = Blue LED, GPIO05 = CF / Power, GPIO14 = CF1 / Current/Voltage, GPIO12 = Sel, GPIO13 = Button|Works with Tasmota profile `#45 (BlitzWolf SHP2)`, [ESPHome Example](https://gist.github.com/timmo001/7b0cf9958b80f6356a3f47d2f29aa1a6)|?|?|
 |TECKIN|US|Smart Plug|SP25 |GPIO0 = Led1i, GPIO12 = Relay2, GPIO13 = Button1, GPIO15 = Relay1| USB Power is Relay2||1M|
 |Tellur|EU|Powerstrip|TLL331031|?|works with Tasmota profile `#60 (Manzoku strip)`|?|?|
 |Shenzhen Jiuheng|US|Smart Plug|JH-G01U|GPIO4 = Relay1, GPIO5 = Button1, GPIO12 = Led1i|?|?
