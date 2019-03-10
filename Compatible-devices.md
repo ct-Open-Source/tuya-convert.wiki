@@ -74,6 +74,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |[Costco/CE](https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Plug%2c-2-pack.product.100417575.html)|CA/US|CE smart Home LA-WF3|Wi-Fi Smart Plug|GPIO4: Led1i (56), GPI05: Led2i (57), GPI12: Relay1 (21), GPI13: Button1 (17)
 |[OxaOxe](https://www.amazon.com/dp/B07G2NQMGX/ref=cm_sw_em_r_mt_dp_U_LeyzCbPB7YAXE)|US|Wi-Fi Smart Plug with Energy Monitor & Overload Protection|NX-SM800/NX-SP201|Module 18; gpio0 57; gpio12 21; gpio13 17; gpio15 52; gpio4 131; gpio5 134; gpio14 132
 |[Vansware Smart Plug 16A](http://www.amazon.de/dp/B07MYCTHJS)|EU|Wi-Fi Smart Plug with Energy Monitor|-|GPIO0: Button1 (17), GPIO04: HWL8012 CF (133), GPIO05: HWLBL CF1 (132), GPIO12: HWLBL SELi(132), GPIO13: Led1i (56), GPIO14: Relay1 (21) |Sonoff Classic 6.4.1.15 / Generic Module|-|-|
+|[Heygo 02](https://www.amazon.com/gp/product/B075DJL39W)|US|Wi-Fi Smart Plug with Energy Monitor|-|?|Espurna 1.13.5 HY02 / |-|-|
 
 ## Lights
 
