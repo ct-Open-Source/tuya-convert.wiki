@@ -15,7 +15,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|1M DOUT
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
-|Blue Shark|US|Blue Shark Wifi Mini Plug|W-US003, MPV2RQ-US|pin 0 = blue LED (low=on), pin 13 = button (low = pressed), pin 15 = relay (high = on)|cheapest US outlet on amazon march 2019, WARNING: not UL/ETL listed? one of mine registers as "hot ground" with my outlet tester...|?|1M DOUT
+|Blue Shark|US|Blue Shark Wifi Mini Plug|W-US003, MPV2RQ-US|pin 0 = blue LED (low=on), pin 13 = button (low = pressed), pin 15 = relay (high = on)|cheapest US outlet on amazon march 2019, WARNING: not UL/ETL listed! one of mine registers as "hot ground" and "open neutral" with my outlet tester! DO NOT BUY, UNSAFE|?|1M DOUT
 |Brillant|AU|Smart Wifi Plug and USB Charger|20676/05|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic|?|1M DOUT
 |Coosa|EU|WiFi Smart Socket|?|GPIO4: LED2, GPIO5: LED1i, GPIO12:Relais 1, GPIO13:Button 1|Tasmota Generic|?|1M DOUT|
 |Epicka|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
