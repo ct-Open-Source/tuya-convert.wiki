@@ -26,7 +26,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Gosund|EU|Smart Plug|SP1 (2200W/10A)|GPIO02: BLUE, GPIO05: CF PIN, GPIO12: SEL PIN, GPIO13: Button1, GPIO14: CF1 PIN, GPIO15: Relay|?|?|?|
 |Gosund|EU|Smart Plug|SP1|GPIO1: Blue LED, GPIO13: Red LED, GPIO14: Relay, GPIO3: Button, GPIO4&5: hlw8012|-|?|1M DOUT @ 40mhz (ESP8285)|
 |Gosund|US|Smart Plug|WP3| [Template](https://blakadder.github.io/templates/gosund_wp3.html) |-|?|?|
-|Gosund|US|Smart Plug|WP5|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1|Switch1 / Button1 are interchangeable.  In an arduino sketch, use pins 4, 12, 13, and 14.|?|1M DOUT @ 40mhz (ESP8285)|
+|Gosund|US|Smart Plug|WP5|GPIO4: Switch1, GPIO12: LED2i, GPIO13: LED1i, GPIO14: Relay1<BR><BR>If this configuration doesn't work, try the Tecking SP10 Configuration below.|Switch1 / Button1 are interchangeable.  In an arduino sketch, use pins 4, 12, 13, and 14.|?|1M DOUT @ 40mhz (ESP8285)|
 |Hama|EU|WLAN-/Smart Home Steckdose|176533|GPIO12 = Relay1, GPIO13 = Button1|-|?|?
 |HoveBeaty|US|WiFi Smart Outlet|SM-PW701U|GPIO2=LED1i(bright blue), GPIO4=LED2i(dim blue), GPIO12=Relay1, GPIO13=Button1, Red LED tied to relay (no GPIO control)|Tasmota Generic|
 |HugoAI|US|Mini Smart Socket|AWP02L-N|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|Tasmota Generic Module|?|1M DOUT|
@@ -46,6 +46,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
+|TECKIN|US|Smart Plug with Power Monitoring|SP10 |GPIO0 = Led2i, GPIO2 = Led1i, GPIO13 = Button1, GPIO15 = Relay1|?|?||
 |TECKIN|CA|Smart Plug with Power Monitoring|SP20 |?|Tasmota 59 (Teckin US)|?|1M DOUT @ 40MHz|
 |TECKIN|EU|Smart Plug|SP21|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |TECKIN|EU|WLAN Smart Steckdose|SP22|?|Tasmota Teckin preset works|?|?|
