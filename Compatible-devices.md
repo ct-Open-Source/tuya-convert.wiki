@@ -43,7 +43,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Mengonee|EU|Wifi smart plug mini|JHG01E|GPIO4=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1MB DOUT
 |Merkury|CA,US|Indoor Wifi Smart Plug|MI-WW105|GPIO4=LED2, GPIO5=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1M DOUT @ 40MHz|
 |Merkury|US|Outdoor Wifi Smart Plug|MI-OW101-101W|GPIO0 = Button1, GPIO5=LED1i, GPIO13=LED2, GPIO14=Relay1|Same As Geeni GN-OW101-101|?|1M QIO
-|micmi|CA|WiFi Plug|sm-pw702|GPIO12=Relay1, GPIO13=Button1|LED follows relay|?|1M
+|micmi|CA|WiFi Plug|sm-pw702|GPIO12=Relay1, GPIO13=Button1,GPIO4 Blue LED|Orange LED follows relay|?|1M
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
