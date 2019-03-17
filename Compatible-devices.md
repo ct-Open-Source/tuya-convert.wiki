@@ -6,6 +6,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
+|3stone|US|Smart Plug Mini|XS-SSA01|pin 1: button (low=pressed)<br>pin 13: LED (low=on)<br>pin 14: relay (high=closed)|flash chip seems pretty fast<br>is ETL listed, despite no ETL logo on the device|?|1M QIO|
 |ablue|EU|Smart Plug|SP1|?|?|?|?|
 |Aicliv|US|Outdoor Smart Socket|AS2100|GPIO3: Relay3, GPIO4: Led2, GPIO12: Relay1, GPIO13: Button2, GPIO14: Relay2|Tasmota Generic||1M DOUT @ 40MHz|
 |AISIRER|EU|Smart Plug|AWP07L|?|works with Tasmota profile #45 (Blitzwolf)|
