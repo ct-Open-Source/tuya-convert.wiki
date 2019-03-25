@@ -47,6 +47,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |micmi|CA|WiFi Plug|sm-pw702|GPIO12=Relay1, GPIO13=Button1,GPIO4 Blue LED|Orange LED follows relay|?|1M
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
+|[Panamalar](https://www.amazon.de/gp/product/B07JBRRW1M/)|EU|Smart WLAN Socket|NX-SM200|GPIO4: Led1, GPIO5: BL0937 CF, GPIO12: HLWBL SELi, GPIO13: Button1, GPIO14: NLWBL CF1, GPIO15: Relay1|-|?|1M DOUT @ 40MHz|
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
 |TECKIN|US|Smart Plug with Power Monitoring|SP10 |GPIO0 = Led2i, GPIO2 = Led1i, GPIO13 = Button1, GPIO15 = Relay1|?|?||
 |TECKIN|CA|Smart Plug with Power Monitoring|SP20 |?|Tasmota 59 (Teckin US)|?|1M DOUT @ 40MHz|
