@@ -87,7 +87,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
-|Blitzwolf|LED strip|Smart LED Light Strip|BW-LT11|?|US plug is also available. https://blakadder.github.io/templates/blitzwolf-bw-lt11.html||?
+|Blitzwolf|LED strip|Smart LED Light Strip|BW-LT11|GPIO0: Button1,GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO14: PWM3|US plug is also available. https://blakadder.github.io/templates/blitzwolf-bw-lt11.html||?
 |Globe|??|??|??|?|?|?|1M QIO
 |Feit|E27|Smart Wifi Bulb Color|OM60/RGBW|GPIO5=PWM1, GPIO12=PWM2, GPIO4=CLK, GPIO13=ENABLE, GPIO13=DATA(SM16716)|||1M QIO
 |Globe|??|??|??|?|?|?|1M QIO
