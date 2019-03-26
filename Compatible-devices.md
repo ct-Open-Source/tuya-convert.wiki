@@ -110,6 +110,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
 |Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|CE smart Home WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
+|[Kuled](https://www.amazon.com/gp/product/B079FDTG7T/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)|US|Smart Wifi Light Switch|KS-602S|GPIO0=Button1, GPIO12=Relay1, GPIO13=Led1|Use Tasmota Generic Module  NOTE: If you do not want LED on when switch is off, use Led1i for GPIO13  |?|1M QIO
 |Moes House|US|Smart Wall Switch 1-Gang|WF-WS01|GPIO3 = Button1, GPIO4 = Relay1, GPIO14 = Led1|Works with Tasmota Generic Module|?|1M|
 |Moes House|US|Smart Wall Switch 2-Gang|WF-WS02|GPIO2 = Led2, GPIO5 = Button2, GPIO12 = Button1, GPIO13 = Relay1, GPIO15 = Relay2, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
 |Moes House|US|Smart Wall Switch 3-Gang|WF-WS03|GPIO2 = Led3, GPIO3 = Button2, GPIO4 = Relay2, GPIO5 = Button3, GPIO12 = Button1, GPIO13 = Relay1, GPIO14 = Led2, GPIO15 = Relay3, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
@@ -119,7 +120,6 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |SRL|AU|Smart Light Switch - 4 Gang|SRL 4WW|GPIO16: Button1, GPIO14: Relay1, GPIO??: Led1, GPIO3: Button2, GPIO4: Relay2, GPIO??: Led2, GPIO5: button3, GPIO5: relay3, GPIO??: Led3, GPIO12: button4, GPIO13: relay4, GPIO??: Led4|Works with Tasmota Generic Module|?|1M
 |[Smart Life](https://www.aliexpress.com/item/All-compatible-Smart-WiFi-wall-switch-for-home-light-remote-control-Alexa-compatible-switch-for-intelligent/32947679016.html?spm=a2g0s.9042311.0.0.f6f24c4d2ei9cP)|EU|Smart Wall Switch 3 Gang|CD302|GPIO13=Relay1, GPIO3(RX)=Button1, GPIO14=Led1i, GPIO15=Relay2, GPIO12=Button2, GPIO16=Led2i, GPIO4=Relay3, GPIO5=Button3, GPIO1=Led3i, GPIO0=Led4 (Red)|Works with Tasmota Generic Module|?|1M QIO
 |[TONBUX](https://www.amazon.com/gp/product/B07FFVG67H/)|US|Smart Light Switch|AMZ180648|?|Works with Tasmota Generic Module|?|1M QIO
-
 
 ## Miscellaneous
 
