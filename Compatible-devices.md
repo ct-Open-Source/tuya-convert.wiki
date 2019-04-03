@@ -20,7 +20,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Blue Shark|US|Blue Shark Wifi Mini Plug|W-US003, MPV2RQ-US|pin 0 = blue LED (low=on), pin 13 = button (low = pressed), pin 15 = relay (high = on)|cheapest US outlet on amazon march 2019, WARNING: not UL/ETL listed! one of mine registers as "hot ground" and "open neutral" with my outlet tester! DO NOT BUY, UNSAFE|?|1M DOUT
 |Brillant|AU|Smart Wifi Plug and USB Charger|20676/05|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic|?|1M DOUT
 |Coosa|EU|WiFi Smart Socket|?|GPIO4: LED2, GPIO5: LED1i, GPIO12:Relais 1, GPIO13:Button 1|Tasmota Generic|?|1M DOUT|
-|Epicka|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
+|[Epicka](https://github.com/ct-Open-Source/tuya-convert/wiki/Epicka-Smart-Plug)|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
 |Etlephe|EU|Powerstrip|?|GPIO3=LED1i, GPIO4=Relay 4i, GPIO5=Button1, GPIO12=Relay2i, GPIO13=Relay3i, GPIO14=Relay1i, GPIO16=Relay5|?|?|?
 |GDTech|US|WiFi Mini Plug|MPV2RO-US|GPIO1: Button1 (Inverted), GPIO13: LED1 (Inverted), GPIO14: Relay1|?|?|1M DOUT
 |Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
