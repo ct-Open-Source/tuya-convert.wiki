@@ -58,6 +58,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |TECKIN|US|Smart Plug|SP25 |GPIO0 = Led1i, GPIO12 = Relay2, GPIO13 = Button1, GPIO15 = Relay1| USB Power is Relay2||1M|
 |Tellur|EU|Powerstrip|TLL331031|?|works with Tasmota profile `#60 (Manzoku strip)`|?|?|
 |Shenzhen Jiuheng|US|Smart Plug|JH-G01U|GPIO4 = Relay1, GPIO5 = Button1, GPIO12 = Led1i|?|?
+|Unknown|EU|Smart Wifi Power Strip (UK)|XS-A25|GPIO0 = Led1, GPIO2 = Led2, GPIO4 = Relay5, GPIO5 = Relay2, GPIO12 = Relay4, GPIO13 = Button1, GPIO14 = Relay3, GPIO15 = Relay1|-|?|1M QIO|
 |Unknown|EU|Wifi Smart Plug|BSD23|GPIO4 = Led1, GPIO12 = Relay1, GPIO13 = Button1|-|?|1M QIO|
 |Unknown|EU|Wifi Smart Plug|BSD29 (UK)|GPIO3 = HLWBL SELi,GPIO4 = BL0937 CF,GPIO5 = HLWBL CF1,GPIO12 = Relay1, GPIO13 = Button1,GPIO14 = LED1i|Tasmota Template https://blakadder.github.io/templates/bsd29.html|?|1M DOUT|
 |Unknown|US|Wi-Fi Smart Plug|X6|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|No Manufacturer Information on Plug.  Used Tasmota Generic Module|?|1M QIO|
