@@ -40,6 +40,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
 |Luntak|US|Wifi Smart Plug|--|GPIO02 = LED GPIO13 = Button GPIO15 = Relay|Tasmota Generic|?|?
+|MartinJerry|US|mini Smart Plug|--|GPIO04 = Led1i GPIO12 = Relay1 GPIO13 = Button1|Tasmota Generic|?|?
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|Tasmota Generic|N|1M QIO @40MHz|
 |Maxcio|UK|Wifi Smart Plug w/ Energy Monitoring|W-UK007|GPIO0=Led1i, GPIO13=Button1, GPIO15=Relay1|Relay & power monitoring works with BlitzWolf SHP profile, but not LED (as GPIO0=Led2i)|?|?|
 |Mengonee|EU|Wifi smart plug mini|JHG01E|GPIO4=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1MB DOUT
