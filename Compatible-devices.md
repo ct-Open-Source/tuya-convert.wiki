@@ -87,6 +87,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |[Heygo 02](https://www.amazon.com/gp/product/B075DJL39W)|US|Wi-Fi Smart Plug with Energy Monitor|-|?|Espurna 1.13.5 HY02 |-| 1M DOUT|
 |[Hauppauge](https://www.amazon.de/dp/B07JLMCMMZ)|EU|mySmarthome Voice Plug|SL-1642|GPIO4: Led1, GPIO12: Relay1, GPIO12: Button 1|Red LED is controlled by Relay1||1M QIO @ 40MHz|
 |[BN-LINK](https://www.amazon.com/gp/product/B07HPG58FP/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)|US|Smart WiFi Outlet, Hubless with Energy Monitoring and Timer Function|Smart-Plug|GPIO2: Led1i, GPIO3: Button1, GPIO13: Led2i, GPIO14: Relay1|
+|[VIGICA 2.1A USB Charger 13A WiFi Wall Socket Smart Switch](https://www.amazon.co.uk/gp/product/B07GBQJSHK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|UK|Wall outlet with 2 sockets and 2 USB chargers|Wall outlet|GPIO0: Button 1; GPIO5: Relay 2; GPIO9: Button 2; GPIO12: Relay 1|
 
 ## Lights
 
