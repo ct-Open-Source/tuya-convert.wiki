@@ -72,6 +72,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Zhilde|EU|Smart-Power-Strip|ZLD-44EU-W|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
 |ZOOZEE|US|Smart Plug|SA101|GPIO0: LED2i-Red, GPIO2: Led1i-Blue, GPIO13: Button1, GPIO15: Relay1|Tasmota Generic|?|1M DOUT|
 |ZOOZEE (Wide Plug)|US|Smart Plug with monitoring|SA102|?|Teckin US preset works<br><br>May need to configure in Smart Life, then use factory reset option before it can be flashed.|?|1M DOUT|
+|ZOOZEE|EU|Smart Plug|SE131||Tasmota Generic|[Template] https://blakadder.github.io/templates/zoozee_SE131.html|1M DOUT|
 |[KING-LINK](https://www.amazon.com/gp/product/B0776T26Q3)|US|OutDoor Smart Plug|C128|GPIO04: Relay2, GPIO12: Relay1, GPIO14: Button1, GPIO15: Relay3, GPIO16: Led1i|Generic Config|?|1M QIO|
 |[Slitinto](https://www.amazon.de//dp/B07JGTGGXC)|EU|WiFi Smart Plug|NX-SP202|GPIO12: Relay1, GPIO15: Relay2, The rest: ? |Generic Config|?|?|
 |[Yeron](https://www.amazon.com/gp/product/B07DP12DQP)|US|Wifi Smart Plug with Power Monitoring|US101|GPIO03: Button1, GPI04: HLW812 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: LED1i, GPIO14: Relay1|Generic Module - Developer Branch Tasmota 02052019<br><br>*1 of 2 units purchased March 4, 2018 never even tried to connect to the VTRUST network (that unit works with Smart Life, so not defective)|?
