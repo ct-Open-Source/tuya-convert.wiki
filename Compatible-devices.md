@@ -104,7 +104,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Globe|??|??|??|?|?|?|1M QIO
 |Luminea|E27|Home Control|ZX-2831-675|GPIO5: PWM1, GPIO12: PWM2|Produced for PEARL GmbH| | 1M QIO
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
-|Mirabella|E27|Genio Wifi Dimmable Cool White|?|?|?|https://mirabellagenio.net.au/|?|1M QIO
+|Mirabella|E27|Genio Wifi Dimmable Cool White|I002334|?|?|https://mirabellagenio.net.au/|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|https://mirabellagenio.net.au/|1MB
 |Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO4=CLK, GPIO5=PWM1 (warm White), GPIO13=ENABLE (color leds), GPIO14=DATA||-|?|1M QIO
 |Merkury|E27|BR30 Smart Light Bulb  65W Tunable White LED|?|GPIO4 PWM1 GPIO5 PWM1 GPIO12 PWM2|-|?|?|
