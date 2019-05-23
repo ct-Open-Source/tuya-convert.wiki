@@ -94,7 +94,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |[VIGICA 2.1A USB Charger 13A WiFi Wall Socket Smart Switch](https://www.amazon.co.uk/gp/product/B07GBQJSHK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|UK|Wall outlet with 2 sockets and 2 USB chargers|Wall outlet|GPIO0: Button 1; GPIO5: Relay 2; GPIO9: Button 2; GPIO12: Relay 1|
 |GREFIC|EU|Mini Smart Plug|Gd003100|GPIO4 = Relay1, GPIO5 = Button1, GPIO12 = Led1i|All is working|Tasmota generic (18)|1M QIO @40MHz
 |Woox|EU|Smart Plug|R5024| GPIO15: Relay, GPIO2: Led, GPIO13: Button| | | |
-|ZEOOTA|EU|Smart Power Strip|Tasmota Generic (18)|GPIO1: Led1i, GPIO3: Button 1 (17), GPIO4: Relay2 (22), GPIO5: Relay1 (21) GPIO12: Relay3 (23) GPIO13: Relay4 (24) GPIO14: Relay5 (25)|?|?
+|ZEOOTA|EU|Smart Power Strip|Tasmota Generic (18)|GPIO1: Led1i, GPIO3: Button 1 (17), GPIO4: Relay2 (22), GPIO5: Relay1 (21) GPIO12: Relay3 (23) GPIO13: Relay4 (24) GPIO14: Relay5 (25)|Can be bought on [https://www.aliexpress.com/item/Wifi-Smart-Power-Strip-4-EU-Outlets-Plug-Socket-with-USB-4-Charging-Port-App-Voice/32864686078.html?spm=a2g0z.10010108.1000001.12.4f10788cZ6weOS](Aliexpress), works well with default Tasmota included in the package.|?|?
 
 ## Lights
 
