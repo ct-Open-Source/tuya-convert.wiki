@@ -115,6 +115,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |[Teckin SB50](https://www.amazon.ca/dp/B07KYJZ523/ref=twister_B07KD3W53F?_encoding=UTF8&psc=1)|E27|Smart LED Bulb|?|GPIO4: PWM4 (40), GPI12: PWM2 (38), GPI13: PWM3 (39), GPI14: PWM1 (37)|[Template](https://blakadder.github.io/templates/teckin-sb50.html)|?|1M DOUT @ 40MHz
 |[EXTSUD](https://www.amazon.it/gp/product/B07FKQ7N9Q/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)|E27|10W RGB Dimmerabile WiFi|?|?|AiLight 27 Profile|?|?
 |Arilux|E14|WiFi Smart Bulb|YX-L01C-E4|GPIO4=Data, GPIO5=DCKI|Uses a MY9291 LED Driver. ch0=w, ch1=b, ch2=g, ch3=r, ESP8266EX|?|1M QIO
+|ZEOOTA|EU|Smart Power Strip|Tasmota Generic (18)|GPIO1: Led1i, GPIO3: Button 1 (17), GPIO4: Relay2 (22), GPIO5: Relay1 (21) GPIO12: Relay3 (23) GPIO13: Relay4 (24) GPIO14: Relay5 (25)|?|?
 
 ## Switches/Dimmers
 
