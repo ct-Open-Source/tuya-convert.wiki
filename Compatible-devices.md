@@ -104,7 +104,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Globe|??|??|??|?|?|?|1M QIO
 |Feit|E26/E27|Smart Wifi Bulb Color|OM60/RGBW BPA800/RGBW|GPIO5=PWM1, GPIO12=PWM2, GPIO4=CLK, GPIO13=ENABLE, GPIO14=DATA(SM16716)|[Tasmota Template](https://blakadder.github.io/templates/feit_rgb_a19.html)<br>If the bulb is not in the blinking state,<br>turn bulb On-Off-On-Off-On.||1M QIO
 |Globe|??|??|??|?|?|?|1M QIO
-|Luminea|E27|Home Control|ZX-2831-675|GPIO5: PWM1, GPIO12: PWM2|Produced for PEARL GmbH| | 1M QIO
+|Luminea|E27|Home Control|[ZX-2831-675](https://www.pearl.de/a-ZX2831-3103.shtml)|GPIO5: PWM1, GPIO12: PWM2|Produced for PEARL GmbH| | 1M QIO
+|Luminea|E14|RGBW Bulb 4,5Watt|[NX-4462-675](https://www.pearl.de/a-NX4462-3103.shtml)|GPIO5: PWM4, GPIO12: PWM2, GPIO14: PWM3, GPIO4: PWM1|Produced for PEARL GmbH| | 1M QIO
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
 |Mirabella|E27|Genio Wifi Dimmable Cool White|I002334|?|?|https://mirabellagenio.net.au/|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|https://mirabellagenio.net.au/|1MB
