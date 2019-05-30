@@ -36,7 +36,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |HugoAI|US|Mini Smart Socket|AWP02L-N|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|Tasmota Generic Module|?|1M DOUT|
 |Hyleton 313|UK|wifi smart plug|HLT-313|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
 |Hyleton 314|EU|wifi smart plug|HLT-314|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|LEDs do not show state of relais|?|1M QIO
-Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4 = Relay1i, GPIO5 = Button1, GPIO12 = Relay3i, GPIO13 = Relay2i, GPIO16 = Relay4i |?|?|1M QIO
+Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4 = Relay1i, GPIO5 = Button1, GPIO12 = Relay3i, GPIO13 = Relay2i, GPIO16 = Relay4i |https://blakadder.github.io/templates/hyleton_336.html|?|1M QIO
 ||Joywell|EU|4-Plug-Multi-Socket (Type F)|?|--|clearly Tuya, but c't-sample was destroyed when tested, so no GPIOs yet. Hard to flash via serial due to GPIO 0 being on the back of the module (blocked by relay)|N|1M DOUT|
 |Joinrun|EU|Smart Socket|W-DEXI|GPIO1: Button1n GPIO13: Led1 GPIO14: Relay1|?|?|?
 |KMC|US|4 Outlet WiFi|KT-KMC|GPIO 13 Relay 2, GPIO 14 Relay 3, GPIO 15 Relay 1, GPIO 16 Button|?|?|?
