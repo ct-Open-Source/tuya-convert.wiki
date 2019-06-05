@@ -129,7 +129,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
 |Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|CE smart Home WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
-|Gosund|US|120 Wi-Fi Smart Light Switch|KS-602S|GPIO0=Button1, GPIO1=Led1i(green), GPIO12=Relay1, GPIO14=Led2i(red)| | |1M|
+|Gosund|US|120 Wi-Fi Smart Light Switch|KS-602S|GPIO0=Button1, GPIO1=Led1i(green), GPIO12=Relay1, GPIO14=Led2i(red)|Works with Tasmota Generic Module| |1M|
 |[Kuled](https://www.amazon.com/gp/product/B079FDTG7T/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)|US|Smart Wifi Light Switch|KS-602S|GPIO0=Button1, GPIO12=Relay1, GPIO13=Led1|Use Tasmota Generic Module  NOTE: If you do not want LED on when switch is off, use Led1i for GPIO13  |?|1M QIO
 |Moes House|US|Smart Wall Switch 1-Gang|WF-WS01|GPIO3 = Button1, GPIO4 = Relay1, GPIO14 = Led1|Works with Tasmota Generic Module|?|1M|
 |Moes House|US|Smart Wall Switch 2-Gang|WF-WS02|GPIO2 = Led2, GPIO5 = Button2, GPIO12 = Button1, GPIO13 = Relay1, GPIO15 = Relay2, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
