@@ -19,7 +19,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
 |Blue Shark|US|Blue Shark Wifi Mini Plug|W-US003, MPV2RQ-US|pin 0 = blue LED (low=on), pin 13 = button (low = pressed), pin 15 = relay (high = on)|cheapest US outlet on amazon march 2019, WARNING: not UL/ETL listed! one of mine registers as "hot ground" and "open neutral" with my outlet tester! DO NOT BUY, UNSAFE|?|1M DOUT
 |Brilliant|AU|Smart Wifi Plug and USB Charger|20676/05|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic|?|1M DOUT
-|[cDream](https://www.amazon.de/gp/product/B07HJCHXX6)|EU|Smart WLAN Socket|NX-SM200|GPIO4: Led1, GPIO5: BL0937 CF, GPIO12: HLWBL SELi, GPIO13: Button1, GPIO14: NLWBL CF1, GPIO15: Relay1|[Template](https://blakadder.github.io/templates/nanxin_NX-SM200.html)|?|1M DOUT @ 40MHz|
+|[cDream](https://www.amazon.de/gp/product/B07HJCHXX6)|EU|Smart WLAN Socket|NX-SM200|GPIO4: Led1, GPIO5: BL0937 CF, GPIO12: HLWBL SELi, GPIO13: Button1, GPIO14: HLWBL CF1, GPIO15: Relay1|[Template](https://blakadder.github.io/templates/nanxin_NX-SM200.html)|?|1M DOUT @ 40MHz|
 |Coosa|EU|WiFi Smart Socket|?|GPIO4: LED2, GPIO5: LED1i, GPIO12:Relais 1, GPIO13:Button 1|Tasmota Generic|?|1M DOUT|
 |[Epicka](https://github.com/ct-Open-Source/tuya-convert/wiki/Epicka-Smart-Plug)|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
 |Etlephe|EU|Powerstrip|?|GPIO3=LED1i, GPIO4=Relay 4i, GPIO5=Button1, GPIO12=Relay2i, GPIO13=Relay3i, GPIO14=Relay1i, GPIO16=Relay5|?|?|?
