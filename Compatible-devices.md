@@ -10,7 +10,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |ablue|EU|Smart Plug|SP1|?|?|?|?|
 |Aicliv|US|Outdoor Smart Socket|AS2100|GPIO3: Relay3, GPIO4: Led2, GPIO12: Relay1, GPIO13: Button2, GPIO14: Relay2|Tasmota Generic||1M DOUT @ 40MHz|
 |AISIRER|EU|Smart Plug|AWP07L|?|works with Tasmota profile #45 (Blitzwolf)||1M DOUT @ 40MHz|
-|Alfawise|EU|Smart Plug|PE1004T|GPIO4: LED2, GPIO5: LED1i, GPIO12: Relay1, GPIO13:Button1|Works with Tasmota Generic Module|?|1M ???
+|Aicliv|US|Outdoor Smart Socket|AS2100|GPIO3: Relay3, GPIO4: Led2, GPIO12: Relay1, GPIO13: Button2, GPIO14: Relay2|Tasmota Generic||1M DOUT @ 40MHz|
+|Albohes|US|Outdoor Smart Socket Dual|PS-1602||GPIO0: Button1, GPIO5: Relay2, GPIO9: Button2, GPIO12: Relay1|?|?
 |Aneken|US|Smart Socket|SWA5|GPIO15: Relay1, GPIO13: Button1, GPIO2: LED1i|Tasmota Generic||1M DOUT|
 |ANIKUV|US|Mini Smart Outlet|YM-WS-1|GPIO12: LED1i GPIO13: Button1 GPIO15: Relay1|[Wifi-Smart-Plug-ANIKUV-Outlet](https://www.amazon.com/Wifi-Smart-Plug-ANIKUV-Outlet/dp/B075FVRSW6) Works with Tasmota Generic Module|?|1M DOUT|
 |Aplic / CSL|EU|Wifi Smart Socket|WDP 303075|?|Tasmota Profile 53|1M DOUT @ 40 MHz|
