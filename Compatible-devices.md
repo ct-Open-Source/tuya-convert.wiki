@@ -44,6 +44,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |KMC|US|4 Outlet WiFi|KT-KMC|GPIO 13 Relay 2, GPIO 14 Relay 3, GPIO 15 Relay 1, GPIO 16 Button|?|?|?
 |Kogan|AU|Wifi Smart Plug and power meter|-|GPIO0 (inverted) Switch button, GPIO14 Relay, GPIO13 (inverted) Status led, hlw8012 power meter: GPIO12 sel pin (inverted), GPIO4 CF pin, GPIO5 CF1 pin|Used Tasmota Generic to flash Esphome|?|1M QIO @ 40MHz|
 |Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
+|Koogeek|UK|KLUP1 Wifi Smart Plug with energy monitoring|KLUP1|??|<A href="https://blakadder.github.io/templates/kogeek_KLUP1.html">Template</A>|?
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
 |Luntak|US|Wifi Smart Plug|--|GPIO02 = LED GPIO13 = Button GPIO15 = Relay|Tasmota Generic|?|?
 |MartinJerry|US|mini Smart Plug|--|GPIO04 = Led1i GPIO12 = Relay1 GPIO13 = Button1|Tasmota Generic|?|?
