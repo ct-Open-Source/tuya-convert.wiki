@@ -126,7 +126,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |[Teckin SB50](https://www.amazon.ca/dp/B07KYJZ523/ref=twister_B07KD3W53F?_encoding=UTF8&psc=1)|E27|Smart LED Bulb|?|GPIO4: PWM4 (40), GPI12: PWM2 (38), GPI13: PWM3 (39), GPI14: PWM1 (37)|[Template](https://blakadder.github.io/templates/teckin-sb50.html)|?|1M DOUT @ 40MHz
 |[EXTSUD](https://www.amazon.it/gp/product/B07FKQ7N9Q/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)|E27|10W RGB Dimmerabile WiFi|?|?|AiLight 27 Profile|?|?
 |Arilux|E14|WiFi Smart Bulb|YX-L01C-E4|GPIO4=Data, GPIO5=DCKI|Uses a MY9291 LED Driver. ch0=w, ch1=b, ch2=g, ch3=r, ESP8266EX|?|1M QIO
-
+|Bomcosy/AOJA|E27|7W E27 RGB CW|?|GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO13: PWM5, GPIO14: PWM3|[Amazon.de](https://www.amazon.de/dp/B07DRGDP2T) [Amazon.co.uk](https://www.amazon.co.uk/dp/B07DRGDP2T) Template:{"NAME":"Generic","GPIO":[0,0,0,0,37,40,0,0,38,41,39,0,0],"FLAG":1,"BASE":18}|?|1M QIO @ 40MHz
 
 ## Switches/Dimmers
 
