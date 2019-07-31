@@ -108,6 +108,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 
 |Vendor|Socket-Type|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
+|ASZKJ|E27|Smart Bulb LED Wifi|SB001|Red: GPIO14, Green: GPIO12, Blue:GPIO13, White: GPIO4|Firmware updated already out the box||1M QIO
 |Blitzwolf|LED strip|Smart LED Light Strip|BW-LT11|GPIO0: Button1,GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO14: PWM3|US plug is also available. https://blakadder.github.io/templates/blitzwolf-bw-lt11.html||?
 |Globe|??|??|??|?|?|?|1M QIO
 |Feit|E26/E27|Smart Wifi Bulb Color|OM60/RGBW BPA800/RGBW|GPIO5=PWM1, GPIO12=PWM2, GPIO4=CLK, GPIO13=ENABLE, GPIO14=DATA(SM16716)|[Tasmota Template](https://blakadder.github.io/templates/feit_rgb_a19.html)<br>If the bulb is not in the blinking state,<br>turn bulb On-Off-On-Off-On.||1M QIO
