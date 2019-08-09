@@ -17,6 +17,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Aplic / CSL|EU|Wifi Smart Socket|WDP 303075|?|Tasmota Profile 53|1M DOUT @ 40 MHz|
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|1M DOUT
+|BlitzWolf|US|Smart Socket|BW-SHP3|?|[Tasmota Template](https://blakadder.github.io/templates/blitzwolf_SHP3.html)|N|1M DOUT
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
 |Blue Shark|US|Blue Shark Wifi Mini Plug|W-US003, MPV2RQ-US|pin 0 = blue LED (low=on), pin 13 = button (low = pressed), pin 15 = relay (high = on)|cheapest US outlet on amazon march 2019, WARNING: not UL/ETL listed! one of mine registers as "hot ground" and "open neutral" with my outlet tester! DO NOT BUY, UNSAFE|?|1M DOUT
 |Brilliant|AU|Smart Wifi Plug and USB Charger|20676/05|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic|?|1M DOUT
