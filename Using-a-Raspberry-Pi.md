@@ -5,7 +5,9 @@ Before running Tuya-Convert, **you need to disconnect the Pi from its Wi-Fi netw
 
 1. _Via GUI_: connect via VNC viewer, click the Wifi Icon, select your network and disconnect.
 2. _Via SSH/Terminal_: paste the command `sudo killall wpa_supplicant`
-3. _Via SSH/Terminal_: - type `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+3. _Via SSH/Terminal_: 
+
+                       - type `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 
                        - Delete the wifi network block including network={}
 
