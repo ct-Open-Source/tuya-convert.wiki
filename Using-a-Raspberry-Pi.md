@@ -8,7 +8,7 @@ Before running Tuya-Convert, you need to disconnect from your current Wi-Fi netw
 
 You can now follow the instructions on the main page.
 
-## Epicka Smart Plug
+## Pi Zero W (Epicka Smart Plug)
 Process to flash EPicka smart plugs  ( https://www.amazon.com/EPICKA-Mini-Wireless-Compatible-Assistant-Required/dp/B07BW9QB1G )
 
 I used a Pi Zero W to flash. Here are high level steps..
