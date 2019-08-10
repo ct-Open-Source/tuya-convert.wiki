@@ -15,6 +15,8 @@ Option 3. _Via SSH/Terminal_:
 
                        - Close the file (ctrl x, y, enter)
 
+                       - sudo reboot
+
 You can now follow the instructions on the main page.
 
 ## Pi Zero W (Epicka Smart Plug)
