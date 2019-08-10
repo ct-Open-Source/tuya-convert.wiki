@@ -1,3 +1,12 @@
+## Generic Install Instructions
+Before running Tuya-Convert, you need to disconnect from your current Wi-Fi network else the WiFi network will not start (or will not accept connections if broadcast). There are multiple ways of doing this: 
+**_Warning_** ***You will need to be connected via Ethernet or "USB Gadget mode" to continue use after disabling wifi.***
+1. _Via GUI_: connect via VNC viewer, click the Wifi Icon, select your network and disconnect.
+2. _Via SSH/Terminal_: paste the command `sudo killall wpa_supplicant`
+
+You can now follow the instructions on the main page.
+
+## Epicka Smart Plug
 Process to flash EPicka smart plugs  ( https://www.amazon.com/EPICKA-Mini-Wireless-Compatible-Assistant-Required/dp/B07BW9QB1G )
 
 I used a Pi Zero W to flash. Here are high level steps..
