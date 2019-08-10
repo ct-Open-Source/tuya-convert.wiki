@@ -7,11 +7,8 @@ To make the Pi forget your network via terminal (or SSH):
 2. Delete the wifi network block **including network={}**
 
 `network={`
-
         `ssid="MiMesh_31DC_CE23"`
-
         `psk="2Zambia3"`
-
 `}`
 
 3. Save changes (ctrl-x > y > enter)
