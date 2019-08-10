@@ -119,6 +119,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |Luminea|E27|Home Control|[ZX-2832-675](https://www.pearl.de/a-ZX2832-3103.shtml) LAV-100.rgbw|GPIO5: PWM4 (White)|Although this bulb is a true RGBW Bulb, no suiteable configuration for controlling RGB was found yet. | | 1M QIO
 |Luminea|E14|RGBW Bulb 4,5Watt|[NX-4462-675](https://www.pearl.de/a-NX4462-3103.shtml)|GPIO5: PWM4, GPIO12: PWM2, GPIO14: PWM3, GPIO4: PWM1|Produced for PEARL GmbH| | 1M QIO
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
+|Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm White)|I002333|GPIO13:PWM1|KMart, clamshell blister pack|?|1M QIO
 |Mirabella|E27|Genio Wifi Dimmable Cool White|I002334|?|?|https://mirabellagenio.net.au/|?|1M QIO
 |Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm White)|I002605|GPIO13:PWM1|Woolworths, cardboard packaging|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|https://mirabellagenio.net.au/|1MB
