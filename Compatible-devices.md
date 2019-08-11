@@ -122,6 +122,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |Lyasi|E27|Wifi Smart Birne|PT-BW09|DI=GPIO4,DCKI=GPIO5|?|?|1M QIO
 |Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm White)|I002333|GPIO13:PWM1|KMart, clamshell blister pack|?|1M QIO
 |Mirabella|E27|Genio Wifi Dimmable Cool White|I002334|?|?|https://mirabellagenio.net.au/|?|1M QIO
+|Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm Cool Day)|I002337|GPIO5:PWM1=Cold6500K, GPIO13:PWM2=Warm2700K|KMart, clamshell blister pack|?|1M QIO @40MHz
 |Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm White)|I002605|GPIO13:PWM1|Woolworths, cardboard packaging|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|https://mirabellagenio.net.au/|1MB
 |Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO4=CLK, GPIO5=PWM1 (warm White), GPIO13=ENABLE (color leds), GPIO14=DATA||-|?|1M QIO
