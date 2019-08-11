@@ -112,6 +112,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
 |ASZKJ|E27|Smart Bulb LED Wifi|SB001|Red: GPIO14, Green: GPIO12, Blue:GPIO13, White: GPIO4|Firmware updated already out the box||1M QIO
 |Blitzwolf|LED strip|Smart LED Light Strip|BW-LT11|GPIO0: Button1,GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO14: PWM3|US plug is also available. https://blakadder.github.io/templates/blitzwolf-bw-lt11.html||?
+|FCMILA|B22|Generic Dimmable RGBW 7W LED (Cold White)|TYWE3S|GPIO5:PWM1=White, GPIO4:PWM2=Red, GPIO12:PWM3=Green, GPIO14:PWM4=Blue|Used `git clone -b enhance-api https://github.com/kueblc/tuya-convert.git` @20190811|?|1M QIO @40MHz
 |Globe|??|??|??|?|?|?|1M QIO
 |Feit|E26/E27|Smart Wifi Bulb Color|OM60/RGBW BPA800/RGBW|GPIO5=PWM1, GPIO12=PWM2, GPIO4=CLK, GPIO13=ENABLE, GPIO14=DATA(SM16716)|[Tasmota Template](https://blakadder.github.io/templates/feit_rgb_a19.html)<br>If the bulb is not in the blinking state,<br>turn bulb On-Off-On-Off-On.||1M QIO
 |Globe|??|??|??|?|?|?|1M QIO
