@@ -16,6 +16,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |ANIKUV|US|Mini Smart Outlet|YM-WS-1|GPIO12: LED1i GPIO13: Button1 GPIO15: Relay1|[Wifi-Smart-Plug-ANIKUV-Outlet](https://www.amazon.com/Wifi-Smart-Plug-ANIKUV-Outlet/dp/B075FVRSW6) Works with Tasmota Generic Module|?|1M DOUT|
 |Aplic / CSL|EU|Wifi Smart Socket|WDP 303075|?|Tasmota Profile 53|1M DOUT @ 40 MHz|
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|?|?|?
+|Bestek|US|Smart Plug|MJR1011|GPIO4 = led1i(56) GPIO12 = Relay1(21) GPIO13 = Button1(17)|Tasmota Generic||1M DOUT @ 40MHz
 |BlitzWolf|EU|Smart Socket|BW-SHP2|?|Device profile already included in Tasmota|N|1M DOUT
 |BlitzWolf|US|Smart Socket|BW-SHP3|?|[Tasmota Template](https://blakadder.github.io/templates/blitzwolf_SHP3.html)|N|1M DOUT
 |BlitzWolf|EU|Smart Socket|BW-SHP6|?|Identical to BlitzWolf BW-SHP2|N|?
