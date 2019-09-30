@@ -6,6 +6,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Success?|Vendor|Area|Device Name|GPIOs|Notes|
 |--------|------|----|-----------|-----|-----|
+|Yes|Teckin|UK|SP23-2-D|||
 
 ## Lights
 
