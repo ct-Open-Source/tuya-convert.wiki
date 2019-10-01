@@ -15,7 +15,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Success?|Vendor|Area|Device Name|GPIOs|Notes|
 |--------|------|----|-----------|-----|-----|
 |Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255||
-|Yes|Bneta|ZA|IoT Smart WiFi LED Bulb|255,255,255,255,140,37,0,0,38,142,141,255,255||
+|Yes|Bneta|ZA|A60|255,255,255,255,140,37,0,0,38,142,141,255,255||
 ## Switches/Dimmers
 
 |Success?|Vendor|Area|Device Name|GPIOs|Notes|
