@@ -9,7 +9,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Teckin|EU|SP22||Without screws to open|
 |Yes|Teckin|UK|SP23-2-D|||
 |Yes|Gosund|EU|SP1|||
-
+|Yes|CE (Costco)|CA|Wifi power bar LTS-6A-W5|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i||
 
 ## Lights
 
