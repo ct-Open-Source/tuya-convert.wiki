@@ -10,6 +10,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Teckin|UK|SP23-2-D|||
 |Yes|Gosund|EU|SP1|||
 |Yes|CE (Costco)|CA|Wifi power bar LTS-6A-W5|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i||
+|Yes|Medion|AU|Smart Plug S85225|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1|-----|
 
 ## Lights
 
