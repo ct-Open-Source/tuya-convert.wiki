@@ -152,6 +152,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |Moes House|US|Smart Wall Switch 1-Gang|WF-WS01|GPIO3 = Button1, GPIO4 = Relay1, GPIO14 = Led1|Works with Tasmota Generic Module|?|1M|
 |Moes House|US|Smart Wall Switch 2-Gang|WF-WS02|GPIO2 = Led2, GPIO5 = Button2, GPIO12 = Button1, GPIO13 = Relay1, GPIO15 = Relay2, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
 |Moes House|US|Smart Wall Switch 3-Gang|WF-WS03|GPIO2 = Led3, GPIO3 = Button2, GPIO4 = Relay2, GPIO5 = Button3, GPIO12 = Button1, GPIO13 = Relay1, GPIO14 = Led2, GPIO15 = Relay3, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
+|Nova Digital|BR|Novadigital Interruptor Wifi Automação Residencial|MS101|?|?|?|?|
 |SRL|AU|Smart Light Switch - 1 Gang|SRL 1WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1,|Works with Tasmota Generic Module|?|1M
 |SRL|AU|Smart Light Switch - 2 Gang|SRL 2WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1, GPIO5: Button2, GPIO15: Relay2, GPIO16: Led2|Works with Tasmota Generic Module|?|1M
 |SRL|AU|Smart Light Switch - 3 Gang|SRL 3WW|GPIO12: Button1, GPIO13: Relay1, GPIO14: Led1, GPIO5: Button2, GPIO15: Relay2, GPIO16: Led2, GPIO3: button3, GPIO4: relay3, GPIO??: Led3|Works with Tasmota Generic Module|?|1M
