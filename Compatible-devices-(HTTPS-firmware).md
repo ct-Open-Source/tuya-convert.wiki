@@ -19,6 +19,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |--------|------|----|-----------|-----|-----|
 |Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255||
 |Yes|Bneta|ZA|A60|255,255,255,255,140,37,0,0,38,142,141,255,255||
+|Yes|Feit|US|BPA800/RGBW/AG/2(P)|255,255,255,255,37,38,255,255,141,142,140,255,255|Used tuya-convert development branch from commit 69ea7d3d2604e00c195c615223085bba3dd605f4.<br/>https://github.com/arendst/Sonoff-Tasmota/issues/6534#issuecomment-538788860|
 
 ## LED Strips
 
