@@ -4,47 +4,49 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 ## Sockets/Multi-sockets
 
-|Success?|Vendor|Area|Device Name|GPIOs|Notes|
-|--------|------|----|-----------|-----|-----|
-|Yes|Teckin|EU|SP22||Without screws to open|
-|Yes|Teckin|UK|SP23-2-D|||
-|Yes|Gosund|EU|SP1|||
-|Yes|CE (Costco)|CA|Wifi power bar LTS-6A-W5|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i||
-|Yes|Medion|AU|Smart Plug S85225|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1|-----|
-|Yes|AVATTO|EU|JH-G01E|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1||
-|Yes|BlitzWolf|CN|BW-SHP5|||
-|Yes|BlitzWolf|CN|BW-SHP6|||
-
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|--------|------|----|-----------|-----|-----|-----|
+|Yes|Teckin|EU|SP22|||Without screws to open|
+|Yes|Teckin|UK|SP23-2-D||||
+|Yes|Gosund|EU|SP1||||
+|Yes|CE (Costco)|CA|Wifi power bar LTS-6A-W5|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i|||
+|Yes|Medion|AU|Smart Plug S85225|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
+|Yes|AVATTO|EU|JH-G01E|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1|||
+|Yes|BlitzWolf|CN|BW-SHP5||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
+|Yes|BlitzWolf|CN|BW-SHP6||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
+|Yes|LSC|EU|Power Plug|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
 
 ## Lights
 
-|Success?|Vendor|Area|Device Name|GPIOs|Notes|
-|--------|------|----|-----------|-----|-----|
-|Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255||
-|Yes|Bneta|ZA|A60|255,255,255,255,140,37,0,0,38,142,141,255,255||
-|Yes|Feit|US|BPA800/RGBW/AG/2(P)|255,255,255,255,37,38,255,255,141,142,140,255,255|Used tuya-convert development branch from commit 69ea7d3d2604e00c195c615223085bba3dd605f4.<br/>https://github.com/arendst/Sonoff-Tasmota/issues/6534#issuecomment-538788860|
-|Yes|Generic|EU|ebay RGBCW GU10|0,255,0,255,40,0,0,0,38,39,37,0,0|LEDs turn on full brightness when no PWM signal is given (power on), see [ebay link](https://www.ebay.com/itm/GU10-Wifi-Smart-LED-Light-Bulb-For-Amazon-Alexa-Google-Home-Remote-Control-F3d/254298981417)|
-|Yes|LSC|EU|Filament E14|0,255,0,255,0,0,0,0,38,0,37,0,0||
-|Yes|LSC|EU|Filament M E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
-|Yes|LSC|EU|Filament L E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
-|Yes|LSC|EU|Filament XL E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
-|Yes|LSC|EU|Filament XXL E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
-|Yes|LSC|EU|RGBW E14|0,255,0,255,0,0,0,0,181,0,180,0,0|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)||
-|Yes|LSC|EU|RGBW GU10|0,255,0,255,0,0,0,0,181,0,180,0,0|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)||
-|No|LSC|EU|RGBW E27|n/a|Contains RTL8710BN||
-
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|--------|------|----|-----------|-----|-----|-----|
+|Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255|||
+|Yes|Bneta|ZA|A60|255,255,255,255,140,37,0,0,38,142,141,255,255|||
+|Yes|Feit|US|BPA800/RGBW/AG/2(P)|255,255,255,255,37,38,255,255,141,142,140,255,255||Used tuya-convert development branch from commit 69ea7d3d2604e00c195c615223085bba3dd605f4 [#6534](https://github.com/arendst/Sonoff-Tasmota/issues/6534#issuecomment-538788860)|
+|Yes|Generic|EU|ebay RGBCW GU10|0,255,0,255,40,0,0,0,38,39,37,0,0|![Generic GU10 WiFi](https://user-images.githubusercontent.com/10838968/66516493-6ab07080-eae1-11e9-8c79-1109199fa56b.jpg)|LEDs turn on full brightness when no PWM signal is given (power on), see [ebay link](https://www.ebay.com/itm/GU10-Wifi-Smart-LED-Light-Bulb-For-Amazon-Alexa-Google-Home-Remote-Control-F3d/254298981417)|
+|Yes|LSC|EU|Filament E14|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E14](https://user-images.githubusercontent.com/10838968/66515570-a1858700-eadf-11e9-884b-e085a64f6dd7.jpg)||
+|Yes|LSC|EU|Filament M E27|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E27 Normal](https://user-images.githubusercontent.com/10838968/66515403-608d7280-eadf-11e9-9e35-7c2b4ca85a6b.jpg)||
+|Yes|LSC|EU|Filament L E27|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E27 L](https://user-images.githubusercontent.com/10838968/66515571-a1858700-eadf-11e9-8fe6-533f4d320059.jpg)||
+|Yes|LSC|EU|Filament XL E27|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E27 XL](https://user-images.githubusercontent.com/10838968/66515572-a1858700-eadf-11e9-8543-ac65c5a57c30.jpg)||
+|Yes|LSC|EU|Filament XXL E27|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E27 XXL](https://user-images.githubusercontent.com/10838968/66515569-a1858700-eadf-11e9-8115-d173242a4927.jpg)||
+|Yes|LSC|EU|RGBW E14|0,255,0,255,0,0,0,0,181,0,180,0,0|![LSC Smart Connect - RGBW E14](https://user-images.githubusercontent.com/10838968/66515904-35efe980-eae0-11e9-85ce-58d5f0744619.jpg)|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)|
+|Yes|LSC|EU|RGBW GU10|0,255,0,255,0,0,0,0,181,0,180,0,0|![LSC Smart Connect - RGBW GU10](https://user-images.githubusercontent.com/10838968/66515897-35575300-eae0-11e9-8fa8-b19300a4548d.jpg)|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)|
+|No|LSC|EU|RGBW E27|n/a|![LSC Smart Connect - RGBW E27](https://user-images.githubusercontent.com/10838968/66515905-35efe980-eae0-11e9-8e7e-231bb01dbcdd.jpg)|Contains RTL8710BN|
+|No|LSC|EU|Ceiling Fixture|n/a|![LSC Smart Connect - Ceiling Fixture](https://user-images.githubusercontent.com/10838968/66515898-35575300-eae0-11e9-98d7-20472b266c99.jpg)|Contains RTL8710BN, but easily replaceable with ESP-12|
 
 ## LED Strips
 
-|Success?|Vendor|Area|Device Name|GPIOs|Notes|
-|--------|------|----|-----------|-----|-----|
-|Yes|LSC|EU|970750|51,255,255,255,37,255,255,255,38,40,39,255,255|IR Rules: https://www.mikrocontroller.net/attachment/430330/rules.text
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|--------|------|----|-----------|-----|-----|-----|
+|Yes|LSC|EU|970750|51,255,255,255,37,255,255,255,38,40,39,255,255|![LSC Smart Connect - LED Strip](https://user-images.githubusercontent.com/10838968/66515900-35575300-eae0-11e9-8ca2-c74981e4994b.jpg)|[IR Rules](https://www.mikrocontroller.net/attachment/430330/rules.text)
+
 ## Switches/Dimmers
 
-|Success?|Vendor|Area|Device Name|GPIOs|Notes|
-|--------|------|----|-----------|-----|-----|
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|--------|------|----|-----------|-----|-----|-----|
 
 ## Miscellaneous
 
-|Success?|Vendor|Area|Device Name|GPIOs|Notes|
-|--------|------|----|-----------|-----|-----|
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|--------|------|----|-----------|-----|-----|-----|
+|No|LSC|EU|Siren|n/a|![LSC Smart Connect - Siren](https://user-images.githubusercontent.com/10838968/66516935-781a2a80-eae2-11e9-9643-b2357c816b70.jpg)|Contains RTL8710BN, but easily replaceable with ESP-12|
