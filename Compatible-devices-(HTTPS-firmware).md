@@ -12,6 +12,9 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|CE (Costco)|CA|Wifi power bar LTS-6A-W5|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i||
 |Yes|Medion|AU|Smart Plug S85225|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1|-----|
 |Yes|AVATTO|EU|JH-G01E|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1||
+|Yes|BlitzWolf|CN|BW-SHP5|||
+|Yes|BlitzWolf|CN|BW-SHP6|||
+
 
 ## Lights
 
@@ -20,6 +23,16 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255||
 |Yes|Bneta|ZA|A60|255,255,255,255,140,37,0,0,38,142,141,255,255||
 |Yes|Feit|US|BPA800/RGBW/AG/2(P)|255,255,255,255,37,38,255,255,141,142,140,255,255|Used tuya-convert development branch from commit 69ea7d3d2604e00c195c615223085bba3dd605f4.<br/>https://github.com/arendst/Sonoff-Tasmota/issues/6534#issuecomment-538788860|
+|Yes|Generic|EU|ebay RGBCW GU10|0,255,0,255,40,0,0,0,38,39,37,0,0|LEDs turn on full brightness when no PWM signal is given (power on), see [ebay link](https://www.ebay.com/itm/GU10-Wifi-Smart-LED-Light-Bulb-For-Amazon-Alexa-Google-Home-Remote-Control-F3d/254298981417)|
+|Yes|LSC|EU|Filament E14|0,255,0,255,0,0,0,0,38,0,37,0,0||
+|Yes|LSC|EU|Filament M E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
+|Yes|LSC|EU|Filament L E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
+|Yes|LSC|EU|Filament XL E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
+|Yes|LSC|EU|Filament XXL E27|0,255,0,255,0,0,0,0,38,0,37,0,0||
+|Yes|LSC|EU|RGBW E14|0,255,0,255,0,0,0,0,181,0,180,0,0|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)||
+|Yes|LSC|EU|RGBW GU10|0,255,0,255,0,0,0,0,181,0,180,0,0|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)||
+|No|LSC|EU|RGBW E27|n/a|Contains RTL8710BN||
+
 
 ## LED Strips
 
