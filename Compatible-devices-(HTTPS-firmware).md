@@ -33,6 +33,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|LSC|EU|RGBW GU10|0,255,0,255,0,0,0,0,181,0,180,0,0|![LSC Smart Connect - RGBW GU10](https://user-images.githubusercontent.com/10838968/66515897-35575300-eae0-11e9-8fa8-b19300a4548d.jpg)|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)|
 |No|LSC|EU|RGBW E27|n/a|![LSC Smart Connect - RGBW E27](https://user-images.githubusercontent.com/10838968/66515905-35efe980-eae0-11e9-8e7e-231bb01dbcdd.jpg)|Contains RTL8710BN|
 |No|LSC|EU|Ceiling Fixture|n/a|![LSC Smart Connect - Ceiling Fixture](https://user-images.githubusercontent.com/10838968/66515898-35575300-eae0-11e9-98d7-20472b266c99.jpg)|Contains RTL8710BN, but easily replaceable with ESP-12|
+|Yes|Teckin|EU|SP50 Smart RGB Bulb E27|||uses Protocol 2.2|
 
 ## LED Strips
 
