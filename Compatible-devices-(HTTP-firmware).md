@@ -118,7 +118,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |FCMILA|B22|Generic Dimmable RGBW 7W LED (Cold White)|TYWE3S|GPIO5:PWM1=White, GPIO4:PWM2=Red, GPIO12:PWM3=Green, GPIO14:PWM4=Blue|Used `git clone -b enhance-api https://github.com/kueblc/tuya-convert.git` @20190811|?|1M QIO @40MHz
 |Globe|??|??|??|?|?|?|1M QIO
 |Geeni|E26|Prisma 1050|GN-BW944-999| GPIO04: SM16716 CLK; GPIO05: PMW1;  GPIO13: SM16716 PWR; GPIO14:SM16716 DAT| | |1M QIO
-|Feit|E26/E27|Smart Wifi Bulb Color|OM60/RGBW BPA800/RGBW|GPIO5=PWM1, GPIO12=PWM2, GPIO4=CLK, GPIO13=ENABLE, GPIO14=DATA(SM16716)|[Tasmota Template](https://blakadder.github.io/templates/feit_rgb_a19.html)<br>If the bulb is not in the blinking state,<br>turn bulb On-Off-On-Off-On.||1M QIO
+|Feit|E26/E27|Smart Wifi Bulb Color|OM60/RGBW BPA800/RGBW|GPIO5=PWM1, GPIO12=PWM2, GPIO4=CLK, GPIO13=ENABLE, GPIO14=DATA(SM16716)|[Tasmota Template](https://blakadder.github.io/templates/feit_electric-OM60RGBWCAAG.html)<br>If the bulb is not in the blinking state,<br>turn bulb On-Off-On-Off-On.||1M QIO
 |Globe|??|??|??|?|?|?|1M QIO
 |Lohas|E14|Smart Bulb LED Wifi|LH-ZN123-2-2700|MY9291: Data pin: GPIO13, Clock Pin: GPIO15|Firmware updated on one, but not on the other. Uses an MY9291 driver||1M QIO
 |Luminea|E27|Home Control|[ZX-2831-675](https://www.pearl.de/a-ZX2831-3103.shtml)|GPIO5: PWM1, GPIO12: PWM2|Produced for PEARL GmbH| | 1M QIO
