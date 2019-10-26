@@ -16,6 +16,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|BlitzWolf|CN|BW-SHP6||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
 |Yes|LSC|EU|Power Plug|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
 |Yes|Brilliant|AU|Smart Wifi Plug and USB Charger 20676/05|5: Relay1, 13: Led1i, 14: Button1|![Brilliant Smart Wifi Plug with USB photo](https://i.ebayimg.com/images/g/HpQAAOSwf9Rc0haw/s-l640.jpg)||
+|Yes|Neo|EU|Coolcam 16A|||
 
 ## Lights
 
