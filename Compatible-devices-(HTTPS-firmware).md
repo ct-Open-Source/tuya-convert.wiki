@@ -6,17 +6,17 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
-|Yes|Teckin|EU|SP22|||Without screws to open|
-|Yes|Teckin|UK|SP23-2-D||||
-|Yes|Gosund|EU|SP1||||
-|Yes|CE (Costco)|CA|Wifi power bar LTS-6A-W5|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i|||
-|Yes|Medion|AU|Smart Plug S85225|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
-|Yes|AVATTO|EU|JH-G01E|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1|||
-|Yes|BlitzWolf|CN|BW-SHP5||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
-|Yes|BlitzWolf|CN|BW-SHP6||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
-|Yes|LSC|EU|Power Plug|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
-|Yes|Brilliant|AU|Smart Wifi Plug and USB Charger 20676/05|5: Relay1, 13: Led1i, 14: Button1|![Brilliant Smart Wifi Plug with USB photo](https://i.ebayimg.com/images/g/HpQAAOSwf9Rc0haw/s-l640.jpg)||
-|Yes|Neo|EU|Coolcam 16A|||
+|Yes|AVATTO|EU|[JH-G01E](https://blakadder.github.io/templates/avatto_JH-G01E.html)|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1|||
+|Yes|BlitzWolf|CN|[BW-SHP5](https://blakadder.github.io/templates/blitzwolf_SHP5.html)||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
+|Yes|BlitzWolf|CN|[BW-SHP6](https://blakadder.github.io/templates/blitzwolf_SHP6.html)||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
+|Yes|Brilliant|AU|[Smart Wifi Plug and USB Charger 20676/05](https://blakadder.github.io/templates/brilliant_plug.html)|5: Relay1, 13: Led1i, 14: Button1|![Brilliant Smart Wifi Plug with USB photo](https://i.ebayimg.com/images/g/HpQAAOSwf9Rc0haw/s-l640.jpg)||
+|Yes|CE (Costco)|CA|[Wifi power bar LTS-6A-W5](https://blakadder.github.io/templates/ce_smart_home_LTS-6A-W5.html)|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i|||
+|Yes|Gosund|EU|[SP1](https://blakadder.github.io/templates/gosund_SP1.html)||||
+|Yes|LSC|EU|[Power Plug](https://blakadder.github.io/templates/lsc_smart_connect.html)|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
+|Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
+|Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a.html)|||
+|Yes|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)||||
+|Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
 
 ## Lights
 
