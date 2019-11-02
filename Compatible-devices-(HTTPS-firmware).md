@@ -17,6 +17,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
 |Yes|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)||||
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
+|No|Teckin|CA|SP10|Not using ESP82XX, FW 1.0.3|||
 
 ## Lights
 
