@@ -13,4 +13,4 @@
 |`Socket error on client P1, disconnecting` in mqtt log|Older versions of `tuya-convert` do not disconnect from the broker properly|Not an issue, will not impact the process whatsoever|
 |`WARNING: it appears this device does not use an ESP82xx and therefore cannot install ESP based firmware` in web log|Device uses a different microcontroller|Nothing else we can do, return the device or use it as is. You will not be able to flash Tasmota or other ESP based firmware, even over wire.|
 |`vtrust-flash` rejects subsequent connections after the first|`hostapd` is broken on some Raspberry Pi builds ([#241](https://github.com/ct-Open-Source/tuya-convert/issues/241))|See [raspberrypi/firmware#1117](https://github.com/raspberrypi/firmware/issues/1117)|
-
+|Repeated requests for `tuya.device.dynamic.config.get` in the web log|Device may be rejecting the fake `schema`|Try to obtain the real schema using `tuyapi` or by capturing the official registration through `tcpdump` and open an issue with this information|
