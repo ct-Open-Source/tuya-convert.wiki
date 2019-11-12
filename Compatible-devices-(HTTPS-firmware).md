@@ -12,7 +12,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Brilliant|AU|[Smart Wifi Plug and USB Charger 20676/05](https://blakadder.github.io/templates/brilliant_plug.html)|5: Relay1, 13: Led1i, 14: Button1|![Brilliant Smart Wifi Plug with USB photo](https://i.ebayimg.com/images/g/HpQAAOSwf9Rc0haw/s-l640.jpg)||
 |Yes|CE (Costco)|CA|[Wifi power bar LTS-6A-W5](https://blakadder.github.io/templates/ce_smart_home_LTS-6A-W5.html)|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i|||
 |Yes|Gosund|EU|[SP1](https://blakadder.github.io/templates/gosund_SP1.html)||||
-|Yes|Gosund|EU|[SP111](https://blakadder.github.io/templates/gosund_SP111.html)||||
+|Yes|Gosund|EU|[SP111](https://blakadder.github.io/templates/gosund_SP111.html)|||Original version with 2300W max|
+|Yes|Gosund|EU|[SP111 v2](https://blakadder.github.io/templates/gosund_SP111_v2.html)|||"New" version of the SP111, 3450W max|
 |Yes|LSC|EU|[Power Plug](https://blakadder.github.io/templates/lsc_smart_connect.html)|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
