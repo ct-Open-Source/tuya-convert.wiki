@@ -7,6 +7,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
 |Yes|AVATTO|EU|[JH-G01E](https://blakadder.github.io/templates/avatto_JH-G01E.html)|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1|||
+|Yes|Bakibo|EU|TP2201|||Use "Teckin" module|
 |Yes|BlitzWolf|CN|[BW-SHP5](https://blakadder.github.io/templates/blitzwolf_SHP5.html)||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
 |Yes|BlitzWolf|CN|[BW-SHP6](https://blakadder.github.io/templates/blitzwolf_SHP6.html)||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
 |Yes|Brilliant|AU|[Smart Wifi Plug and USB Charger 20676/05](https://blakadder.github.io/templates/brilliant_plug.html)|5: Relay1, 13: Led1i, 14: Button1|![Brilliant Smart Wifi Plug with USB photo](https://i.ebayimg.com/images/g/HpQAAOSwf9Rc0haw/s-l640.jpg)||
