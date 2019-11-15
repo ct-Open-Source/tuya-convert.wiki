@@ -140,6 +140,7 @@ Tellur|EU|Powerstrip|TLL331031|GPIO13 = Relay1, GPIO4 = Relay2, GPIO5 = Relay3, 
 |[EXTSUD](https://www.amazon.it/gp/product/B07FKQ7N9Q/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)|E27|10W RGB Dimmerabile WiFi|?|?|AiLight 27 Profile|?|?
 |Arilux|E14|WiFi Smart Bulb|YX-L01C-E4|GPIO4=Data, GPIO5=DCKI|Uses a MY9291 LED Driver. ch0=w, ch1=b, ch2=g, ch3=r, ESP8266EX|?|1M QIO
 |Bomcosy/AOJA|E27|7W E27 RGB CW|?|GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO13: PWM5, GPIO14: PWM3|[Amazon.de](https://www.amazon.de/dp/B07DRGDP2T) [Amazon.co.uk](https://www.amazon.co.uk/dp/B07DRGDP2T) Template:{"NAME":"Generic", "GPIO":[0,0,0,0,37,40,0,0,38,41,39,0,0], "FLAG":1, "BASE":18}|?|1M QIO @ 40MHz
+|[Swisstone SH 340](https://www.amazon.de/LED-Leuchtmittel-Multicolor-sprachsteuerbar-kompatibel-340/dp/B07G5X4F7F/ref=sr_1_1?__mk_de_DE=ÅMÅŽÕÑ&keywords=Swisstone+SH+340&qid=1573831830&sr=8-1)|E27|9 W E27 RGBW - 806 Lumen|?|GPIO4: SM16716 CLK (140); GPIO5: PWM1 (37); GPIO13: SM16716 PWR (142); GPIO14: SM16716 DAT (114); ADC0: Analog (1)|Based on SYF05 (69); Use the following template: {"NAME":"SH 340","GPIO":[0,0,0,0,140,37,0,0,0,142,141,0,0],"FLAG":1,"BASE":69}|?|? 
 
 ## Switches/Dimmers
 
@@ -161,6 +162,7 @@ Tellur|EU|Powerstrip|TLL331031|GPIO13 = Relay1, GPIO4 = Relay2, GPIO5 = Relay3, 
 |SRL|AU|Smart Light Switch - 4 Gang|SRL 4WW|GPIO16: Button1, GPIO14: Relay1, GPIO??: Led1, GPIO3: Button2, GPIO4: Relay2, GPIO??: Led2, GPIO5: button3, GPIO5: relay3, GPIO??: Led3, GPIO12: button4, GPIO13: relay4, GPIO??: Led4|Works with Tasmota Generic Module|?|1M
 |[Smart Life](https://www.aliexpress.com/item/All-compatible-Smart-WiFi-wall-switch-for-home-light-remote-control-Alexa-compatible-switch-for-intelligent/32947679016.html?spm=a2g0s.9042311.0.0.f6f24c4d2ei9cP)|EU|Smart Wall Switch 3 Gang|CD302|GPIO13=Relay1, GPIO3(RX)=Button1, GPIO14=Led1i, GPIO15=Relay2, GPIO12=Button2, GPIO16=Led2i, GPIO4=Relay3, GPIO5=Button3, GPIO1=Led3i, GPIO0=Led4 (Red)|Works with Tasmota Generic Module|?|1M QIO
 |[TONBUX](https://www.amazon.com/gp/product/B07FFVG67H/)|US|Smart Light Switch|AMZ180648|?|Works with Tasmota Generic Module|?|1M QIO
+
 
 ## Miscellaneous
 
