@@ -109,6 +109,7 @@ Tellur|EU|Powerstrip|TLL331031|GPIO13 = Relay1, GPIO4 = Relay2, GPIO5 = Relay3, 
 |GREFIC|EU|Mini Smart Plug|Gd003100|GPIO4 = Relay1, GPIO5 = Button1, GPIO12 = Led1i|All is working|Tasmota generic (18)|1M QIO @40MHz
 |Woox|EU|Smart Plug|R5024| GPIO15: Relay, GPIO2: Led, GPIO13: Button| | | |
 |ZEOOTA|EU|Smart Power Strip|Tasmota Generic (18)|GPIO1: Led1i, GPIO3: Button 1 (17), GPIO4: Relay2 (22), GPIO5: Relay1 (21) GPIO12: Relay3 (23) GPIO13: Relay4 (24) GPIO14: Relay5 (25)|Can be bought on [AliExpress](https://www.aliexpress.com/item/Wifi-Smart-Power-Strip-4-EU-Outlets-Plug-Socket-with-USB-4-Charging-Port-App-Voice/32864686078.html?spm=a2g0z.10010108.1000001.12.4f10788cZ6weOS), works well with default Tasmota included in the package.|?|?
+|[Swisstone SH 100](https://www.amazon.de/Swisstone-100-WiFi-Steckdose-Sprachsteuerbar-Kindersicherung-weiß/dp/B07GD3WKVL/ref=sr_1_5?__mk_de_DE=ÅMÅŽÕÑ&keywords=Swisstone+SH+100&qid=1573832717&sr=8-5)|EU| WiFi Smart Plug|?|GPIO12: Relay1 (21); GPIO13: Button1 (17)|Based on Generic(18) module; Use the following template: {"NAME":"SH 100","GPIO":[255,255,255,255,255,255,255,255,21,17,255,255,255],"FLAG":15,"BASE":18}|?|?
 
 ## Lights
 
