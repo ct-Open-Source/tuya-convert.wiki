@@ -16,6 +16,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Gosund|EU|[SP1](https://blakadder.github.io/templates/gosund_SP1.html)||||
 |Yes|Gosund|EU|[SP111](https://blakadder.github.io/templates/gosund_SP111.html)|||Original version with 2300W max|
 |Yes|Gosund|EU|[SP111 v2](https://blakadder.github.io/templates/gosund_SP111_v2.html)|||"New" version of the SP111, 3450W max|
+|Yes|Generic|EU|ebay Mini Smart Socket - RGBW, USB||![Mini Smart Socket]()|LED night-light with USB charging socket and 10A relay|
 |Yes|LSC|EU|[Power Plug](https://blakadder.github.io/templates/lsc_smart_connect.html)|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
