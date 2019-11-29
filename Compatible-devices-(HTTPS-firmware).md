@@ -20,7 +20,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|LSC|EU|[Power Plug](https://blakadder.github.io/templates/lsc_smart_connect.html)|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
-|Yes+|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||New version with non-ESP chip on the market|
+|Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
 |No|Teckin|CA|SP10|||Not using ESP82XX, FW 1.0.3, Previous version has been seen with ESP|
 |No|ZooZee|EU|[SE131](https://blakadder.github.io/templates/zoozee_SE131.html)||Not using ESP82XX|
