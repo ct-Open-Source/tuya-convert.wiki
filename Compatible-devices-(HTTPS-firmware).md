@@ -57,6 +57,12 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
 
+## Fans
+
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|--------|------|----|-----------|-----|-----|-----|
+|No|Arlec|AU|Grid Connect 40cm SMART Pedestal Fan |||Does not use ESP82XX|
+
 ## Miscellaneous
 
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
