@@ -147,9 +147,10 @@ Tellur|EU|Powerstrip|TLL331031|GPIO13 = Relay1, GPIO4 = Relay2, GPIO5 = Relay3, 
 
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:|
-|Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
-|Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Costco/CE|CA|Smart Dimmer Switch|CE smart Home WF500D|GPIO13=Tuya RX, GPIO15=Tuya TX|use Tasmota Tuya Dimmer (54) |?|?
+|Costco/CE|US|Smart Dimmer Switch|1248524|?|-|?|?
+|Costco/Feit|US|Wi-Fi Smart Dimmer|ITM./ART. 1358969|GPIO3=Tuya RX, GPIO1=Tuya TX|use Tasmota Tuya Dimmer (54) |dimmer fnId=21 is set for dpId=2|?
+|Martin Jerry|US|Smart Dimmer|?|?|-|?|?
 |Gosund|US|120 Wi-Fi Smart Light Switch|KS-602S|GPIO0=Button1, GPIO1=Led1i(green), GPIO12=Relay1, GPIO14=Led2i(red)|Works with Tasmota Generic Module| |1M|
 |[Kuled](https://www.amazon.com/gp/product/B079FDTG7T/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)|US|Smart Wifi Light Switch|KS-602S|GPIO0=Button1, GPIO12=Relay1, GPIO13=Led1|Use Tasmota Generic Module  NOTE: If you do not want LED on when switch is off, use Led1i for GPIO13  |?|1M QIO
 |[Meamor](https://www.amazon.de/gp/product/B07F9YYB49)|EU|Smart Wall Switch 3 Gang|CD302|see Smart Life CD302 below|Works with Tasmota Generic Module|?|1M QIO
