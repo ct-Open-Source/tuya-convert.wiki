@@ -19,7 +19,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Generic|EU|[ebay Mini Smart Socket - RGBW, USB](https://blakadder.github.io/templates/mini-smart-socket.html)||![Mini Smart Socket](https://user-images.githubusercontent.com/13064701/69457976-996f6700-0d6e-11ea-82fa-60e97bd85634.png)|LED night-light with USB charging socket and 10A relay|
 |No|Generic|UK|[Smart Plug with Energy Monitoring - G type plug](https://www.amazon.ae/gp/product/B07Y3YVWK3)||![Bad Type G Smart Plug](https://user-images.githubusercontent.com/35885181/69918118-62164f80-142b-11ea-8880-936cc6494536.jpg)|Purchased in UAE, Tuya-Convert failed with logs saying it isn't ESP82xx-based.|
 |Yes|LSC|EU|[Power Plug](https://blakadder.github.io/templates/lsc_smart_connect.html)|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)||
-|Yes|Luminea|EU|[NX-4491](https://www.luminea.info/WLAN-Steckdose-fuer-Amazon-Alexa-und-Google-Home-1-NX-4491-919.shtml)|||Sold by Pearl as "SF-450.avs"|
+|Yes|Luminea|EU|[NX-4491](https://www.luminea.info/WLAN-Steckdose-fuer-Amazon-Alexa-und-Google-Home-1-NX-4491-919.shtml)|Configure by Template; 2: LED1i, 13: Button1, 15: Relay1||Sold by Pearl as "SF-450.avs"|
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
 |Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
