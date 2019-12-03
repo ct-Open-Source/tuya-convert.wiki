@@ -31,7 +31,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |[EVA LOGIK](https://www.amazon.com/Socket-Outlet-Compatible-Google-Control/dp/B06XZ3J66L)|US|Mini Smart Plug|NWF001|GPIO1: Button1, GPIO13: Led1, GPIO14:Relay1|
 |GDTech|US|WiFi Mini Plug|MPV2RO-US|GPIO1: Button1 (Inverted), GPIO13: LED1 (Inverted), GPIO14: Relay1|?|?|1M DOUT
 |Geekbes|US|Mini Smart Socket|YM-WS-1|GPIO1: Button1, GPIO13: LED1, GPIO14: Relay1|Works with Tasmota Generic Module|?|1M ???
-|Globe|CA|Smart Plug|50000|??|Tasmota Generic|
+|Globe|CA|Smart Plug|50000|GPIO4: LED1i(56), GPIO12: Relay1(21), GPIO14: Button1(17)|Tasmota Generic|
 |Gosund|EU|Smart Plug|SP111|?|works with Tasmota profile `#45 (BlitzWolf SHP2)`|?|1M DOUT|
 |Gosund|EU|Smart Plug|SP1 (2200W/10A)|GPIO02: BLUE, GPIO05: CF PIN, GPIO12: SEL PIN, GPIO13: Button1, GPIO14: CF1 PIN, GPIO15: Relay|?|?|?|
 |Gosund|EU|Smart Plug|SP1|GPIO1: Blue LED, GPIO13: Red LED, GPIO14: Relay, GPIO3: Button, GPIO4&5: hlw8012|-|?|1M DOUT @ 40mhz (ESP8285)|
