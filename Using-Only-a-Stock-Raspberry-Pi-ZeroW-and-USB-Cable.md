@@ -93,7 +93,7 @@ You're now connected to your Raspberry Pi Zero via the USB cable and the Raspber
 After flashing your Tuya devices, be sure to shut down the Raspberry Pi properly (`$ sudo shutdown now`).  
 
 ## Optional Housekeeping
-* Remove your Wi-Fi network configuration by deleting `/etc/wpa_supplicant/wpa_supplicant.conf`  
+* Remove your Wi-Fi network configuration by deleting or renaming `/etc/wpa_supplicant/wpa_supplicant.conf`  
   The Wi-Fi interface will be used by `Tuya-Convert`. You will connect to the Raspberry Pi with the wired USB Serial Gadget and will no longer want it to connect to your Wi-Fi network automatically.
 * Disable SSH
   ```
