@@ -22,6 +22,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Luminea|EU|[NX-4491](https://www.luminea.info/WLAN-Steckdose-fuer-Amazon-Alexa-und-Google-Home-1-NX-4491-919.shtml)|Configure by Template; 2: LED1i, 13: Button1, 15: Relay1||Sold by Pearl as "SF-450.avs"|
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
+|No|Nooie|US|PA10|||UNSUPPORTED: Non-ESP chip (RTL8710BN)|
 |Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
 |No|Teckin|CA|SP10|||Not using ESP82XX, FW 1.0.3, Previous version has been seen with ESP|
