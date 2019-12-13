@@ -60,7 +60,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
-|Yes|MoesHouse|CN|MS-105 (rev.2?)|?|<img src="https://user-images.githubusercontent.com/13876030/70728594-ffae3080-1d01-11ea-8a5b-c7d5f25ae9ff.jpg" width="100px"/><img src="https://user-images.githubusercontent.com/13876030/70728853-6e8b8980-1d02-11ea-9a84-ad81d7b21922.jpg" width="100px"/><img src="https://user-images.githubusercontent.com/13876030/70728857-70554d00-1d02-11ea-81c3-2bece9bbf85c.jpg" width="100px"/>|1 Gang Dimmer looks different as compared to most sources I found|
+|Yes|MoesHouse|CN|MS-105 (rev.2?)| GPIO01 = TuyaTX (107), GPIO03 = TuyaRX (108) |<img src="https://user-images.githubusercontent.com/13876030/70728594-ffae3080-1d01-11ea-8a5b-c7d5f25ae9ff.jpg" width="100px"/><img src="https://user-images.githubusercontent.com/13876030/70728853-6e8b8980-1d02-11ea-9a84-ad81d7b21922.jpg" width="100px"/><img src="https://user-images.githubusercontent.com/13876030/70728857-70554d00-1d02-11ea-81c3-2bece9bbf85c.jpg" width="100px"/>|This 1 Gang Dimmer looks different from most sources I could find.|
 
 ## Fans
 
