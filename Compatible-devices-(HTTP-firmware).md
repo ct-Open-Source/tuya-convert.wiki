@@ -15,6 +15,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Aneken|US|Smart Socket|SWA5|GPIO15: Relay1, GPIO13: Button1, GPIO2: LED1i|Tasmota Generic||1M DOUT|
 |ANIKUV|US|Mini Smart Outlet|YM-WS-1|GPIO12: LED1i GPIO13: Button1 GPIO15: Relay1|[Wifi-Smart-Plug-ANIKUV-Outlet](https://www.amazon.com/Wifi-Smart-Plug-ANIKUV-Outlet/dp/B075FVRSW6) Works with Tasmota Generic Module|?|1M DOUT|
 |Aplic / CSL|EU|Wifi Smart Socket|WDP 303075|?|Tasmota Profile 53|1M DOUT @ 40 MHz|
+|Arlec|AU|Smart Plug In Socket With Grid Connect|PC189HA|GPIO4: Blue LED, GPIO12: Relay, GPIO13: Red LED, GPIO14: Button|||
 |[AUKEY](https://smile.amazon.com/gp/product/B07CC9S4MS)|US|Wi-Fi Smart Plug|SH-PA1|GPIO2: Led2i, GPIO13: Button1, GPIO15: Relay1|[Tasmota Template](https://blakadder.github.io/templates/aukey_SH-PA1.html)|?|?|
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|Tasmota Template: {"NAME": "Avatar AWP07L", "GPIO": [56,255,255,255,0,134,0,0,131,17,132,21,0], "FLAG": 0, "BASE": 45}|?|?
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP08L|GPIO03: Led1i, GPIO13: Button1, GPIO15: Relay1|?|?|1M DOUT @ 40MHz
