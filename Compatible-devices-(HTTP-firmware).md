@@ -15,7 +15,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Aneken|US|Smart Socket|SWA5|GPIO15: Relay1, GPIO13: Button1, GPIO2: LED1i|Tasmota Generic||1M DOUT|
 |ANIKUV|US|Mini Smart Outlet|YM-WS-1|GPIO12: LED1i GPIO13: Button1 GPIO15: Relay1|[Wifi-Smart-Plug-ANIKUV-Outlet](https://www.amazon.com/Wifi-Smart-Plug-ANIKUV-Outlet/dp/B075FVRSW6) Works with Tasmota Generic Module|?|1M DOUT|
 |Aplic / CSL|EU|Wifi Smart Socket|WDP 303075|?|Tasmota Profile 53|1M DOUT @ 40 MHz|
-|Arlec|AU|Smart Plug In Socket With Grid Connect|PC189HA|GPIO4: Blue LED, GPIO12: Relay, GPIO13: Red LED, GPIO14: Button|||
+|Arlec|AU|Smart Plug In Socket With Grid Connect|PC189HA|GPIO4: Blue LED (inverted), GPIO12: Relay, GPIO13: Red LED (inverted), GPIO14: Button (inverted)|||
 |[AUKEY](https://smile.amazon.com/gp/product/B07CC9S4MS)|US|Wi-Fi Smart Plug|SH-PA1|GPIO2: Led2i, GPIO13: Button1, GPIO15: Relay1|[Tasmota Template](https://blakadder.github.io/templates/aukey_SH-PA1.html)|?|?|
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP07L|?|Tasmota Template: {"NAME": "Avatar AWP07L", "GPIO": [56,255,255,255,0,134,0,0,131,17,132,21,0], "FLAG": 0, "BASE": 45}|?|?
 |Avatar Controls|EU|Mini Smart Wifi Plug|AWP08L|GPIO03: Led1i, GPIO13: Button1, GPIO15: Relay1|?|?|1M DOUT @ 40MHz
@@ -27,7 +27,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Brilliant|AU|Smart Wifi Plug and USB Charger|20676/05|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic.  New devices have the patched firmware and will not convert OTA |?|1M DOUT
 |[cDream](https://www.amazon.de/gp/product/B07HJCHXX6)|EU|Smart WLAN Socket|NX-SM200|GPIO4: Led1, GPIO5: BL0937 CF, GPIO12: HLWBL SELi, GPIO13: Button1, GPIO14: HLWBL CF1, GPIO15: Relay1|[Template](https://blakadder.github.io/templates/nanxin_NX-SM200.html)|?|1M DOUT @ 40MHz|
 |Coosa|EU|WiFi Smart Socket|?|GPIO4: LED2, GPIO5: LED1i, GPIO12:Relais 1, GPIO13:Button 1|Tasmota Generic|?|1M DOUT|
-|DETA|AU|Rewireable Smart Plug|6930HA|GPIO1: Switch, GPIO13: LED, GPIO14: Relay||||
+|DETA|AU|Rewireable Smart Plug|6930HA|GPIO1: Button (inverted), GPIO13: LED (inverted), GPIO14: Relay||||
 |[Epicka](https://github.com/ct-Open-Source/tuya-convert/wiki/Epicka-Smart-Plug)|US|Smart Plug|WP1000|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic|
 |Etlephe|EU|Powerstrip|?|GPIO3=LED1i, GPIO4=Relay 4i, GPIO5=Button1, GPIO12=Relay2i, GPIO13=Relay3i, GPIO14=Relay1i, GPIO16=Relay5|?|?|?
 |[EVA LOGIK](https://www.amazon.com/Socket-Outlet-Compatible-Google-Control/dp/B06XZ3J66L)|US|Mini Smart Plug|NWF001|GPIO1: Button1, GPIO13: Led1, GPIO14:Relay1|
