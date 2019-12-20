@@ -11,6 +11,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Bakibo|EU|TP2201|||Use "Teckin" module|
 |Yes|BlitzWolf|CN|[BW-SHP5](https://blakadder.github.io/templates/blitzwolf_SHP5.html)||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
 |Yes|BlitzWolf|CN|[BW-SHP6](https://blakadder.github.io/templates/blitzwolf_SHP6.html)||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
+|Yes|BN-Link|US|[BNC-60](https://templates.blakadder.com/bn-link_bnc-60.html)||![BN-Link - BNC-60](https://images-na.ssl-images-amazon.com/images/I/31CZNuAeZaL._SY90_.jpg)||
 |Yes|Brilliant|AU|[Smart Wifi Plug and USB Charger 20676/05](https://blakadder.github.io/templates/brilliant_plug.html)|5: Relay1, 13: Led1i, 14: Button1|![Brilliant Smart Wifi Plug with USB photo](https://i.ebayimg.com/images/g/HpQAAOSwf9Rc0haw/s-l640.jpg)||
 |Yes|CE (Costco)|CA|[Wifi power bar LTS-6A-W5](https://blakadder.github.io/templates/ce_smart_home_LTS-6A-W5.html)|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i|||
 |Yes|Dwfeng|US|[Amazon Wifi smart plug 2 packs](https://www.amazon.com/Switch-Compatible-Google-Control-DWFeng/dp/B07J4QK88D)|[GPIOs](https://github.com/superm1/esphome-devices/blob/master/images/tasmota.png)||See https://github.com/superm1/esphome-devices for more information|
