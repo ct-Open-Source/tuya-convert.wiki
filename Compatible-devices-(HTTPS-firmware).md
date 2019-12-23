@@ -37,7 +37,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |--------|------|----|-----------|-----|-----|-----|
 |Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255|||
 |Yes|Bneta|ZA|A60|255,255,255,255,140,37,0,0,38,142,141,255,255|||
-|Yes|Bneta|ZA|IO-WIFI60-E27P|255,255,255,255,37,40,255,255,38,41,39,255,255|||
+|Yes|Bneta|ZA|IO-WIFI60-E27P|255,255,255,255,37,41,255,255,38,40,39,255,255|||
+|Yes|Bneta|ZA|IO-WIFI-GU10|255,255,255,255,37,41,255,255,38,40,39,255,255|||
 |Yes|Feit|US|BPA800/RGBW/AG/2(P)|255,255,255,255,37,38,255,255,141,142,140,255,255||Used tuya-convert development branch from commit 69ea7d3d2604e00c195c615223085bba3dd605f4 [#6534](https://github.com/arendst/Sonoff-Tasmota/issues/6534#issuecomment-538788860)[Tasmota Template](https://blakadder.github.io/templates/feit_electric-BPA800RGBWAG2.html)|
 |Yes|Generic|EU|ebay RGBCW GU10|0,255,0,255,40,0,0,0,38,39,37,0,0|![Generic GU10 WiFi](https://user-images.githubusercontent.com/10838968/66516493-6ab07080-eae1-11e9-8c79-1109199fa56b.jpg)|LEDs turn on full brightness when no PWM signal is given (power on), see [ebay link](https://www.ebay.com/itm/GU10-Wifi-Smart-LED-Light-Bulb-For-Amazon-Alexa-Google-Home-Remote-Control-F3d/254298981417)|
 |Yes|LSC|EU|Filament E14|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E14](https://user-images.githubusercontent.com/10838968/66515570-a1858700-eadf-11e9-884b-e085a64f6dd7.jpg)||
