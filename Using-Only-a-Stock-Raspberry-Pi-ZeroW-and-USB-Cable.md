@@ -27,9 +27,9 @@ The setup process for the Serial Gadget only has to be done once. The `Tuya-Conv
     }
     ```
 * if your wifi ssid is hidden then add
-```
-scan_ssid=1```
+```scan_ssid=1```
 to network section in `wpa_supplicant.conf`
+
 * Enable SSH
   * Create a new file on the SD card named `ssh`  
     The contents of the ssh file don’t matter. When the Raspberry Pi first boots, it looks for this file. If it finds it, it will enable SSH and then delete the file.  
