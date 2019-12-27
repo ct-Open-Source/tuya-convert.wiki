@@ -62,6 +62,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |micmi|CA|WiFi Plug|sm-pw702|GPIO12=Relay1, GPIO13=Button1, GPIO4 Blue LED|Orange LED follows relay|?|1M
 |Mirabella|AU|WiFi Power Plug with USB Port|I002341|?|?|https://mirabellagenio.net.au/|?|1M DOUT @ 40MHz
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
+|Novostella|EU|9W 810LM E27 RGBCW 2700K-6500K|B07KVWQJCP|GPIO00	None, GPIO01	None, GPIO02	None, GPIO03	None,GPIO04	PWM1, GPIO05	PWM4, GPIO09	None, GPIO10	None, GPIO12	PWM2, GPIO13	PWM5, GPIO14	PWM3, GPIO15	None, GPIO16	None, FLAG	None|easy flash with tuya-convert, others templates tried with issues, impossibility to manage it well|?|?|
 |Omoton|US|Wifi Smart Socket|W-US002|GPIO1 = Button1, GPIO13 = Led1, GPIO14 = Relay1|-|?|?|
 |[Panamalar](https://www.amazon.de/gp/product/B07JBRRW1M/)|EU|Smart WLAN Socket|NX-SM200|GPIO4: Led1, GPIO5: BL0937 CF, GPIO12: HLWBL SELi, GPIO13: Button1, GPIO14: NLWBL CF1, GPIO15: Relay1|-|?|1M DOUT @ 40MHz|
 |Rockbirds|US|Wifi Smart Plug|?|GPIO2 = Led1, GPIO12 = Relay1, GPIO13 = Button1||?|1M QIO|
