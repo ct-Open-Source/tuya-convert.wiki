@@ -56,6 +56,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |MartinJerry|US|mini Smart Plug|--|GPIO04 = Led1i GPIO12 = Relay1 GPIO13 = Button1|Tasmota Generic|?|?
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|Tasmota Generic|N|1M QIO @40MHz|
 |Maxcio|UK|Wifi Smart Plug w/ Energy Monitoring|W-UK007|GPIO0=Led1i, GPIO13=Button1, GPIO15=Relay1|Relay & power monitoring works with BlitzWolf SHP profile, but not LED (as GPIO0=Led2i)|?|?|
+|Maxcio|EU|Wi-Fi Smart Socket|YX-DE02|GPIO1=Button1, GPIO3=Relay1, GPIO4=Led1i, GPIO5=PWM4, GPIO12=PWM1, GPIO13=PWM2, GPIO14=PWM3||?|1M|
 |Mengonee|EU|Wifi smart plug mini|JHG01E|GPIO4=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1MB DOUT
 |Merkury|CA,US|Indoor Wifi Smart Plug|MI-WW105|GPIO4=LED2, GPIO5=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1M DOUT @ 40MHz|
 |Merkury|US|Outdoor Wifi Smart Plug|MI-OW101-101W|GPIO0 = Button1, GPIO5=LED1i, GPIO13=LED2, GPIO14=Relay1|Same As Geeni GN-OW101-101|?|1M QIO
