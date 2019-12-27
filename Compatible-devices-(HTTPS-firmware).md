@@ -27,6 +27,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |No|Nooie|US|PA10|||UNSUPPORTED: Non-ESP chip (RTL8710BN)|
 |Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
+|Yes|Teckin|EU|[SS42](https://templates.blakadder.com/teckin_SS42.html)||||
 |No|Teckin|CA|SP10|||Not using ESP82XX, FW 1.0.3, Previous version has been seen with ESP|
 |No|ZooZee|EU|[SE131](https://blakadder.github.io/templates/zoozee_SE131.html)||Not using ESP82XX|
 |No|Generic|CN|AWP08L-like|-|![AWP08L-like not ESP](https://images-na.ssl-images-amazon.com/images/I/5188D2hboyL._SX679_.jpg)|Similar as AWP08L from AliExpress (shop smartgorilla dropshipping Store). Failed as not using ESP chip. May be newer version.|
