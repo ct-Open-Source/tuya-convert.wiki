@@ -52,6 +52,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |Koogeek|EU|KLOE4 Smart Power Strip|KLOE4|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?|
 |Koogeek|UK|KLUP1 Wifi Smart Plug with energy monitoring|KLUP1|??|<A href="https://blakadder.github.io/templates/kogeek_KLUP1.html">Template</A>|?
 |Lingan|EU|SWA1|--|GPIO 4 = LED, GPIO 5 = Relay, GPIO 13 = Button|--|N|1M QIO
+|Lingan|EU|SWA11|--|?|--|?|?
 |Luntak|US|Wifi Smart Plug|--|GPIO02 = LED GPIO13 = Button GPIO15 = Relay|Tasmota Generic|?|?
 |MartinJerry|US|mini Smart Plug|--|GPIO04 = Led1i GPIO12 = Relay1 GPIO13 = Button1|Tasmota Generic|?|?
 |Maxcio|EU|Wifi Smart Socket|W-DE004|GPIO1 = Button1 GPIO13 = Led1i GPIO14 = Relay1|Tasmota Generic|N|1M QIO @40MHz|
