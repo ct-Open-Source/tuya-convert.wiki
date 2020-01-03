@@ -52,7 +52,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |No|LSC|EU|Ceiling Fixture|n/a|![LSC Smart Connect - Ceiling Fixture](https://user-images.githubusercontent.com/10838968/66515898-35575300-eae0-11e9-98d7-20472b266c99.jpg)|Contains RTL8710BN, but easily replaceable with ESP-12|
 |Yes|Teckin|EU|SP50 Smart RGB Bulb E27|||uses Protocol 2.2|
 |Yes|Brilliant|EU|RGBW E14 HK17653S72|255,255,255,255,37,40,255,255,38,255,39,255,255|
-|No|Twoon|US| XZ-190 |says not ESP chip in logs|| https://www.amazon.com/dp/B07R9TWL38?ref=ppx_pop_mob_ap_share|
+|No|Twoon|US| XZ-190 |says not ESP chip in logs||[Amazon](https://www.amazon.com/dp/B07R9TWL38?ref=ppx_pop_mob_ap_share)|
+|Yes|Novostella|US|HM-FL36-RGBCW-US-2/RGBCW|0,0,0,0,37,40,0,0,38,41,39,0,0|![Novostella 20W Flood Light](https://images-na.ssl-images-amazon.com/images/I/71JV5A3kSkL._AC_SL1500_.jpg)|[Tasmota Template](https://templates.blakadder.com/novostella_20W_flood.html) To enter pairing mode turn the device on, off, on, off, on|
 
 ## LED Strips
 
