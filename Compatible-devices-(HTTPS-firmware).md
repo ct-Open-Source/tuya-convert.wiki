@@ -27,6 +27,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |No|Nooie|US|PA10|||UNSUPPORTED: Non-ESP chip (RTL8710BN)|
 |Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
+|Yes|Teckin|US|SS31|4:Led1i, 5:Led2i, 12:Relay1, 13:Button1, 14:Relay2,|![SS31 Outdoor Dual Plug](https://images-na.ssl-images-amazon.com/images/I/51GU2F3O1ZL._SL1001_.jpg)|[SS31 Template](https://templates.blakadder.com/teckin_SS42.html)|
 |Yes|Teckin|EU|[SS42](https://templates.blakadder.com/teckin_SS42.html)||||
 |No|Teckin|CA|SP10|||Not using ESP82XX, FW 1.0.3, Previous version has been seen with ESP|
 |No|ZooZee|EU|[SE131](https://blakadder.github.io/templates/zoozee_SE131.html)||Not using ESP82XX|
