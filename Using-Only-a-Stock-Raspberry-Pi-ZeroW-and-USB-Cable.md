@@ -42,7 +42,7 @@ to network section in `wpa_supplicant.conf`
     `$ cd /Volumes/boot`  
     `$ touch ssh`  
 
-* Log into your Raspberry Pi
+* Log into your Raspberry Pi (follow instructions below at 'Log into the Raspberry Pi using a Serial Terminal application') 
   * Eject the SD card from the computer
   * Insert it in the Raspberry Pi
   * Power up the Raspberry Pi using the microUSB connector labeled `PWR`. Once it boots, it should be connected to your Wi-Fi network
@@ -78,7 +78,8 @@ to network section in `wpa_supplicant.conf`
     _**You may have to hit return a few times to get it to come up with the login prompt.**_  
 
   * I had success using following command on my mac (the number after usbmodem might vary so check your /dev folder for actual name) - 
-         screen -L /dev/cu.usbmodem14101 115200 –L
+         `screen -L /dev/cu.usbmodem14101 115200 –L`
+
 You're now connected to your Raspberry Pi Zero via the USB cable and the Raspberry Pi ZeroW Wi-Fi interface (`wlan0`) is available for `Tuya-Convert` to flash your Tuya smart devices.  
 
 :warning: :warning: _**Installing software packages requires a connection to the Internet (i.e., Wi-Fi)**_ :warning: :warning:  
