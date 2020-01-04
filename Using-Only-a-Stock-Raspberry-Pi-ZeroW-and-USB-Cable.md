@@ -77,6 +77,8 @@ to network section in `wpa_supplicant.conf`
   * Connect to it at `115200` baud, `8N1` (8-bit No-parity 1-stop)  
     _**You may have to hit return a few times to get it to come up with the login prompt.**_  
 
+  * I had success using following command on my mac (the number after usbmodem might vary so check your /dev folder for actual name) - 
+         screen -L /dev/cu.usbmodem14101 115200 –L
 You're now connected to your Raspberry Pi Zero via the USB cable and the Raspberry Pi ZeroW Wi-Fi interface (`wlan0`) is available for `Tuya-Convert` to flash your Tuya smart devices.  
 
 :warning: :warning: _**Installing software packages requires a connection to the Internet (i.e., Wi-Fi)**_ :warning: :warning:  
