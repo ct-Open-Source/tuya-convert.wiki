@@ -70,7 +70,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Jinvoo|EU|Curtain WiFi Switch|52,0,0,10,22,11,0,0,9,21,0,23,0|| Issue this in console: SwitchMode 3 - Interlock 1 - LedPower 0 - SetOption31 1 - PulseTime1 130 (amount of seconds for curtain movement + 100 i.e. 30sec + 100 = 130) - PulseTime2 1 - Pulsetime3 130 (amount of seconds for curtain movement + 100 i.e. 30sec + 100 = 130) - SaveOption 1
 |Yes|Jinvoo|EU|1 gang WiFi Switch|52,0,0,0,0,0,0,0,9,21,0,0,0|
 |Yes|Jinvoo|EU|2 gang WiFi Switch|52,0,0,10,22,0,0,0,9,21,0,0,0|
-|Yes|Jinvoo|EU|3 gang WiFi Switch|52,0,0,10,22,11,0,0,9,21,0,0,0|
+|Yes|Jinvoo|EU|3 gang WiFi Switch|52,0,0,10,22,11,0,0,9,21,0,23,0|
 
 ## Fans
 
