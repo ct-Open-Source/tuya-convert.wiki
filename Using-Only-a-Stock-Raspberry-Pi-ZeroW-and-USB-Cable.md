@@ -110,7 +110,7 @@ The setup process for the Serial Gadget only has to be done once. The `Tuya-Conv
   ```
 
 ## Using Tuya-Convert
-* Invoke the `Tuya-Convert` flashing script to flash your Tuya smart devices:  
+* [Invoke the `Tuya-Convert` flashing script as usual](https://github.com/ct-Open-Source/tuya-convert/blob/master/README.md#flash-third-party-firmware) to flash your Tuya smart devices:  
   ```
   $ cd tuya-convert
   $ ./start_flash.sh
