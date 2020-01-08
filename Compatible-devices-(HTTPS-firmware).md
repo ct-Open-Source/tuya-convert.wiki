@@ -71,7 +71,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Jinvoo|EU|1 gang WiFi Switch|52,0,0,0,0,0,0,0,9,21,0,0,0|
 |Yes|Jinvoo|EU|2 gang WiFi Switch|52,0,0,10,22,0,0,0,9,21,0,0,0|
 |Yes|Jinvoo|EU|3 gang WiFi Switch|52,0,0,10,22,11,0,0,9,21,0,23,0|
-|Yes|Whpuliao|EU|Bulb Socket|17,255,0,255,0,0,0,0,21,56,0,0,0||Module type: Slampher (9) tested successfully with tasmota 7.0.0.3
+|Yes|Whpuliao|EU|Bulb Socket|17,255,0,255,0,0,0,0,21,56,0,0,0|![](https://images-eu.ssl-images-amazon.com/images/I/41nLMwL3o5L._SY180_.jpg)|Module type: Slampher (9) tested successfully with tasmota 7.0.0.3
 ## Fans
 
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
