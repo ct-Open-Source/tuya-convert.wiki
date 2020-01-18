@@ -31,6 +31,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Teckin|US|SS31|4:Led1i, 5:Led2i, 12:Relay1, 13:Button1, 14:Relay2,|![SS31 Outdoor Dual Plug](https://images-na.ssl-images-amazon.com/images/I/51GU2F3O1ZL._SL1001_.jpg)|[SS31 Template](https://templates.blakadder.com/teckin_SS42.html)|
 |Yes|Teckin|EU|[SS42](https://templates.blakadder.com/teckin_SS42.html)||||
 |No|Teckin|CA|SP10|||Not using ESP82XX, FW 1.0.3, Previous version has been seen with ESP|
+|No*|Teckin|UK|SP27||[!SP27](https://i.imgur.com/n0zLMU7.png)|Rapid flashes for a long time without Tuya-Convert. Rapid flashing stops, no progress, with Tuya-Convert. *Have not done a tear down to determine module.|
 |Yes|Vivitar|US|HA-7001|0: LED1i, 4: Relay2i, 5: Button1, 12: Relay4i, 13: Relay3i, 14: Relay5i, 16: Relay1|![Vivitar HA-1007](http://www.vivitar.com/files_products/88/5a28a50356721aea258e15619a92fc47._1535476025.441.jpg)|
 |No|ZooZee|EU|[SE131](https://blakadder.github.io/templates/zoozee_SE131.html)||Not using ESP82XX|
 |No|Generic|CN|AWP08L-like|-|![AWP08L-like not ESP](https://images-na.ssl-images-amazon.com/images/I/5188D2hboyL._SX679_.jpg)|Similar as AWP08L from AliExpress (shop smartgorilla dropshipping Store). Failed as not using ESP chip. May be newer version.|
