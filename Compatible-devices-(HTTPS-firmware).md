@@ -40,6 +40,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
+|Yes|Iotton|US|Iotton Smart Light Bulb|0,0,0,0,37,38,0,0,0,0,0,0,0|![](https://images-na.ssl-images-amazon.com/images/I/414vmIyC0eL._AC_SX679_.jpg)|Tasmota template: ``{"NAME":"Iotton Light","GPIO":[0,0,0,0,37,38,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}``|
 |Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255|||
 |Yes|Bneta|ZA|A60/IO-WIFI-GU10|255,255,255,255,140,37,0,0,38,142,141,255,255|||
 |Yes|Bneta|ZA|IO-WIFI60-E27P|255,255,255,255,37,41,255,255,38,40,39,255,255|||
