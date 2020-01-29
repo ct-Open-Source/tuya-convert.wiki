@@ -6,7 +6,7 @@ As an example, we'll assemble a binary using the instructions from https://githu
 
 - [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin), the bootloader, to be flashed at `0x0`
 - [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin), to be flashed at `0x1000`
-- [haa_boot.bin](https://github.com/RavenSystem/haa_ota/releases), to be flashed at `0x2000`
+- [haa_boot.bin](https://github.com/RavenSystem/haa_ota/releases/latest/download/haaboot.bin), to be flashed at `0x2000`
 
 We're going to use the utility `cat` to glue these files together, but before we do we must ensure that each part will end up in the right place in flash memory. So if we need to flash `blank_config.bin` at `0x1000`, `rboot.bin` must end at `0x1000`. To flash `haa_boot.bin` at `0x2000`, we need `blank_config.bin` to end at `0x2000`, etc.
 
