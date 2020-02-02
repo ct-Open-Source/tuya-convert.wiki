@@ -62,7 +62,7 @@ Hyleton 336|UK|wifi smart power strip|HLT-336|GPIO0 = LED1, GPIO3 = LED2i, GPIO4
 |Merkury|CA,US|Indoor Wifi Smart Plug|MI-WW105|GPIO4=LED2, GPIO5=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1M DOUT @ 40MHz|
 |Merkury|US|Outdoor Wifi Smart Plug|MI-OW101-101W|GPIO0 = Button1, GPIO5=LED1i, GPIO13=LED2, GPIO14=Relay1|Same As Geeni GN-OW101-101|?|1M QIO
 |micmi|CA|WiFi Plug|sm-pw702|GPIO12=Relay1, GPIO13=Button1, GPIO4 Blue LED|Orange LED follows relay|?|1M
-|Mirabella|AU|WiFi Power Plug with USB Port|I002341|?|?|https://mirabellagenio.net.au/|?|1M DOUT @ 40MHz
+|Mirabella|AU|WiFi Power Plug with USB Port|I002341|GPIO2=LED1i(56), GPIO12=Relay1(21), GPIO13=Button1(17)|?|https://mirabellagenio.net.au/|?|1M DOUT @ 40MHz
 |MoesHouse|EU|Wifi Plug|?|GPIO5 = Led1i, GPIO12 = Relay|-|?|?|
 |Nedis|EU|Wifi Plug|WIFIP110FWT|GPIO0=Pushbutton, GPIO14=Relay, GPIO13=LED, GPIO12=BL0937_Sel_Pin, GPIO5=BL0937_CF1_Pin, GPIO4=BL0937_CF_Pin|Same Config as at the "HYKKER Smart Plug", instead using a HLV8012 i/f Converter, it uses the compatible BL0937. Works fine with espurna (HYKKER-Config); not tested with Tasmota.|?|?|
 |Novostella|EU|9W 810LM E27 RGBCW 2700K-6500K|B07KVWQJCP|GPIO00	None, GPIO01	None, GPIO02	None, GPIO03	None,GPIO04	PWM1, GPIO05	PWM4, GPIO09	None, GPIO10	None, GPIO12	PWM2, GPIO13	PWM5, GPIO14	PWM3, GPIO15	None, GPIO16	None, FLAG	None|easy flash with tuya-convert, others templates tried with issues, impossibility to manage it well|?|?|
