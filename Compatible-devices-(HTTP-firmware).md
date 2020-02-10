@@ -139,6 +139,7 @@ Tellur|EU|Powerstrip|TLL331031|GPIO13 = Relay1, GPIO4 = Relay2, GPIO5 = Relay3, 
 |Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm Cool Day)|I002337|GPIO5:PWM1=Cold6500K, GPIO13:PWM2=Warm2700K|KMart, clamshell blister pack|?|1M QIO @40MHz
 |Mirabella|B22|Genio Wifi Dimmable 9W LED (Warm White)|I002605|GPIO13:PWM1|Woolworths, cardboard packaging|?|1M QIO
 |Mirabella|E27/B22|Genio Wifi RGBW|?|GPIO4: PWM1, GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4|?|https://mirabellagenio.net.au/|1MB
+|Mirabella|Downlight|Genio Wifi RGBW|?|GPIO5: PWM1, GPIO4: PWM2, GPIO13: PWM3, GPIO14: PWM4, GPIO12: PWM5|?|https://mirabellagenio.net.au/|1MB
 |Merkury|E27|A21 Smart Light Bulb 75W Color|MI-BW904-999W|GPIO4=CLK, GPIO5=PWM1 (warm White), GPIO13=ENABLE (color leds), GPIO14=DATA||-|?|1M QIO
 |Merkury|E27|BR30 Smart Light Bulb  65W Tunable White LED|?|GPIO4 PWM1 GPIO5 PWM1 GPIO12 PWM2|-|?|?|
 |Merkury|E26|A19 Smart Light Bulb 9W White Dimmable|MIC-BW902-999W|GPIO5=PWM1|US model number maybe MI-BW902-999WS|?|?
