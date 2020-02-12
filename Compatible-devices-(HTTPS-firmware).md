@@ -61,6 +61,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Brilliant|EU|RGBW E14 HK17653S72|255,255,255,255,37,40,255,255,38,255,39,255,255|
 |No|Twoon|US| XZ-190 |says not ESP chip in logs||[Amazon](https://www.amazon.com/dp/B07R9TWL38?ref=ppx_pop_mob_ap_share)|
 |Yes|Novostella|US|HM-FL36-RGBCW-US-2/RGBCW|0,0,0,0,37,40,0,0,38,41,39,0,0|![Novostella 20W Flood Light](https://images-na.ssl-images-amazon.com/images/I/71JV5A3kSkL._AC_SL1500_.jpg)|[Tasmota Template](https://templates.blakadder.com/novostella_20W_flood.html) To enter pairing mode turn the device on, off, on, off, on|
+|No|LUMIMAN|US|LM530||![LM530-4p-us](https://images-na.ssl-images-amazon.com/images/I/41U7q7dB1GL._SL500_AC_SS350_.jpg)|Flashing hangs after initial firmware uploads. Other folks mentioned progress [using this method](https://github.com/ct-Open-Source/tuya-convert/issues/343#issuecomment-546507831) on other devices, but I was not successful.|
+|Yes|NiteBird|US|[TT-WB4](https://templates.blakadder.com/nitebird_TT-WB4.html)|0,0,0,0,40,0,0,0,37,38,39,0,0|![TT-WB4](https://m.media-amazon.com/images/S/aplus-media/sc/b70090ee-c12e-4454-9a59-02721cb27415.__CR0,0,600,600_PT0_SX300_V1___.jpg)|Ordered Feb. 2020 from [Amazon](https://www.amazon.com/gp/product/B07MTYVSSV)|
 
 ## LED Strips
 
