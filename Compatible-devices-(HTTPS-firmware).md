@@ -8,6 +8,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |--------|------|----|-----------|-----|-----|-----|
 |Yes|Anoopsyche|EU|[AWP08L](https://blakadder.github.io/templates/anoopsyche_AWP08L.html)|GPIO 04: Button1. GPIO 05: LED1 inverted. GPIO 12: Relay1.|![AWP08L](https://images-na.ssl-images-amazon.com/images/I/61WY7viI5eL._AC_SL1500_.jpg)|16A 3680W. Ordered in July 2019 from Amazon. Attention: different GPIO-Layout than AWP08L plug sold in france.|
 |Yes|AOFO|UK|[ZLD-44UK-W](https://templates.blakadder.com/aofo_power_strip.html)|0,56,0,17,23,24,0,0,22,21,33,0,0|![ZLD-44UK-W](https://i.imgur.com/Z1xgaQE.jpg)|Ordered in January 2020 from [Amazon](https://www.amazon.co.uk/gp/product/B07MZSH3CF).|
+|Yes|Aoycocr|US|[X5P](https://templates.blakadder.com/aoycocr_X5P.html)|GPIO00:Led1i, GPIO02:Led2i, GPIO13:Button1, GPIO15:Relay1|![AoycocrX5P](https://images-na.ssl-images-amazon.com/images/I/5166t5gp8PL._AC_SL1100_.jpg)|Ordered Dec. 2019 from [Amazon](https://www.amazon.com/gp/product/B07N1JPPXK)|
 |Yes|AVATTO|EU|[JH-G01E](https://blakadder.github.io/templates/avatto_JH-G01E.html)|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1|||
 |Yes|Bakibo|EU|TP2201|||Use "Teckin" module|
 |Yes|BlitzWolf|CN|[BW-SHP5](https://blakadder.github.io/templates/blitzwolf_SHP5.html)||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
