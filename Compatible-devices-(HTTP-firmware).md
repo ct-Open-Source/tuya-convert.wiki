@@ -149,6 +149,7 @@ Tellur|EU|Powerstrip|TLL331031|GPIO13 = Relay1, GPIO4 = Relay2, GPIO5 = Relay3, 
 |Arilux|E14|WiFi Smart Bulb|YX-L01C-E4|GPIO4=Data, GPIO5=DCKI|Uses a MY9291 LED Driver. ch0=w, ch1=b, ch2=g, ch3=r, ESP8266EX|?|1M QIO
 |Bomcosy/AOJA|E27|7W E27 RGB CW|?|GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO13: PWM5, GPIO14: PWM3|[Amazon.de](https://www.amazon.de/dp/B07DRGDP2T) [Amazon.co.uk](https://www.amazon.co.uk/dp/B07DRGDP2T) Template:{"NAME":"Generic", "GPIO":[0,0,0,0,37,40,0,0,38,41,39,0,0], "FLAG":1, "BASE":18}|?|1M QIO @ 40MHz
 |[Swisstone SH 340](https://www.amazon.de/LED-Leuchtmittel-Multicolor-sprachsteuerbar-kompatibel-340/dp/B07G5X4F7F/ref=sr_1_1?__mk_de_DE=ÅMÅŽÕÑ&keywords=Swisstone+SH+340&qid=1573831830&sr=8-1)|E27|9 W E27 RGBW - 806 Lumen|?|GPIO4: SM16716 CLK (140); GPIO5: PWM1 (37); GPIO13: SM16716 PWR (142); GPIO14: SM16716 DAT (114); ADC0: Analog (1)|Based on SYF05 (69); Use the following template: {"NAME":"SH 340","GPIO":[0,0,0,0,140,37,0,0,0,142,141,0,0],"FLAG":1,"BASE":69}|?|? 
+|Woox|E27|Smart LED Light Bulb RGBW|R4553|GPIO4: PWM Red, GPIO12: PWM Green, GPIO14: PWM Blue, GPIO5: PWM White|??|??|??
 
 ## Switches/Dimmers
 
