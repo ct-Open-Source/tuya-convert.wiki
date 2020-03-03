@@ -92,7 +92,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |US|3stone|XS-SSA01|Smart Plug Mini|pin 1: button (low=pressed)<br>pin 13: LED (low=on)<br>pin 14: relay (high=closed)|flash chip seems pretty fast<br>is ETL listed, despite no ETL logo on the device|?|1M QIO
 |US|Aicliv|AS2100|Outdoor Smart Socket|GPIO3: Relay3, GPIO4: Led2, GPIO12: Relay1, GPIO13: Button2, GPIO14: Relay2|Tasmota Generic||1M DOUT @ 40MHz
 |US|Aicliv|AS2100|Outdoor Smart Socket|GPIO3: Relay3, GPIO4: Led2, GPIO12: Relay1, GPIO13: Button2, GPIO14: Relay2|Tasmota Generic||1M DOUT @ 40MHz
-|US|Albohes|PS-1602|Outdoor Smart Socket Dual|GPIO0: Button1, GPIO5: Relay2, GPIO9: Button2, GPIO12: Relay1|Tasmota Generic|?|?
+|US/EU|[Albohes](https://www.amazon.de/dp/B07JNQ2FXN/ref=cm_sw_em_r_mt_dp_U_LpKxEbK4GRCNW)|PS-1602/PS-1606|Outdoor Smart Socket Dual|GPIO0: Button1, GPIO5: Relay2, GPIO9: Button2, GPIO12: Relay1|Tasmota Generic|?|?
 |US|Aneken|SWA5|Smart Socket|GPIO15: Relay1, GPIO13: Button1, GPIO2: LED1i|Tasmota Generic||1M DOUT
 |US|ANIKUV|YM-WS-1|Mini Smart Outlet|GPIO12: LED1i GPIO13: Button1 GPIO15: Relay1|[Wifi-Smart-Plug-ANIKUV-Outlet](https://www.amazon.com/Wifi-Smart-Plug-ANIKUV-Outlet/dp/B075FVRSW6) Works with Tasmota Generic Module|?|1M DOUT
 |US|Bestek|MJR1011|Smart Plug|GPIO4 = led1i(56) GPIO12 = Relay1(21) GPIO13 = Button1(17)|Tasmota Generic||1M DOUT @ 40MHz
