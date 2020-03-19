@@ -173,6 +173,8 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |SRL|AU|Smart Light Switch - 4 Gang|SRL 4WW|GPIO16: Button1, GPIO14: Relay1, GPIO??: Led1, GPIO3: Button2, GPIO4: Relay2, GPIO??: Led2, GPIO5: button3, GPIO5: relay3, GPIO??: Led3, GPIO12: button4, GPIO13: relay4, GPIO??: Led4|Works with Tasmota Generic Module|?|1M
 |[Smart Life](https://www.aliexpress.com/item/All-compatible-Smart-WiFi-wall-switch-for-home-light-remote-control-Alexa-compatible-switch-for-intelligent/32947679016.html?spm=a2g0s.9042311.0.0.f6f24c4d2ei9cP)|EU|Smart Wall Switch 3 Gang|CD302|GPIO13=Relay1, GPIO3(RX)=Button1, GPIO14=Led1i, GPIO15=Relay2, GPIO12=Button2, GPIO16=Led2i, GPIO4=Relay3, GPIO5=Button3, GPIO1=Led3i, GPIO0=Led4 (Red)|Works with Tasmota Generic Module|?|1M QIO
 |[TONBUX](https://www.amazon.com/gp/product/B07FFVG67H/)|US|Smart Light Switch|AMZ180648|?|Works with Tasmota Generic Module|?|1M QIO
+|[GIRIER](https://www.aliexpress.com/item/4000242679288.html)|EU|Smart Light Switch - 2 Classic Gang|JR-EAK|GPIO0: LedLink(157), GPIO5: Button1(17), GPIO12: Button2(18), GPIO13: Relay1(21), GPIO14: Relay2(22), |Works with Tasmota Generic Module|?|2M
+|[GIRIER](https://www.aliexpress.com/item/4000191335997.html)|EU|Smart Light Switch No Neutral- 2 Touch Gang|JRSWR-SEU01|GPIO4: Relay2(22), GPIO12: Button1(17), GPIO13: Relay1(21), GPIO14: Button2(18), GPIO16: LedLink(157), |Works with Tasmota Generic Module|?|2M
 
 
 ## Miscellaneous
