@@ -125,6 +125,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |ASZKJ|E27|Smart Bulb LED Wifi|SB001|Red: GPIO14, Green: GPIO12, Blue:GPIO13, White: GPIO4|Firmware updated already out the box||1M QIO
 |Blitzwolf|LED strip|Smart LED Light Strip|BW-LT11|GPIO0: Button1,GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO14: PWM3|US plug is also available. https://blakadder.github.io/templates/blitzwolf-bw-lt11.html||?
 |Boaz|E27|Smart LED Downlight|X00287N3QR|GPIO4: PWM1,GPIO12: PWM2, GPIO14: PWM3, GPIO5: PWM4, GPIO13: PWM5|RGBWW|?|?
+|Deltaco|E27|Smart RGB Bulb|SH-LE27RGB|GPIO4: PWM2, GPIO5: PWM1, GPIO12: PWM5, GPIO13: PWM3, GPIO14: PWM4|[Tasmota Template](https://templates.blakadder.com/deltaco_SH-LE27RGB.html)||?
 |FCMILA|B22|Generic Dimmable RGBW 7W LED (Cold White)|TYWE3S|GPIO5:PWM1=White, GPIO4:PWM2=Red, GPIO12:PWM3=Green, GPIO14:PWM4=Blue|Used `git clone -b enhance-api https://github.com/kueblc/tuya-convert.git` @20190811|?|1M QIO @40MHz
 |Globe|RGB Lamp|Smart Floor Lamp #67589|??|GPIO4: PWM1, GPIO5: PWM4, GPIO12: PWM2, GPIO13: PWM5, GPIO14: PWM3|?|?|1M QIO
 |Geeni|E26|Prisma 1050|GN-BW944-999| GPIO04: SM16716 CLK; GPIO05: PMW1;  GPIO13: SM16716 PWR; GPIO14:SM16716 DAT| | |1M QIO
