@@ -16,3 +16,4 @@
 |Repeated requests for `tuya.device.dynamic.config.get` in the web log|Device may be rejecting the fake `schema`|Try to obtain the real schema using `tuyapi` or by capturing the official registration through `tcpdump` and open an issue with this information|
 |`[SSL: NO_SHARED_CIPHER] no shared cipher` in psk log|Your phone is trying to make HTTPS connections to the outside internet, but we are capturing all HTTPS requests|It will not impact flashing, safe to ignore|
 |`start_flash` stalls at `Starting AP...` when running over SSH|You are getting disconnected when the wireless interface is used to create the AP|Connect through some other means, secondary wifi, ethernet, USB or control directly|
+|`vtrust-flash` WLAN does not give devices an IP|firewall blocks DHCP reaching dnsmasq|temporarily turn off firewall|
