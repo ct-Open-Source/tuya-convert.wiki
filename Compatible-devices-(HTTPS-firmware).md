@@ -28,6 +28,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
 |No|Nooie|US|PA10|||UNSUPPORTED: Non-ESP chip (RTL8710BN)|
+|No*|Teckin|EU|[SP21](https://templates.blakadder.com/teckin_SP21.html)|||*New version with non-ESP chip on the market|
 |Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
 |Yes|Teckin|US|SS31|4:Led1i, 5:Led2i, 12:Relay1, 13:Button1, 14:Relay2,|![SS31 Outdoor Dual Plug](https://images-na.ssl-images-amazon.com/images/I/51GU2F3O1ZL._SL1001_.jpg)|[SS31 Template](https://templates.blakadder.com/teckin_SS42.html)|
