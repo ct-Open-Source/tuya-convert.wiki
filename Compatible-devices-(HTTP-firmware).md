@@ -80,7 +80,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |UK|Koogeek|KLUP1|KLUP1 Wifi Smart Plug with energy monitoring|??|<A href="https://blakadder.github.io/templates/kogeek_KLUP1.html">Template</A>|?|
 |UK|Maxcio|W-UK007|Wifi Smart Plug w/ Energy Monitoring|GPIO0=Led1i, GPIO13=Button1, GPIO15=Relay1|Relay & power monitoring works with BlitzWolf SHP profile, but not LED (as GPIO0=Led2i)|?|?
 |UK|Unknown|SWA9|Power Work Google Plug|GPIO4 = LED1,GPIO5 = Relay1,GPIO13 = Button1|[Tasmota Template](https://blakadder.github.io/templates/SWA9.html)|?|1M DOUT
-|US|[AUKEY](https://smile.amazon.com/gp/product/B07CC9S4MS)|SH-PA1|Wi-Fi Smart Plug|GPIO2: Led2i, GPIO13: Button1, GPIO15: Relay1|[Tasmota Template](https://blakadder.github.io/templates/aukey_SH-PA1.html)|?|?
+|US|[AUKEY](https://smile.amazon.com/gp/product/B07CC9S4MS)|SH-PA1|Wi-Fi Smart Plug|GPIO0: Led1i (red), GPIO2: Led2i (blue), GPIO13: Button1, GPIO15: Relay1|[Tasmota Template](https://blakadder.github.io/templates/aukey_SH-PA1.html)|?|?
 |US|[BN-LINK](https://www.amazon.com/gp/product/B07HPG58FP/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)|Smart-Plug|Smart WiFi Outlet, Hubless with Energy Monitoring and Timer Function|GPIO2: Led1i, GPIO3: Button1, GPIO13: Led2i, GPIO14: Relay1|||
 |US|[Epicka](https://github.com/ct-Open-Source/tuya-convert/wiki/Epicka-Smart-Plug)|WP1000|Smart Plug|GPIO4=LED1i(Blue), GPIO5=LED2i(Red), GPIO12=Relay1, GPIO13=Button1|Tasmota Generic||
 |US|[EVA LOGIK](https://www.amazon.com/Socket-Outlet-Compatible-Google-Control/dp/B06XZ3J66L)|NWF001|Mini Smart Plug|GPIO1: Button1, GPIO13: Led1, GPIO14:Relay1|||
