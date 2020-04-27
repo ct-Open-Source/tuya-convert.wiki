@@ -70,7 +70,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |EU|Unknown|BSD29 (UK)|Wifi Smart Plug|GPIO3 = HLWBL SELi,GPIO4 = BL0937 CF,GPIO5 = HLWBL CF1,GPIO12 = Relay1, GPIO13 = Button1,GPIO14 = LED1i|[Tasmota Template](https://blakadder.github.io/templates/bsd29.html)|?|1M DOUT
 |EU|Unknown|BSD34 (EU)|Wifi Smart Plug|TX = Blue Led, GPIO12 = Relay1, GPIO13 = Button1, GPIO14 = Red Led|[Tasmota Template](https://blakadder.github.io/templates/bsd34.html)|?|1M DOUT
 |EU|WAZA|JH-G01E|Wi-Fi Smart Plug|GPIO4=Relay1, GPIO5=Button1, GPIO12=LED1i|-|?|?
-|EU|Woox|R5024|Smart Plug| GPIO15: Relay, GPIO2: Ledi, GPIO13: Button| | | 
+|EU|Woox|R5024|Smart Plug| GPIO15: Relay, GPIO2: Led1i, GPIO13: Button| | | 
 |EU|Woox|R4028|Smart Power Strip EU Type 16A 3 Ports|GPIO1 = LED, GPIO3 = Button2, GPIO4 = Relay3 GPIO5 = Relay2, GPIO13 = Relay4, GPIO14 = Relay1|--|?|1M DOUT
 |EU|ZEOOTA|Tasmota Generic (18)|Smart Power Strip|GPIO1: Led1i, GPIO3: Button 1 (17), GPIO4: Relay2 (22), GPIO5: Relay1 (21) GPIO12: Relay3 (23) GPIO13: Relay4 (24) GPIO14: Relay5 (25)|Can be bought on [AliExpress](https://www.aliexpress.com/item/Wifi-Smart-Power-Strip-4-EU-Outlets-Plug-Socket-with-USB-4-Charging-Port-App-Voice/32864686078.html?spm=a2g0z.10010108.1000001.12.4f10788cZ6weOS), works well with default Tasmota included in the package.|?|?
 |EU|Zhilde|ZLD-44EU-W|Smart-Power-Strip|GPIO01 = LED1, GPIO3 = Button1, GPIO4 = Relay2, GPIO5 = Relay1, GPIO12 = Relay3, GPIO13 = Relay4, GPIO14 = Relay5|works with the latest Espurna 1.13.3, build flag ZHILDE_EU44_W, or the precompiled binary espurna-1.13.3-zhilde-eu44-w.bin|?|?
