@@ -38,6 +38,7 @@ Since [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) version 6.4.1.
 |Yes|Vivitar|US|HA-7001|0: LED1i, 4: Relay2i, 5: Button1, 12: Relay4i, 13: Relay3i, 14: Relay5i, 16: Relay1|![Vivitar HA-1007](http://www.vivitar.com/files_products/88/5a28a50356721aea258e15619a92fc47._1535476025.441.jpg)|
 |No|ZooZee|EU|[SE131](https://blakadder.github.io/templates/zoozee_SE131.html)||Not using ESP82XX|
 |No|Generic|CN|AWP08L-like|-|![AWP08L-like not ESP](https://images-na.ssl-images-amazon.com/images/I/5188D2hboyL._SX679_.jpg)|Similar as AWP08L from AliExpress (shop smartgorilla dropshipping Store). Failed as not using ESP chip. May be newer version.|
+|Yes|Espressi|UK|TP24||![TP24](http://www.sowye.com/wp-content/uploads/2018/11/TP24.png)||
 
 ## Lights
 
