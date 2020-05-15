@@ -166,6 +166,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |[Kuled](https://www.amazon.com/gp/product/B079FDTG7T/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)|US|Smart Wifi Light Switch|KS-602S|GPIO0=Button1, GPIO12=Relay1, GPIO13=Led1|Use Tasmota Generic Module  NOTE: If you do not want LED on when switch is off, use Led1i for GPIO13  |?|1M QIO
 |[Meamor](https://www.amazon.de/gp/product/B07F9YYB49)|EU|Smart Wall Switch 3 Gang|CD302|see Smart Life CD302 below|Works with Tasmota Generic Module|?|1M QIO
 |Moes House|US|Smart Wall Switch 1-Gang|WF-WS01|GPIO3 = Button1, GPIO4 = Relay1, GPIO14 = Led1|Works with Tasmota Generic Module|?|1M|
+|Moes House|US|Smart Light Switch 1-Gang|?|GPIO12 = Button1, GPIO13 = Relay1|Works with ESPhome|?|1M|
 |Moes House|US|Smart Wall Switch 2-Gang|WF-WS02|GPIO2 = Led2, GPIO5 = Button2, GPIO12 = Button1, GPIO13 = Relay1, GPIO15 = Relay2, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
 |Moes House|US|Smart Wall Switch 3-Gang|WF-WS03|GPIO2 = Led3, GPIO3 = Button2, GPIO4 = Relay2, GPIO5 = Button3, GPIO12 = Button1, GPIO13 = Relay1, GPIO14 = Led2, GPIO15 = Relay3, GPIO16 = Led1|Works with Tasmota Generic Module|?|1M|
 |Nova Digital|BR|Novadigital Interruptor Basic 1|MS101|GPIO4 = Led1i, GPIO12 = Relay1, GPIO13 = Button1 |?|?|?|
