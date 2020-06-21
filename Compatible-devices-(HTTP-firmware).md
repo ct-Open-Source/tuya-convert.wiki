@@ -78,7 +78,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |UK|[VIGICA 2.1A USB Charger 13A WiFi Wall Socket Smart Switch](https://www.amazon.co.uk/gp/product/B07GBQJSHK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|Wall outlet|Wall outlet with 2 sockets and 2 USB chargers|GPIO0: Button 1; GPIO5: Relay 2; GPIO9: Button 2; GPIO12: Relay 1|||
 |UK|Hyleton 313|HLT-313|wifi smart plug|GPIO0 = LED2i, GPIO2 = LED1i,GPIO13 = Button1,GPIO15 = Relay1|-|?|?
 |UK|Hyleton 336|HLT-336|wifi smart power strip|GPIO0 = LED1, GPIO3 = LED2i, GPIO4 = Relay1i, GPIO5 = Button1, GPIO12 = Relay3i, GPIO13 = Relay2i, GPIO16 = Relay4i |[Template](https://blakadder.github.io/templates/hyleton_336.html)|?|1M QIO
-|UK|Koogeek|KLUP1|KLUP1 Wifi Smart Plug with energy monitoring|??|<A href="https://blakadder.github.io/templates/kogeek_KLUP1.html">Template</A>|?|
+|UK|Koogeek|KLUP1|KLUP1 Wifi Smart Plug with energy monitoring|GPIO1: Blue LED, GPIO3: Button1, GPIO4: HLW8012 CF, GPIO5: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: Red LED, GPIO14: Relay1|<A href="https://blakadder.github.io/templates/kogeek_KLUP1.html">Template</A>|?|
 |UK|Maxcio|W-UK007|Wifi Smart Plug w/ Energy Monitoring|GPIO0=Led1i, GPIO13=Button1, GPIO15=Relay1|Relay & power monitoring works with BlitzWolf SHP profile, but not LED (as GPIO0=Led2i)|?|?
 |UK|Unknown|SWA9|Power Work Google Plug|GPIO4 = LED1,GPIO5 = Relay1,GPIO13 = Button1|[Tasmota Template](https://blakadder.github.io/templates/SWA9.html)|?|1M DOUT
 |US|[AUKEY](https://smile.amazon.com/gp/product/B07CC9S4MS)|SH-PA1|Wi-Fi Smart Plug|GPIO0: Led1i (red), GPIO2: Led2i (blue), GPIO13: Button1, GPIO15: Relay1|[Tasmota Template](https://blakadder.github.io/templates/aukey_SH-PA1.html)|?|?
