@@ -91,7 +91,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
 |No|Arlec|AU|Grid Connect 40cm SMART Pedestal Fan |||Does not use ESP82XX|
-
+|Yes|Geek Aire|US|[Geek Aire Fan, Air Circulator](https://smile.amazon.com/Geek-Aire-Circulator-Oscillating-Compatible/dp/B082WBPWBF)||![](https://m.media-amazon.com/images/I/61lTSwYUTFL._AC_UL320_.jpg)|TuyaMCU
 ## Miscellaneous
 
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
