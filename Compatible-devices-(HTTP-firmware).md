@@ -8,6 +8,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |:--------------:|---------|:---------:|:-----------:|:------------:|:-------------------:|:-----------:|:------------:
 |AU|Arlec|PC189HA|Smart Plug In Socket With Grid Connect|GPIO4: Blue LED (inverted), GPIO12: Relay, GPIO13: Red LED (inverted), GPIO14: Button (inverted)|||
 |AU|Brilliant|20676/05|Smart Wifi Plug and USB Charger|GPIO05: Relay1, GPIO14: Button1|Tasmota Generic.  New devices have the patched firmware and will not convert OTA |?|1M DOUT
+|AU|Brilliant|20925|Smart Wifi Power Monitoring Plug|GPIO03: Button1, GPIO04:HLW8012 CF, GPIO05: HLWBL CF1, GPIO12: HLWBL SELi, GPIO13: LedLinki, GPIO14: Relay1|Tasmota Generic.  New devices have the patched firmware and will not convert OTA |?|1M DOUT
 |AU|DETA|6930HA|Rewireable Smart Plug|GPIO1: Button (inverted), GPIO13: LED (inverted), GPIO14: Relay|||
 |AU|Kogan|-|Wifi Smart Plug and power meter|GPIO0 (inverted) ( in some versions normal) Switch button, GPIO14 Relay, GPIO13 (inverted) Status led, hlw8012 power meter: GPIO12 sel pin (inverted), GPIO4 CF pin, GPIO5 CF1 pin|Used Tasmota Generic to flash Esphome|?|1M QIO @ 40MHz
 |AU|Mirabella|I002341|WiFi Power Plug with USB Port|GPIO2=LED1i(56), GPIO12=Relay1(21), GPIO13=Button1(17)|?|https://mirabellagenio.net.au/|?
