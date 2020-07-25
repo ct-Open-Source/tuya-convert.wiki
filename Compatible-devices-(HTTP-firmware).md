@@ -34,7 +34,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |EU|ablue|SP1|Smart Plug|?|?|?|?
 |EU|AISIRER|AWP07L|Smart Plug|?|works with Tasmota profile #45 (Blitzwolf)||1M DOUT @ 40MHz
 |EU|Aplic / CSL|WDP 303075|Wifi Smart Socket|?|Tasmota Profile 53|1M DOUT @ 40 MHz|
-|EU|Avatar Controls|AWP07L|Mini Smart Wifi Plug|?|Tasmota Template: {"NAME": "Avatar AWP07L", "GPIO": [56,255,255,255,0,134,0,0,131,17,132,21,0], "FLAG": 0, "BASE": 45}|?|?
+|EU|Avatar Controls|AWP07L|Mini Smart Wifi Plug|?|Tasmota Template: {"NAME": "Avatar AWP07L", "GPIO": [56,255,255,255,0,134,0,0,131,17,132,21,0], "FLAG": 0, "BASE": 45}|?|1M DOUT @ 40MHz
 |EU|Avatar Controls|AWP08L|Mini Smart Wifi Plug|GPIO03: Led1i, GPIO13: Button1, GPIO15: Relay1|?|?|1M DOUT @ 40MHz
 |EU|BlitzWolf|BW-SHP2|Smart Socket|?|Device profile already included in Tasmota|N|1M DOUT
 |EU|BlitzWolf|BW-SHP6|Smart Socket|?|Identical to BlitzWolf BW-SHP2|N|?
