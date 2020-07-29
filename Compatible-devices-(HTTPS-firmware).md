@@ -59,9 +59,10 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|LSC|EU|Filament XXL E27|0,255,0,255,0,0,0,0,38,0,37,0,0|![LSC Smart Connect - Filament E27 XXL](https://user-images.githubusercontent.com/10838968/66515569-a1858700-eadf-11e9-8115-d173242a4927.jpg)||
 |Yes|LSC|EU|RGBW E14|0,255,0,255,0,0,0,0,181,0,180,0,0|![LSC Smart Connect - RGBW E14](https://user-images.githubusercontent.com/10838968/66515904-35efe980-eae0-11e9-85ce-58d5f0744619.jpg)|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)|
 |Yes|LSC|EU|RGBW GU10|0,255,0,255,0,0,0,0,181,0,180,0,0|![LSC Smart Connect - RGBW GU10](https://user-images.githubusercontent.com/10838968/66515897-35575300-eae0-11e9-8fa8-b19300a4548d.jpg)|See [#6495](https://github.com/arendst/Sonoff-Tasmota/issues/6495)|
-|No|LSC|EU|W GU10|n/a|![LSC Smart Connect - W GU10](https://www.action.com/globalassets/cmsarticleimages/76/02/3000267_8712879146223-111.png)|Unknown|
+|No|LSC|EU|W GU10|n/a|![LSC Smart Connect - W GU10](https://user-images.githubusercontent.com/10838968/88850828-303ccf00-d1ec-11ea-80c3-34f33a05adee.jpg)|Unknown|
 |No|LSC|EU|RGBW E27|n/a|![LSC Smart Connect - RGBW E27](https://user-images.githubusercontent.com/10838968/66515905-35efe980-eae0-11e9-8e7e-231bb01dbcdd.jpg)|Contains RTL8710BN|
-|No|LSC|EU|Ceiling Fixture|n/a|![LSC Smart Connect - Ceiling Fixture](https://user-images.githubusercontent.com/10838968/66515898-35575300-eae0-11e9-98d7-20472b266c99.jpg)|Contains RTL8710BN, but easily replaceable with ESP-12|
+|No|LSC|EU|Ceiling Fixture|n/a|![LSC Smart Connect - Ceiling Fixture WCW](https://user-images.githubusercontent.com/10838968/66515898-35575300-eae0-11e9-98d7-20472b266c99.jpg)|Contains RTL8710BN, but easily replaceable with ESP-12|
+|No|LSC|EU|Ceiling Fixture|0,255,0,255,0,0,0,0,181,0,180,0,0|![LSC Smart Connect - Ceiling Fixture RGBCCT](https://user-images.githubusercontent.com/10838968/88850348-86f5d900-d1eb-11ea-94e6-d3ed715c4295.jpg)|Contains TYCL5 & SM2135|
 |Yes|Teckin|EU|SP50 Smart RGB Bulb E27|||uses Protocol 2.2|
 |Yes|Brilliant|EU|RGBW E14 HK17653S72|255,255,255,255,37,40,255,255,38,255,39,255,255|
 |No|Twoon|US| XZ-190 |says not ESP chip in logs||[Amazon](https://www.amazon.com/dp/B07R9TWL38?ref=ppx_pop_mob_ap_share)|
