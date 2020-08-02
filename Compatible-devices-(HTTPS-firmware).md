@@ -71,6 +71,10 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|NiteBird|US|[TT-WB4](https://templates.blakadder.com/nitebird_TT-WB4.html)|0,0,0,0,40,0,0,0,37,38,39,0,0|![TT-WB4](https://m.media-amazon.com/images/S/aplus-media/sc/b70090ee-c12e-4454-9a59-02721cb27415.__CR0,0,600,600_PT0_SX300_V1___.jpg)|Ordered Feb. 2020 from [Amazon](https://www.amazon.com/gp/product/B07MTYVSSV)|
 |NO!|Miboxer|Aliexpress|WL5|||Unsupported, based on WR3 RTL8710BN|
 |Yes|Elari|RU|[SmartLED Filament E27](https://elari.net/en/catalog/smart-home/smartled-filament-e27/)|[0,0,0,0,0,0,0,0,56,0,46,0,0,0]|![SmartLED Filament E27](https://elari.net/upload/iblock/a8a/a8a1a26479b4edf0fccbe5b599658e72.png)|To enter pairing mode switch on and off 5 times|
+|No|LVWIT|EU|GU10 RGB+CCT 5W 350lm|||firmware sold after Jun 2020 not vulnerable|
+|No|LVWIT|EU|E14 RGB+CCT 5W 470lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
+|No|LVWIT|EU|E27 A60 RGB+CCT 8.5W 806lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
+|No|Brizlabs|EU|E14 RGB+CCT 5W 350lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
 
 ## LED Strips
 
