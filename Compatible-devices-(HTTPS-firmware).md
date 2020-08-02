@@ -74,7 +74,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |No|LVWIT|EU|GU10 RGB+CCT 5W 350lm|||firmware sold after Jun 2020 not vulnerable|
 |No|LVWIT|EU|E14 RGB+CCT 5W 470lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
 |No|LVWIT|EU|E27 A60 RGB+CCT 8.5W 806lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
-|No|Brizlabs|EU|E14 RGB+CCT 5W 350lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
+|No|Brizlabs|EU|E14 RGB+WW 5W 350lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
 
 ## LED Strips
 
