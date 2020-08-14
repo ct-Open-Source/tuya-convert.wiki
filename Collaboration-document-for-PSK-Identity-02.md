@@ -226,6 +226,10 @@ Just to summarize what would be needed:
 - Gosund WB4 bulb
 - NX-SM400
 - Jinvoo SM-PW713
+- LOHAS E14 bulb
+- BW-LT29
+- NX-SM112
+- Zemismart 6 inch 14W WiFi RGBCW
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
@@ -245,6 +249,14 @@ Just to summarize what would be needed:
 - https://github.com/ct-Open-Source/tuya-convert/files/4907683/backup_20200711_210602.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4981803/firmware-backup-devices.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/5011017/tuya1way_flash_1M.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5015727/firmware-baf0cc.bin.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5016179/Backup.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5018720/Tuya_Backup_20200803_134931.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5037513/old-original-fw.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5059741/backup_BW-LT29.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5067474/backup_20200812_163954.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5069154/MoesGarageDoor.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5071350/firmware-backup.zip
 
 > 5 firmware backups that tuya convert made. One from a smart plug and another four from smart switches.
 
@@ -287,3 +299,5 @@ vtrust-flash
 {"ip":"10.42.42.16","gwId":"22885450c44f33b5ed3e","active":2,"ability":0,"mode":0,"encrypt":true,"productKey":"key75ugrk53wuycc","version":"3.3"}
 {"mac_addr":"c82b964e3b29","prod_idx":"64785071","auz_key":"eDOnWtAUy5gJOiKtcXkNplBMqOMjJmM3","pskKey":"ggD99i71cC7R7MTVnHadCtjaK28H2f6fOJLrG","prod_test":false}{"mac_addr":"c82b964e3b22","prod_idx":"64785071","auz_key":"in18hm8DJch2NzlkjkSVHVuFJ3kpUo6k","pskKey":"hcXNpRfvnob0zqZWQ4zL4oxa0BHHRzC6jns3X","prod_test":false}
 ```
+***
+`TLS-PSK-WITH-AES-128-CBC-SHA256 {"mac_addr":"2462a______a","prod_idx":"648______2","auz_key":"hKz8MCoerc______5vD","pskKey":"yrbbNk______rx3FfRQnRfXHs3rC8","prod_test":false}`
