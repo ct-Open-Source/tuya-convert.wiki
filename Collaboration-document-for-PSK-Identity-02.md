@@ -27,9 +27,17 @@ Here we will share and organize our findings and data from #483
 
 # Data
 
+## Known Affected Devices
+- BSD34 smart socket
+- BSD29
+- Deltaco SH-P01E
+- Bakibo TB95
+
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4052386/Deltaco_SH-P01E_20200110_image1M.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4287008/moeshouse_downlight_1m.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4303944/BSD29_firmware_1M.zip
 
 ## Network Captures
 - https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
