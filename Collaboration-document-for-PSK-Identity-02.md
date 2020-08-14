@@ -1,6 +1,6 @@
 Here we will share and organize our findings and data from #483
 
-# Findings
+# Findings (and comments that need to be edited into findings)
 - firmware OS SDK version did not change, but the hash and build time did
   - `OS SDK ver: 2.0.0(e8c5810) compiled @ Jan 25 2019 14:26:04`
   - `OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12`
@@ -38,6 +38,14 @@ Yeah, they worked pretty hard on that. There a ton of checks and countermeasures
 
 Yes. It seems Tuya copied the xkcd `getRandomNumber` function (https://xkcd.com/221/). The "randomness" comes from a small fixed pool (the string you see there). There's a computation I don't fully understand at the beginning, but it effectively memcpys a substring of that pool to use as the random data for the TLS connection. Now I have no background in cryptography, but as far as I can tell, that is not actually exploitable for us because of the pre-shared key.
 
+***
+Happy to have so many smart people helping to reverse engineer this.
+
+So that we do not spend time repeating efforts, make sure to post your findings here, and to read the entire thread. I have collected my original findings in this comment here. I can add important notes to this as we learn more.
+
+Accordingly, it would be very helpful to refrain from "me too" comments to keep the thread focused on findings. Instead, consider using the +1 reaction. Please do not take offense if I hide your non-finding related comment.
+
+@Fjuxx we have reversed the app in its entirety, which does provide useful information related to the provision process and cloud communication, however the part we are interested in, the PSK, is between the IoT device and the cloud only. Therefore efforts will be best spent reversing the firmware samples, as we can only glean so much information from the cloud.
 ***
 
 ## Procedures
