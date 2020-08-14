@@ -3,6 +3,21 @@ Here we will share and organize our findings and data from #483
 ### Please help edit this document!
 Much of this was bulk copy-pasted and needs to be transformed into a useful form
 
+# The Goal
+- Derive the PSK from the PSK identity or other known information, if that is even possible with the information we can obtain before a TLS connection is established.
+
+The challenge of this issue is mapping known information (ie `gwId`) to the PSK (`pskKey`), which as mentioned before is indeed unique to every device. This is not possible to extract from the firmware, because to obtain the firmware would require we already know the PSK (or open the device at which point OTA becomes moot).
+
+The previous implementation leaked information through the PSK ID (the MD5 of the `auzKey`), but this latest implementation uses already public information (the SHA256 of the `gwId`) as the PSK ID.
+
+It may be that the `pskKey` is totally random and only stored on Tuya servers and the smart device. If this turns out to be the case, there is no solution to our challenge and this strategy of flashing firmware OTA is no longer viable.
+
+> The `prod_idx` is used to compute the PSK identity. This is handed to the server by the client during the handshake, so it is not secret information.
+
+> `prod_idx` is not secret information, it is the first part of the `gwId`. The `gwId` is what is being hashed here, which is `prod_idx` + `mac`.
+
+> The point is that the previous implementation *did* leak secret information through the PSK identity, which we could use to compute the PSK. Now that it does not, our job is harder.
+
 # Findings (and comments that need to be edited into findings)
 - firmware OS SDK version did not change, but the hash and build time did
   - `OS SDK ver: 2.0.0(e8c5810) compiled @ Jan 25 2019 14:26:04`
@@ -16,100 +31,43 @@ Much of this was bulk copy-pasted and needs to be transformed into a useful form
   - it may use a new mechanism or additional restrictions have been imposed
 - MAC address in flash appears to be compared with actual device MAC
   - likely to foil reverse engineering attempts by running firmware on a dev board
+  - this means that a given firmware backup will only run on the original device
 - new factory written key found in flash, `"pskKey"`
+  - the app never has access to the PSK, it is only used between the IoT device and the cloud
+  - once written to flash it is never transmitted, period.
+  - stored in JSON blob at 0xFB000
+  - this is indeed the PSK key, unencrypted
+    - this means if you have a firmware backup you can use this to decrypt captures from the same device
+    - since obtaining the firmware requires a working hack or physically opening the device, this doesn't help us for OTA purposes
+  - the PSK key does not change with each new session
+    - previously the PSK key changed each session, computed using the PSK ID (fixed) and PSK hint from the server (variable)
+    - the previous implementation leaked information via the PSK ID while 02 does not
   - this may mean the encryption key will no longer be derived deterministically, big bummer
   - only found in @rsbob's backup, looks like @Farfar's was updated to this firmware and thus lacks this factory written key
     - this may mean there is still hope for devices that came with a lower firmware, since updating to this firmware would require fetching the key
     - this is a very interesting new endpoint: `tuya.device.uuid.pskkey.get`
-
-***
-
-> It appears a unique preshared key is programmed into each device at the factory. Unlike before where the key could be derived from the TLS identity, now the identity is a hash of the device's id and MAC address.
-
-> The new PSK identity derivation is:
-> '\x02' + 'BAohbmd6aG91IFR1' + sha256(prod_idx + mac_addr)
-
-> where prod_idx is the ASCII of the 8 digit product ID, and mac_addr is the MAC address of the device in hex, all lowercase, no punctuation. These parameters are all stored in the flash in a JSON blob at 0xfb000.
-
-***
-What changed was before the PSK was derived directly from the hint. Now it seems the key is preprogrammed at the factory, not computed on the device, and no information about it is ever sent to the server. The device sends its unique ID (basically MAC address) and the server figures out (presumably from a database) what the key should be. The device can request the server downgrade to the old authentication, but the server cannot ask the device to downgrade. Since we emulate the server, the downgrade path doesn't help us.
-
-> I tried to load the firmware backup onto a Node-MCU-like board, but I got this error
-
-Yeah, they worked pretty hard on that. There a ton of checks and countermeasures to make running the firmware on anything other than the Tuya device very difficult. I'd assume the concern was counterfeit devices mooching off their cloud services. But as a result, getting this firmware running under a debugger is probably a real challenge. I relied on static analysis personally, so I didn't try it. They do many checks against the MAC address and hardware identifiers and each device is given a unique (?) API key, so if one was cloned, they could easily blacklist all of the cloned devices. 
-
-> Curious constant (in tuya_tls.c, perhaps?)
-
-Yes. It seems Tuya copied the xkcd `getRandomNumber` function (https://xkcd.com/221/). The "randomness" comes from a small fixed pool (the string you see there). There's a computation I don't fully understand at the beginning, but it effectively memcpys a substring of that pool to use as the random data for the TLS connection. Now I have no background in cryptography, but as far as I can tell, that is not actually exploitable for us because of the pre-shared key.
-
-***
-We have reversed the app in its entirety, which does provide useful information related to the provision process and cloud communication, however the part we are interested in, the PSK, is between the IoT device and the cloud only. Therefore efforts will be best spent reversing the firmware samples, as we can only glean so much information from the cloud.
-***
-the userland SDK has been out for quite some time. We are not interested in the pairing process as that has already been faithfully recreated. The missing piece is how to derive the PSK from the PSK identity, if that is even possible with the information we can obtain before a TLS connection is established.
-
-the PSK is never sent to the client application. It is only between the device and the cloud. Again, the pairing process is not the issue. The device has already paired successfully by the time it makes registration calls.
-***
-I can add to that a bit. After analyzing some of the firmware dumps posted here, I've been able to extract the PSK from some of the devices and decrypt the packet captures. Looking at the decrypted TLS communication between the device and Tuya's servers, it would appear the PSK is not transmitted to the device during normal pairing on up-to-date devices. Even if it were, it would be encrypted with itself, so not very useful.
-
-It would appear that outside of updating a vulnerable device to the new firmware, the PSK never leaves Tuya's servers. Since this communication is encrypted by the highest version of the encryption scheme that the device supports, this isn't too helpful. Currently we can only decrypt that communication if the device is on the old firmware or we have a firmware dumps from that particular device.
-
-Note also, it would appear the PSK is unique to each device, not shared among an entire model (as far as I can tell). Perhaps most odd is that some of the affected devices in this thread have clearly undergone firmware updates, despite claims that they have never been used. Looking at the stored wifi credentials, there is no evidence of them having been online before. I'm guessing Tuya is doing something to offer updates to existing stock. This is a bit strange, considering you can fully flash the device over the exposed UART test points. The hidden prod_test mode (production test) may be related. I haven't fully reverse engineered how it works, but it seems to offer the ability to perform many configuration actions.
-
-There are a few other approaches I've come up with, but so far none of them have worked out. I've still got one or two more to explore when I have some time.
-
-If anyone has a really old firmware dump from before they implemented TLS/HTTPS, that might be useful.
-
-EDIT: As an aside, there is currently unused code for what I think is certificate pinning in the Tuya SDK (the one on the device). Not sure why, but it's there.
-
-***
-> I remember watching hak5 ages ago and they have a linux app that would just acept anyone trying to connect to there default ssid using any PSK it would just say yes and accept them could we use something like this work?
-
-No. You are probably referring to the WiFi pineapple and Jasager, which are for spoofing WiFi networks. The PSK they refer to is the WiFi password. The PSK we care about is a different "password" used to talk to Tuya's servers. Unlike the situation Jasager targets, the server cannot tell Tuya devices to turn off encryption. The devices will reject any connection not secured with the TLS_PSK_WITH_AES_128_CBC_SHA256 cipher suite.
-
-> A. In this case we can extract the PSK from the firmware backup of that particular device, no? tuya-convert already does the backup, so if we could extract the device specific PSK, would that solve the issue?
-
-Not exactly. In order for tuya-convert to perform the backup, it must first reflash the device with the intermediate firmware. This requires breaking the TLS connection with the server by obtaining the PSK. So while you can get the PSK from the backup, obtaining it over WiFi requires you have the PSK already. 
-
-> B. By the "the device" you mean mobile app? How come unused code is part of the firmware and was not omitted by the compiler?
-
-Nope. By "device" I do mean the smart device, i.e. light bulb, power switch, motion sensor, etc. Because the Tuya SDK compilation process uses statically linked libraries, it is actually possible for the compiler to eliminate unused functions. Doing to an exported symbol from a library requires using a compiler (technically linker) feature called "link-time optimization". I haven't verified this against my firmware dump yet, but I do not believe Tuya is using this feature. 
-
-> C. why do they use PSK, why not do the certificate pinning to the cloud? if I were to develop a firmware, I would do so, what is stopping them?
-
-The likely answer is that the public key cryptography necessary to validate a certificate or chain is too slow on the ESP8266. I'm not entirely certain how the Tuya device connection to the server handles current status (e.g. turning a light on), but if it is frequently opening a new TLS connection, this could result in unacceptable latency in controlling the device. By using a preshared key, they can avoid needing to validate the certificate and perform the Diffie–Hellman key derivation. Instead they skip directly to deriving the TLS master key via a single SHA256 hash operation.
-
-***
-The challenge of this issue is mapping known information (ie `gwId`) to the PSK (`pskKey`), which as mentioned before is indeed unique to every device. As @iracigt points out, this is not possible to extract this from the firmware, because to obtain the firmware would require we already know the PSK (or open the device at which point OTA becomes moot).
-
-The previous implementation leaked information through the PSK ID (the MD5 of the `auzKey`), but this latest implementation uses already public information (the SHA256 of the `gwId`) as the PSK ID.
-
-It may be that the `pskKey` is totally random and only stored on Tuya servers and the smart device. If this turns out to be the case, there is no solution to our challenge and this strategy of flashing firmware OTA is no longer viable.
-
-***
-Some of the pskKey and auz_key extracted from the posted firmwares above:
-
-https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-599560871 : `{"mac_addr":"2462ab3989fe","prod_idx":"08488420","auz_key":"diI5mLzLQx5GBNCQQZsZ8J0dQLYMaAeT","pskKey":"Z9ir6z2hsTlRVJKwEZyqpfyIzfLyzkMBkwyGd","prod_test":false}`
-
-https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-570766710 :
-`{"mac_addr":"c44f33bc1794","prod_idx":"65046664","auz_key":"tKzPU69mMe3ns8PmA5M2cAuUUDOtrTeA","pskKey":"yhULg57DUA3Uo1xTP5xhoI0C1kRpWQOwqjMO8","prod_test":false}`
-
-https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-594468592 : 
-`{"mac_addr":"98f4abc96ac3","prod_idx":"06402221","auz_key":"Yw0VAIvFe3aWlvdKEZfmBPg8xfQ3Jg4Q","pskKey":"kPJ6yZaAbTUqlk5fHrCN6DyWY2Flz9LLI49un","prod_test":false}`
-
-* The alphabet for both auz_key and pskKey seem to be (a-z, A-Z, 0-9), which is [not base64](https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-660377239) (a-z, A-Z, 0-9, +, /). That would lead me to the guess, that they are not the result of any computation (like hashing the mac_addr or the like), because converting the binary result of such a computation into the above format is not straight forward. 
-* Does anybody have an idea, why the length of the pskKey is 37? That sounds rather random.
-
-***
-We know that is it likely not base64, as we have plenty of samples and no instances of the `+/` characters. It is possible that it is base62, but it seems more likely that this is a random string generated at the factory and stored only on the device and the cloud.
-***
-> The missing part is how to compute the PSK from the PSK identity, if that is possible with the information we have.
-
-> The `prod_idx` is used to compute the PSK identity. This is handed to the server by the client during the handshake, so it is not secret information.
-
-> `prod_idx` is not secret information, it is the first part of the `gwId`. The `gwId` is what is being hashed here, which is `prod_idx` + `mac`.
-
-> The point is that the previous implementation *did* leak secret information through the PSK identity, which we could use to compute the PSK. Now that it does not, our job is harder.
-
+      - if we can figure out the format of this call, we could try faking it and seeing what it returns after multiple calls
+      - to do this, we'll need to capture network traffic from a device upgrading to this firmware from an older one without PSK 02
+- PSK ID derivation:
+  - '\x02' + 'BAohbmd6aG91IFR1' + sha256(gwId)
+  - where gwId = prod_idx + mac_addr
+  - where prod_idx is an 8 digit ASCII identifier for that device model
+  - where mac_addr is the lowercase hex representation of the device MAC address
+- The device can request the server downgrade to the old authentication, but the server cannot ask the device to downgrade
+  - Since we emulate the server, the downgrade path doesn't help us.
+- outside of updating a vulnerable device to the new firmware, the PSK never leaves Tuya's servers
+  - Since this communication is encrypted by the highest version of the encryption scheme that the device supports, this isn't too helpful. Currently we can only decrypt that communication if the device is on the old firmware or we have a firmware dumps from that particular device.
+- the PSK is unique to each device, not shared among an entire model
+- there is currently unused code for what I think is certificate pinning in the Tuya SDK (the one on the device)
+- the server cannot tell Tuya devices to turn off encryption
+  - The devices will reject any connection not secured with the TLS_PSK_WITH_AES_128_CBC_SHA256 cipher suite.
+- why do they use PSK, why not do the certificate pinning to the cloud?
+  - likely answer is that the public key cryptography necessary to validate a certificate or chain is too slow on the ESP8266
+- The alphabet for both auz_key and pskKey seem to be (a-z, A-Z, 0-9)
+  - We know that is it likely not base64, as we have plenty of samples and no instances of the `+/` characters
+  - It is possible that it is base62, but it seems more likely that this is a random string generated at the factory and stored only on the device and the cloud.
+    - That would lead me to the guess, that they are not the result of any computation (like hashing the mac_addr or the like), because converting the binary result of such a computation into the above format is not straight forward.
+  - Does anybody have an idea, why the length of the pskKey is 37? That sounds rather random.
 
 ## Procedures
 
@@ -289,3 +247,11 @@ vtrust-flash
 {"ip":"10.42.42.16","gwId":"22885450c44f33b5ed3e","active":2,"ability":0,"mode":0,"encrypt":true,"productKey":"key75ugrk53wuycc","version":"3.3"}
 {"mac_addr":"c82b964e3b29","prod_idx":"64785071","auz_key":"eDOnWtAUy5gJOiKtcXkNplBMqOMjJmM3","pskKey":"ggD99i71cC7R7MTVnHadCtjaK28H2f6fOJLrG","prod_test":false}{"mac_addr":"c82b964e3b22","prod_idx":"64785071","auz_key":"in18hm8DJch2NzlkjkSVHVuFJ3kpUo6k","pskKey":"hcXNpRfvnob0zqZWQ4zL4oxa0BHHRzC6jns3X","prod_test":false}
 ```
+
+https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-599560871 : `{"mac_addr":"2462ab3989fe","prod_idx":"08488420","auz_key":"diI5mLzLQx5GBNCQQZsZ8J0dQLYMaAeT","pskKey":"Z9ir6z2hsTlRVJKwEZyqpfyIzfLyzkMBkwyGd","prod_test":false}`
+
+https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-570766710 :
+`{"mac_addr":"c44f33bc1794","prod_idx":"65046664","auz_key":"tKzPU69mMe3ns8PmA5M2cAuUUDOtrTeA","pskKey":"yhULg57DUA3Uo1xTP5xhoI0C1kRpWQOwqjMO8","prod_test":false}`
+
+https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-594468592 : 
+`{"mac_addr":"98f4abc96ac3","prod_idx":"06402221","auz_key":"Yw0VAIvFe3aWlvdKEZfmBPg8xfQ3Jg4Q","pskKey":"kPJ6yZaAbTUqlk5fHrCN6DyWY2Flz9LLI49un","prod_test":false}`
