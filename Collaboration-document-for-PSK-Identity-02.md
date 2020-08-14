@@ -1,5 +1,8 @@
 Here we will share and organize our findings and data from #483
 
+### Please help edit this document!
+Much of this was bulk copy-pasted and needs to be transformed into a useful form
+
 # Findings (and comments that need to be edited into findings)
 - firmware OS SDK version did not change, but the hash and build time did
   - `OS SDK ver: 2.0.0(e8c5810) compiled @ Jan 25 2019 14:26:04`
