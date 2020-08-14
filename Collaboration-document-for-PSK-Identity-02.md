@@ -28,6 +28,17 @@ Here we will share and organize our findings and data from #483
 > where prod_idx is the ASCII of the 8 digit product ID, and mac_addr is the MAC address of the device in hex, all lowercase, no punctuation. These parameters are all stored in the flash in a JSON blob at 0xfb000.
 
 ***
+What changed was before the PSK was derived directly from the hint. Now it seems the key is preprogrammed at the factory, not computed on the device, and no information about it is ever sent to the server. The device sends its unique ID (basically MAC address) and the server figures out (presumably from a database) what the key should be. The device can request the server downgrade to the old authentication, but the server cannot ask the device to downgrade. Since we emulate the server, the downgrade path doesn't help us.
+
+> I tried to load the firmware backup onto a Node-MCU-like board, but I got this error
+
+Yeah, they worked pretty hard on that. There a ton of checks and countermeasures to make running the firmware on anything other than the Tuya device very difficult. I'd assume the concern was counterfeit devices mooching off their cloud services. But as a result, getting this firmware running under a debugger is probably a real challenge. I relied on static analysis personally, so I didn't try it. They do many checks against the MAC address and hardware identifiers and each device is given a unique (?) API key, so if one was cloned, they could easily blacklist all of the cloned devices. 
+
+> Curious constant (in tuya_tls.c, perhaps?)
+
+Yes. It seems Tuya copied the xkcd `getRandomNumber` function (https://xkcd.com/221/). The "randomness" comes from a small fixed pool (the string you see there). There's a computation I don't fully understand at the beginning, but it effectively memcpys a substring of that pool to use as the random data for the TLS connection. Now I have no background in cryptography, but as far as I can tell, that is not actually exploitable for us because of the pre-shared key.
+
+***
 
 ## Procedures
 > The missing part is how to compute the PSK from the PSK identity, if that is possible with the information we have.
@@ -79,6 +90,13 @@ esptool.py read_flash 0 0x100000 firmware.bin
 
 ***
 
+Get:
+https://github.com/espressif/esptool
+Issue command:
+esptool.py read_flash 0 0x100000 firmware-backup.bin
+
+***
+
 # Data
 
 ## Known Affected Devices
@@ -92,6 +110,13 @@ esptool.py read_flash 0 0x100000 firmware.bin
 - Teckin SB50
 - Gosund 800l bulb
 - Merkury MI-EW003-999W LED Light strip
+- DETA Quad Smart Switch (6904HA)
+- DETA Triple Smart Switch
+- Arlec GLD060HA lamp
+- AOFO Smart Power Strip (ZLD-44EU-W)
+- Gosund SP 112
+- Arlec PC399HA
+
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
@@ -101,6 +126,8 @@ esptool.py read_flash 0 0x100000 firmware.bin
 - https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4732853/AOFO_ZLD-44EU-W_20200604_image1M.bin.gz
+- https://github.com/ct-Open-Source/tuya-convert/files/4732914/firmware-backup.zip
 
 ## Network Captures
 - https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
@@ -110,3 +137,22 @@ esptool.py read_flash 0 0x100000 firmware.bin
 - https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
 
 ## Strings
+OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12
+[N]%s:%d metedata is without encryption, cover this partition with encrypted data
+[N]%s:%d var block [%d] last version is without encryption,now need to encrypt data and cover this partition
+[ERR]%s:%d flash_aes128_ecb_encrypt err
+[ERR]%s:%d !!!!!!CHIP_MAC:%s FLASH_MAC:%s!!!!!!
+aes-internal-dec.c
+aes-internal-enc.c
+lhttps://a3.tuyacn.com/gw.json
+https://a3.tuyaeu.com/gw.json
+https://a3-ueaz.tuyaus.com/gw.json
+https://a3.tuyaus.com/gw.json
+{"mac_addr":"500291e8f141","prod_idx":"26636676","auz_key":"wg7xdxUcsi7W0EmnPUlEtuwoyZwcF2W2","pskKey":"GUKgTWzsxGCn8UR5tIFFluuKD2qA8FYmaZwY2","prod_test":false}
+{"ap_ssid":"SmartLife","ap_pwd":null}
+{"CC":"CN"}
+vtrust-flash
+ESP_E8F141
+vtrust-flash
+
+***
