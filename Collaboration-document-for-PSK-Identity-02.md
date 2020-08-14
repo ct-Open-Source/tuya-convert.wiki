@@ -26,5 +26,6 @@ Here we will share and organize our findings and data from #483
 - https://github.com/ct-Open-Source/tuya-convert/files/4052386/Deltaco_SH-P01E_20200110_image1M.zip
 
 ## Network Captures
+- https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
 
 ## Strings
