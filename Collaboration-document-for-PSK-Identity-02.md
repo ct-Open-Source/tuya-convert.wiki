@@ -30,9 +30,7 @@ Here we will share and organize our findings and data from #483
 ***
 
 ## Procedures
-> > I'll take a closer look when I have some more time but is that all we need to flash the firmware?
-
-> No, it's a bit more complicated than that. The missing part is how to compute the PSK from the PSK identity, if that is possible with the information we have.
+> The missing part is how to compute the PSK from the PSK identity, if that is possible with the information we have.
 
 > As @iracigt has said, the `prod_idx` is used to compute the PSK identity. This is handed to the server by the client during the handshake, so it is not secret information.
 
@@ -52,7 +50,34 @@ Here we will share and organize our findings and data from #483
 > 7. Open the device and read the firmware over serial using `esptool.py`
 
 ***
+1. Install `create_ap`
+```
+git clone https://github.com/oblique/create_ap
+cd create_ap
+sudo make install
+cd ..
+```
+2. Setup a pass through AP (assuming your interface is `wlan0`)
+```
+sudo create_ap wlan0 wlan0 MyAccessPoint MyPassPhrase
+```
+3. Start recording
+```
+tcpdump -i wlan0 -w capture.pcap
+```
+4. Connect your phone to `MyAccessPoint` (or whatever you decide to call it)
+5. Use the app (SmartLife or vendor branded app) to pair the device
+6. Wait for registration to complete
+7. Disconnect the device
+8. Go back to `tcpdump` and press `Ctrl` + `C`
+9. Disassemble the device and connect to the serial port of the ESP
+10. Download the firmware using `esptool`
+```
+esptool.py read_flash 0 0x100000 firmware.bin
+```
+11. Upload both `capture.pcap` and `firmware.bin`
 
+***
 
 # Data
 
@@ -63,17 +88,25 @@ Here we will share and organize our findings and data from #483
 - Bakibo TB95
 - Bakibo TP22Y
 - MoesHouse Smart Downlight
-
+- loratap sc500w curtain switch
+- Teckin SB50
+- Gosund 800l bulb
+- Merkury MI-EW003-999W LED Light strip
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4052386/Deltaco_SH-P01E_20200110_image1M.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4287008/moeshouse_downlight_1m.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4303944/BSD29_firmware_1M.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
 
 ## Network Captures
 - https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4205411/bakiboT22Y.pcap.zip
-
+- https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
 
 ## Strings
