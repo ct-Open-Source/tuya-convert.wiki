@@ -194,32 +194,32 @@ Just to summarize what would be needed:
 # Data
 
 ## Known Affected Devices
-- BSD34 smart socket
-- BSD29
-- Deltaco SH-P01E
+- AOFO Smart Power Strip (ZLD-44EU-W)
+- Arlec GLD060HA lamp
+- Arlec PC399HA
 - Bakibo TB95
 - Bakibo TP22Y
-- MoesHouse Smart Downlight
-- loratap sc500w curtain switch
-- Teckin SB50
-- Gosund 800l bulb
-- Merkury MI-EW003-999W LED Light strip
+- BSD29
+- BSD34 smart socket
+- BW-LT29
+- Deltaco SH-P01E
 - DETA Quad Smart Switch (6904HA)
 - DETA Triple Smart Switch
-- Arlec GLD060HA lamp
-- AOFO Smart Power Strip (ZLD-44EU-W)
-- Gosund SP 112
-- Arlec PC399HA
 - Etersky WF-CS01 Curtain Switch
+- Gosund 800l bulb
+- Gosund SP 112
 - Gosund WB4 bulb
-- NX-SM400
 - Jinvoo SM-PW713
 - LOHAS E14 bulb
-- BW-LT29
-- NX-SM112
-- Zemismart 6 inch 14W WiFi RGBCW
-- UCOMEN Outdoor Sockets PA-GEBA-01SWP2
+- loratap sc500w curtain switch
 - Merkury MI-BW320-999W Light bulb
+- Merkury MI-EW003-999W LED Light strip
+- MoesHouse Smart Downlight
+- NX-SM112
+- NX-SM400
+- Teckin SB50
+- UCOMEN Outdoor Sockets PA-GEBA-01SWP2
+- Zemismart 6 inch 14W WiFi RGBCW
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
