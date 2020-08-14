@@ -47,6 +47,52 @@ Accordingly, it would be very helpful to refrain from "me too" comments to keep 
 
 @Fjuxx we have reversed the app in its entirety, which does provide useful information related to the provision process and cloud communication, however the part we are interested in, the PSK, is between the IoT device and the cloud only. Therefore efforts will be best spent reversing the firmware samples, as we can only glean so much information from the cloud.
 ***
+the userland SDK has been out for quite some time. We are not interested in the pairing process as that has already been faithfully recreated. The missing piece is how to derive the PSK from the PSK identity, if that is even possible with the information we can obtain before a TLS connection is established.
+
+the PSK is never sent to the client application. It is only between the device and the cloud. Again, the pairing process is not the issue. The device has already paired successfully by the time it makes registration calls.
+***
+I can add to that a bit. After analyzing some of the firmware dumps posted here, I've been able to extract the PSK from some of the devices and decrypt the packet captures. Looking at the decrypted TLS communication between the device and Tuya's servers, it would appear the PSK is not transmitted to the device during normal pairing on up-to-date devices. Even if it were, it would be encrypted with itself, so not very useful.
+
+It would appear that outside of updating a vulnerable device to the new firmware, the PSK never leaves Tuya's servers. Since this communication is encrypted by the highest version of the encryption scheme that the device supports, this isn't too helpful. Currently we can only decrypt that communication if the device is on the old firmware or we have a firmware dumps from that particular device.
+
+Note also, it would appear the PSK is unique to each device, not shared among an entire model (as far as I can tell). Perhaps most odd is that some of the affected devices in this thread have clearly undergone firmware updates, despite claims that they have never been used. Looking at the stored wifi credentials, there is no evidence of them having been online before. I'm guessing Tuya is doing something to offer updates to existing stock. This is a bit strange, considering you can fully flash the device over the exposed UART test points. The hidden prod_test mode (production test) may be related. I haven't fully reverse engineered how it works, but it seems to offer the ability to perform many configuration actions.
+
+There are a few other approaches I've come up with, but so far none of them have worked out. I've still got one or two more to explore when I have some time.
+
+If anyone has a really old firmware dump from before they implemented TLS/HTTPS, that might be useful.
+
+EDIT: As an aside, there is currently unused code for what I think is certificate pinning in the Tuya SDK (the one on the device). Not sure why, but it's there.
+
+***
+> I remember watching hak5 ages ago and they have a linux app that would just acept anyone trying to connect to there default ssid using any PSK it would just say yes and accept them could we use something like this work?
+
+No. You are probably referring to the WiFi pineapple and Jasager, which are for spoofing WiFi networks. The PSK they refer to is the WiFi password. The PSK we care about is a different "password" used to talk to Tuya's servers. Unlike the situation Jasager targets, the server cannot tell Tuya devices to turn off encryption. The devices will reject any connection not secured with the TLS_PSK_WITH_AES_128_CBC_SHA256 cipher suite.
+
+> A. In this case we can extract the PSK from the firmware backup of that particular device, no? tuya-convert already does the backup, so if we could extract the device specific PSK, would that solve the issue?
+
+Not exactly. In order for tuya-convert to perform the backup, it must first reflash the device with the intermediate firmware. This requires breaking the TLS connection with the server by obtaining the PSK. So while you can get the PSK from the backup, obtaining it over WiFi requires you have the PSK already. 
+
+> B. By the "the device" you mean mobile app? How come unused code is part of the firmware and was not omitted by the compiler?
+
+Nope. By "device" I do mean the smart device, i.e. light bulb, power switch, motion sensor, etc. Because the Tuya SDK compilation process uses statically linked libraries, it is actually possible for the compiler to eliminate unused functions. Doing to an exported symbol from a library requires using a compiler (technically linker) feature called "link-time optimization". I haven't verified this against my firmware dump yet, but I do not believe Tuya is using this feature. 
+
+> C. why do they use PSK, why not do the certificate pinning to the cloud? if I were to develop a firmware, I would do so, what is stopping them?
+
+The likely answer is that the public key cryptography necessary to validate a certificate or chain is too slow on the ESP8266. I'm not entirely certain how the Tuya device connection to the server handles current status (e.g. turning a light on), but if it is frequently opening a new TLS connection, this could result in unacceptable latency in controlling the device. By using a preshared key, they can avoid needing to validate the certificate and perform the Diffie–Hellman key derivation. Instead they skip directly to deriving the TLS master key via a single SHA256 hash operation.
+
+***
+To be absolutely clear, the challenge of this issue is mapping known information (ie `gwId`) to the PSK (`pskKey`), which as mentioned before is indeed unique to every device. As @iracigt points out, this is not possible to extract this from the firmware, because to obtain the firmware would require we already know the PSK (or open the device at which point OTA becomes moot).
+
+The previous implementation leaked information through the PSK ID (the MD5 of the `auzKey`), but this latest implementation uses already public information (the SHA256 of the `gwId`) as the PSK ID.
+
+It may be that the `pskKey` is totally random and only stored on Tuya servers and the smart device. If this turns out to be the case, there is no solution to our challenge and this strategy of flashing firmware OTA is no longer viable.
+
+**Please read the thread** before posting questions ideas or information, and please move the side chatter to a side channel, as this thread is already getting unmanageably long with duplicate comments, uninformed questions and off topic chat. Unless we can keep the focus on solving the challenge (which again, is mapping known information to the PSK) I will have to lock this thread.
+
+***
+
+
+
 
 ## Procedures
 > The missing part is how to compute the PSK from the PSK identity, if that is possible with the information we have.
@@ -124,7 +170,8 @@ esptool.py read_flash 0 0x100000 firmware-backup.bin
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Gosund SP 112
 - Arlec PC399HA
-
+- Etersky WF-CS01 Curtain Switch
+- Gosund WB4 bulb
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
@@ -136,6 +183,17 @@ esptool.py read_flash 0 0x100000 firmware-backup.bin
 - https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4732853/AOFO_ZLD-44EU-W_20200604_image1M.bin.gz
 - https://github.com/ct-Open-Source/tuya-convert/files/4732914/firmware-backup.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4743192/gosund_sp112_capture.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4755710/Merkaryv3.3.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4812333/gosund-WB4.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4875072/dxpow_WP1_original_fw.zip
+
+> 5 firmware backups that tuya convert made. One from a smart plug and another four from smart switches.
+
+[firmware-9c52d8.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881063/firmware-9c52d8.bin.gz)
+[firmware-52a6fb.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881064/firmware-52a6fb.bin.gz)
+[firmware-a068f4.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881065/firmware-a068f4.bin.gz)
+[firmware-a0709d.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881066/firmware-a0709d.bin.gz)
 
 ## Network Captures
 - https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
@@ -143,6 +201,8 @@ esptool.py read_flash 0 0x100000 firmware-backup.bin
 - https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4743192/gosund_sp112_capture.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4755710/Merkaryv3.3.zip
 
 ## Strings
 OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12
@@ -164,3 +224,4 @@ ESP_E8F141
 vtrust-flash
 
 ***
+{"ip":"10.42.42.16","gwId":"22885450c44f33b5ed3e","active":2,"ability":0,"mode":0,"encrypt":true,"productKey":"key75ugrk53wuycc","version":"3.3"}
