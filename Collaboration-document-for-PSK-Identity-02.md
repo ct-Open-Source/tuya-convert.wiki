@@ -22,5 +22,9 @@ Here we will share and organize our findings and data from #483
 # Data
 
 ## Firmware
+https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
+
+
+## Network Captures
 
 ## Strings
