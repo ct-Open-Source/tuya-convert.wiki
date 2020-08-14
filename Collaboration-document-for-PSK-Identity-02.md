@@ -19,6 +19,12 @@ Here we will share and organize our findings and data from #483
     - this may mean there is still hope for devices that came with a lower firmware, since updating to this firmware would require fetching the key
     - this is a very interesting new endpoint: `tuya.device.uuid.pskkey.get`
 
+> It appears a unique preshared key is programmed into each device at the factory. Unlike before where the key could be derived from the TLS identity, now the identity is a hash of the device's id and MAC address. For those following along, the new identity derivation is:
+
+> '\x02' + 'BAohbmd6aG91IFR1' + sha256(prod_idx + mac_addr)
+
+> where prod_idx is the ASCII of the 8 digit product ID, and mac_addr is the MAC address of the device in hex, all lowercase, no punctuation. These parameters are all stored in the flash in a JSON blob at 0xfb000.
+
 # Data
 
 ## Firmware
@@ -27,5 +33,7 @@ Here we will share and organize our findings and data from #483
 
 ## Network Captures
 - https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4205411/bakiboT22Y.pcap.zip
+
 
 ## Strings
