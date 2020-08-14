@@ -233,6 +233,7 @@ Just to summarize what would be needed:
 - BW-LT29
 - NX-SM112
 - Zemismart 6 inch 14W WiFi RGBCW
+- UCOMEN Outdoor Sockets PA-GEBA-01SWP2
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
