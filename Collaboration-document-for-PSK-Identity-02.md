@@ -178,9 +178,30 @@ This assumes you have a device you can physically flash and that it's possible f
 
 It may be when a device is first updated through the app, that the new randomly generated PSK is linked to the device MAC (or other device identifier), and that same PSK is issued again after downgrading and updating.  Or a random PSK is generated each time.
 
-
-
 ***
+To clarify: As I understood, we need a device with a firmware that can be converted but isnt yet or one that has been converted + a backup of its original backup availiable.
+Then follow the steps of @finnzz . Devices that can not be patched are around and afaik dont help.
+***
+Yeah, a number of people have talked about ordering a group of plugs or bulbs, etc. And said that only some flashed with TuyaConvert (old Tuya firmware) while the others gave the PSK error (new Tuya firmware)
+
+In this case you know there is a patched firmware available, which may also be waiting in the Tuya app for devices still on the old firmware. And if you can open the device up to serially flash, then you can run through the procedure.
+
+As @Schlabberanesi was saying, another option is that you have a device with Tasmota/ESPHome, you saved the stock firmware, and you know the device has the patched firmware waiting for it in the Tuya app. You could then serially flash that Tasmota/ESPHome device back to stock and go through the process of ungrading/downgrading described above.
+
+Edit: The question here is how are devices with old firmware being integrated into Tuya's newer security scheme. And can this help us understand how these new PSKs are created.
+***
+@ratsputin Only if you are able to open the bulb up to serial flash it.  You would need to serial flash it to put it back to stock anyway.  And once you register the bulb in the Tuya app and update the firmware, the only way to revert to the old firmware will be with a serial flash.
+
+So if you can, then go through this procedure:
+https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-663500470
+And maybe we will get lucky and learn something from comparing the backups.
+
+Just to summarize what would be needed:
+1) need a Tuya device with old firmware, that works with TuyaConvert
+2) a patched firmware has to exist for that device model, and be available in the Tuya app for you to get. 
+3) you need to be able to open the device up to serial flash it.
+***
+
 
 # Data
 
@@ -222,6 +243,8 @@ It may be when a device is first updated through the app, that the new randomly 
 - https://github.com/ct-Open-Source/tuya-convert/files/4875072/dxpow_WP1_original_fw.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4903594/backup_20200709_112518.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4907683/backup_20200711_210602.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/4981803/firmware-backup-devices.zip
+- https://github.com/ct-Open-Source/tuya-convert/files/5011017/tuya1way_flash_1M.zip
 
 > 5 firmware backups that tuya convert made. One from a smart plug and another four from smart switches.
 
@@ -240,6 +263,7 @@ It may be when a device is first updated through the app, that the new randomly 
 - https://github.com/ct-Open-Source/tuya-convert/files/4755710/Merkaryv3.3.zip
 
 ## Strings
+```
 OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12
 [N]%s:%d metedata is without encryption, cover this partition with encrypted data
 [N]%s:%d var block [%d] last version is without encryption,now need to encrypt data and cover this partition
@@ -257,6 +281,9 @@ https://a3.tuyaus.com/gw.json
 vtrust-flash
 ESP_E8F141
 vtrust-flash
-
+```
 ***
+```
 {"ip":"10.42.42.16","gwId":"22885450c44f33b5ed3e","active":2,"ability":0,"mode":0,"encrypt":true,"productKey":"key75ugrk53wuycc","version":"3.3"}
+{"mac_addr":"c82b964e3b29","prod_idx":"64785071","auz_key":"eDOnWtAUy5gJOiKtcXkNplBMqOMjJmM3","pskKey":"ggD99i71cC7R7MTVnHadCtjaK28H2f6fOJLrG","prod_test":false}{"mac_addr":"c82b964e3b22","prod_idx":"64785071","auz_key":"in18hm8DJch2NzlkjkSVHVuFJ3kpUo6k","pskKey":"hcXNpRfvnob0zqZWQ4zL4oxa0BHHRzC6jns3X","prod_test":false}
+```
