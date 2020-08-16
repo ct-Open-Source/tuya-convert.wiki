@@ -176,6 +176,7 @@ Just to summarize what would be needed:
 - NX-SM112
 - NX-SM400
 - Teckin SB50
+- TreatLife Smart Dimmer Switch DS01C
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
 - Zemismart 6 inch 14W WiFi RGBCW
 
