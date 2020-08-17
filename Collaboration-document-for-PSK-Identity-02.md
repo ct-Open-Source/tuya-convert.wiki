@@ -158,6 +158,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - NX-SM112
 - NX-SM400
 - Powertech SL225X (firmware V3.3.16 TC compatible, V3.3.30 new PSK)
+- SMRTLite (Costco) LED Panel Light DS18901
 - Teckin SB50
 - Teckin SS42 Outdoor smart outlet
 - Treatlife A19 8W 650lm RGBCCT Bulb
