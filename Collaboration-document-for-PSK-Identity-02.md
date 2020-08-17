@@ -135,6 +135,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Arlec GLD060HA lamp
 - Arlec PC399HA
+- AWOW EU3S smart socket
 - Bakibo TB95
 - Bakibo TP22Y
 - BSD29
@@ -156,6 +157,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - NX-SM112
 - NX-SM400
 - Teckin SB50
+- Teckin SS42 Outdoor smart outlet
 - TreatLife Smart Dimmer Switch DS01C
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
 - Zemismart 6 inch 14W WiFi RGBCW
