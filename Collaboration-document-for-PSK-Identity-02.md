@@ -115,8 +115,9 @@ The question here is how are devices with old firmware being integrated into Tuy
   - old firmware that works with TuyaConvert, or
   - a converted device with the original backup for that device (MAC address **must** match)
 - firmware upgrade available for that device model in the Tuya app
+  - Confirmed that it is possible to get the new PSK firmware through the app, but not guaranteed to be there for all devices
   - Teckin SB50 firmware was upgraded through Tuya app to new PSK firmware
-  - Powertech SL225X sold with new PSK firmware, but no firmware update available in Tuya app for devices with old firmware
+  - Powertech SL225X sold with new PSK firmware, but no firmware update available in Tuya app for SL225x devices with old firmware
 - ability to open the device and serial flash it
 
 #### Steps:
