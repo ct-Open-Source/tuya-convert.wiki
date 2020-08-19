@@ -138,6 +138,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Arlec GLD060HA lamp
 - Arlec PC399HA
+- Arlec PC190HA
 - AWOW EU3S smart socket
 - Bakibo TB95
 - Bakibo TP22Y
