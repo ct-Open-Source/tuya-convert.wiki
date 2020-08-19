@@ -149,6 +149,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - DETA Quad Smart Switch (6904HA)
 - DETA Triple Smart Switch
 - Etersky WF-CS01 Curtain Switch
+- FEIT Smart Wifi Bulb
 - Gosund 800l bulb
 - Gosund SP 112
 - Gosund WB4 bulb
