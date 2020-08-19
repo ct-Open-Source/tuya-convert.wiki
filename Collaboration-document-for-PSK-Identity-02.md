@@ -145,6 +145,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - BSD29
 - BSD34 smart socket
 - BW-LT29
+- Deltaco SH-P01
 - Deltaco SH-P01E
 - DETA Quad Smart Switch (6904HA)
 - DETA Triple Smart Switch
