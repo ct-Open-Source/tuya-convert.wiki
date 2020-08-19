@@ -252,9 +252,3 @@ https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-570766710
 
 https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-594468592 : 
 `{"mac_addr":"98f4abc96ac3","prod_idx":"06402221","auz_key":"Yw0VAIvFe3aWlvdKEZfmBPg8xfQ3Jg4Q","pskKey":"kPJ6yZaAbTUqlk5fHrCN6DyWY2Flz9LLI49un","prod_test":false}`
-
-AOFO Smart Power Strip ZLD-44EU-W :
-`{"mac_addr":"d8f15bdf7e98","prod_idx":"20432477","auz_key":"5RpboSdogNamQInfsrpMeVbr01fvAd9V","pskKey":"eH3eYWXmNxaAxTJXPLhJSCucK0N8VkPwCxp24","prod_test":false}`
-
-Zemismart 6 inch 14W WiFi RGBCW : 
-`{"mac_addr":"fcf5c4800682","prod_idx":"40426764","auz_key":"UOLjYJbk07gHZO0VBHaZshkxW65HsW0d","pskKey":"WgWAqXlPnX8qAdaD8GU2Ljoa8TYaTcD65r6Ur","prod_test":false}`
