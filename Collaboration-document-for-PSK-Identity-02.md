@@ -199,6 +199,8 @@ The question here is how are devices with old firmware being integrated into Tuy
 - https://github.com/ct-Open-Source/tuya-convert/files/5069154/MoesGarageDoor.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/5071350/firmware-backup.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/5080563/firmware-backup.zip
+- https://github.com/Elkropac/esp-firmware-backup/blob/master/aofo_socket/firmware-backup.bin
+- https://github.com/Elkropac/esp-firmware-backup/blob/master/zemismart_downlight/firmware-backup.bin
 
 > 5 firmware backups that tuya convert made. One from a smart plug and another four from smart switches.
 
