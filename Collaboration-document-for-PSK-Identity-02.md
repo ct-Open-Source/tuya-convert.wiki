@@ -156,8 +156,9 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Gosund SP 112
 - Gosund WB4 bulb
 - Jinvoo SM-PW713
+- KHSUIN A19 E26 RGBCW 7w 800lm bulb
 - LOHAS E14 bulb
-- loratap sc500w curtain switch
+- Loratap sc500w curtain switch
 - Merkury MI-BW320-999W Light bulb
 - Merkury MI-EW003-999W LED Light strip
 - MoesHouse Smart Downlight
