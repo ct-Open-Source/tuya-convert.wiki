@@ -161,6 +161,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Merkury MI-BW320-999W Light bulb
 - Merkury MI-EW003-999W LED Light strip
 - MoesHouse Smart Downlight
+- Nedis Wi-Fi Smart Plug WIFIP130FWT
 - Novostella 20w Smart LED Floodlight
 - NX-SM112
 - NX-SM400
