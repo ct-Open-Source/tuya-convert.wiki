@@ -1,3 +1,5 @@
+!!!!! This method is deprecated for esp-HomeKit-devices as it already uses a combined binary, the method should be the same though for combining other binaries!!!
+
 To flash a third party bin using `tuya-convert`, you will need to upload the firmware as a single binary.
 
 Some projects might ask you to download and flash multiple files to different locations in flash. In that case, you will need to assemble the files into a single binary before flashing. Note that this is still subject to the 512KB limit for first upload.
