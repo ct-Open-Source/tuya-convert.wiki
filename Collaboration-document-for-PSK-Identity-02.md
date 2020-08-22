@@ -148,6 +148,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Deltaco SH-P01
 - Deltaco SH-P01E
 - DETA Quad Smart Switch (6904HA)
+- DETA Smart Downlight (DET902HA)
 - DETA Triple Smart Switch
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
 - Etersky WF-CS01 Curtain Switch
