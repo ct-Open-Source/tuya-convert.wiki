@@ -25,6 +25,7 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
     - interesting that this build date corresponds with the release of tuya-convert 2.0, coincidence?
 - psk begins with `02` rather than `01`
   - guessing this will tell us the psk algorithm version
+  - On OHLUX bulbs, psk begins with `03`
 - disabled most of the serial debugging output
   - unfortunate as this was a useful reverse engineering resource
 - did not respond to our `smartconfig` procedure
