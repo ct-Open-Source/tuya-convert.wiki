@@ -168,6 +168,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Novostella 20w Smart LED Floodlight
 - NX-SM112
 - NX-SM400
+- OHLUX Smart WiFi LED (ASIN B08CL2CKW3, OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12)
 - Powertech SL225X (firmware V3.3.16 TC compatible, V3.3.30 new PSK)
 - SMRTLite (Costco) LED Panel Light DS18901
 - Teckin SB50 (firmware V1.61 new PSK, was previously TC compatible until firmware update through Tuya app).
