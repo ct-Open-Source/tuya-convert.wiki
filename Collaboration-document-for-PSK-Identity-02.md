@@ -155,6 +155,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
 - Etersky WF-CS01 Curtain Switch
 - FEIT Smart Wifi Bulb
+- FEIT OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
 - Gosund 800l bulb
 - Gosund SP 112
 - Gosund WB4 bulb
@@ -172,7 +173,9 @@ The question here is how are devices with old firmware being integrated into Tuy
 - NX-SM400
 - OHLUX Smart WiFi LED (ASIN B08CL2CKW3, OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12)
 - Powertech SL225X (firmware V3.3.16 TC compatible, V3.3.30 new PSK)
+- SANA SW02-02 Smart Switch
 - SMRTLite (Costco) LED Panel Light DS18901
+- Sunco G25 RGBW Smart Bulb
 - Teckin SB50 (firmware V1.61 new PSK, was previously TC compatible until firmware update through Tuya app).
 - Teckin SS42 Outdoor smart outlet
 - Treatlife A19 8W 650lm RGBCCT Bulb
