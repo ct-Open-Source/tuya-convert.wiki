@@ -136,6 +136,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 # Data
 
 ## Known Affected Devices
+- Aoycocr X10S Ordered from Amazon April 21, 2020 (FCC ID 2AKBP-X10S)
 - AL Above Lights 810lm
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Arlec GLD060HA lamp
