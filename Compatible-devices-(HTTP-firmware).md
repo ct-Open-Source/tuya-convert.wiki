@@ -29,6 +29,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |EU|[Panamalar](https://www.amazon.de/gp/product/B07JBRRW1M/)|NX-SM200|Smart WLAN Socket|GPIO4: Led1, GPIO5: BL0937 CF, GPIO12: HLWBL SELi, GPIO13: Button1, GPIO14: NLWBL CF1, GPIO15: Relay1|-|?|1M DOUT @ 40MHz
 |EU|[Pearl](https://www.pearl.de/a-NX4458-3103.shtml)|SF-550.avs|Luminea Home Control WLAN Steckdose aussen|?|Luminea ZX2820 - Developer Branch 6.4.1.14 including power monitoring; also KMC 70011 template but without correct power monitoring|?|1M QIO @ 40MHz
 |EU|[Slitinto](https://www.amazon.de//dp/B07JGTGGXC)|NX-SP202|WiFi Smart Plug|GPIO12: Relay1, GPIO15: Relay2, The rest: ? |Generic Config|?|?
+|EU|[Smart Scket TP22]|generic|WiFi Smart Plug|GPIO3: Button1, GPIO13: Led1, GPIO14: Relay1 |Generic Config|?|?
 |EU|[Swisstone SH 100](https://www.amazon.de/Swisstone-100-WiFi-Steckdose-Sprachsteuerbar-Kindersicherung-weiß/dp/B07GD3WKVL/ref=sr_1_5?__mk_de_DE=ÅMÅŽÕÑ&keywords=Swisstone+SH+100&qid=1573832717&sr=8-5)|?| WiFi Smart Plug|GPIO12: Relay1 (21); GPIO13: Button1 (17)|Based on Generic(18) module; Use the following template: {"NAME":"SH 100","GPIO":[255,255,255,255,255,255,255,255,21,17,255,255,255],"FLAG":15,"BASE":18}|?|?
 |EU|[Vansware Smart Plug 16A](http://www.amazon.de/dp/B07MYCTHJS)|-|Wi-Fi Smart Plug with Energy Monitor|GPIO0: Button1 (17), GPIO04: HWL8012 CF (133), GPIO05: HWLBL CF1 (132), GPIO12: HWLBL SELi(132), GPIO13: Led1i (56), GPIO14: Relay1 (21) |Sonoff Classic 6.4.1.15 / Generic Module|-|-
 |EU|ablue|SP1|Smart Plug|?|?|?|?
