@@ -163,6 +163,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Jinvoo SM-PW713
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb
 - LOHAS E14 bulb
+- LOHAS Candelabra LED Bulb E12 Base
 - LOHAS RGBCW GU10 Bulb
 - Loratap sc500w curtain switch
 - Merkury MI-BW320-999W Light bulb
