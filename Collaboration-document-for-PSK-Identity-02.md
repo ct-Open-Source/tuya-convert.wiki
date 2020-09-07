@@ -273,3 +273,12 @@ AOFO Smart Power Strip ZLD-44EU-W :
 
 Zemismart 6 inch 14W WiFi RGBCW : 
 `{"mac_addr":"fcf5c4800682","prod_idx":"40426764","auz_key":"UOLjYJbk07gHZO0VBHaZshkxW65HsW0d","pskKey":"WgWAqXlPnX8qAdaD8GU2Ljoa8TYaTcD65r6Ur","prod_test":false}`
+
+## Full firmwares..
+Below are the following firmwares: Original + 3 different upgrades (from the same device) via reflashing original and then upgrading.
+- Original Firmware: https://drive.google.com/file/d/1hp39MsYcBcs9J3TP-fvSbwExhxE9OTQ0/view?usp=sharing
+- First upgrade: https://drive.google.com/file/d/1qoh6I7l_Pod-Mqlm6ueOxtrMb65UBbuy/view?usp=sharing
+- Second time: https://drive.google.com/file/d/1vauElr2v8wzsW5nsNx5cC8XmKP_pxqJl/view?usp=sharing
+- Third time: https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing
+- pcap file from the original upgrade: https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing
+Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - hit me up if any questions or something you need that I missed.
