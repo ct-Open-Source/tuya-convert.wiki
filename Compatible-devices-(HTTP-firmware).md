@@ -58,6 +58,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |EU|Mengonee|JHG01E|Wifi smart plug mini|GPIO4=LED1i, GPIO12=Relay1, GPIO13=Button1|-|?|1MB DOUT
 |EU|MoesHouse|?|Wifi Plug|GPIO5 = Led1i, GPIO12 = Relay|-|?|?
 |EU|Nedis|WIFIP110FWT|Wifi Plug|GPIO0=Pushbutton, GPIO14=Relay, GPIO13=LED, GPIO12=BL0937_Sel_Pin, GPIO5=BL0937_CF1_Pin, GPIO4=BL0937_CF_Pin|Same Config as at the "HYKKER Smart Plug", instead using a HLV8012 i/f Converter, it uses the compatible BL0937. Works fine with espurna (HYKKER-Config); not tested with Tasmota.|?|?
+|EU|Nedis|WIFIPO120FWT|Wi-Fi Smart Outdoor Plug|GPIO0=Button1, GPIO4=HLW8012 CF, GPIO5=HLWBL CF1, GPIO12=HLWBL SELi, GPIO13=Led1i, GPIO14=Relay1|[Template](https://templates.blakadder.com/nedis_WIFIPO120FWT.html)|?|?
 |EU|Novostella|B07KVWQJCP|9W 810LM E27 RGBCW 2700K-6500K|GPIO00 None, GPIO01 None, GPIO02 None, GPIO03 None,GPIO04 PWM1, GPIO05 PWM4, GPIO09 None, GPIO10 None, GPIO12 PWM2, GPIO13 PWM5, GPIO14 PWM3, GPIO15 None, GPIO16 None, FLAG None|easy flash with tuya-convert, others templates tried with issues, impossibility to manage it well|?|?
 |EU|Pearl|LHC-101.on|Luminea Home Control Touch-Lichtschalter|0: Led2; 3: Button1; 4: Relay1; 14: Led1|{"NAME": "LHC-101.on", "GPIO": [53,0,0,17,21,0,0,0,0,0,52,0,0], "FLAG": 0, "BASE": 1}|?|?
 |EU|Pearl|SF-450.avs SF-500.avs|Luminea Home Control WLAN Steckdose|Blitzwolf Profile works|Luminea 450 without powermonitor|?|?
