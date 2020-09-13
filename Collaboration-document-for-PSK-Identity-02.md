@@ -166,6 +166,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - LOHAS Candelabra LED Bulb E12 Base
 - LOHAS RGBCW GU10 Bulb
 - Loratap sc500w curtain switch
+- Maxcio YX-L01C-E14
 - Merkury MI-BW320-999W Light bulb
 - Merkury MI-EW003-999W LED Light strip
 - MoesHouse Smart Downlight
