@@ -158,6 +158,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Etersky WF-CS01 Curtain Switch
 - FEIT Smart Wifi Bulb
 - FEIT OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
+- Fitop Smart Bulb E27
 - Gosund 800l bulb
 - Gosund SP 112
 - Gosund WB4 bulb
