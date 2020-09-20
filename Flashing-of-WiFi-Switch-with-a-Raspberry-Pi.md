@@ -87,7 +87,7 @@ Instead of powering directly the ESP chip, I choosed to connect the Raspberry +5
 
 If everything was fine, you should be able to establish a connection with the chip
 
-`esptool.py chip_id`
+`esptool.py --port /dev/ttyS0 chip_id`
 
 # Flash procedure
 
@@ -96,9 +96,9 @@ Reference: https://nodemcu.readthedocs.io/en/master/flash/
 1. switch on the device with ESP GPIO0 shortcut on GND; this can be done by pressing the device button
 1. run esptool and flash the firmware
 
-`esptool.py erase_flash`
+`esptool.py --port /dev/ttyS0 erase_flash`
 
-`esptool.py write_flash -fm dout 0x0 tasmota.bin`
+`esptool.py --port /dev/ttyS0 write_flash -fm dout 0x0 tasmota.bin`
 
 # Post firmware flashing
 
