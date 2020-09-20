@@ -18,23 +18,21 @@ See for example:
 
 This page applyes to a specific device: ![DEVICE](https://user-images.githubusercontent.com/4344157/93678312-5294ef80-faad-11ea-891a-99ed5893b5c9.png)
 
-Precondition: Configure Raspberry PI inverting AMA and S0 serial in config.ini and cmdline.txt
+# Precondition: Configure Raspberry PI inverting AMA and S0 serial in config.ini and cmdline.txt
 https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/
 https://hallard.me/enable-serial-port-on-raspberry-pi/
 
-Connection:
+# Connection:
 
 - connect RPI GPIO 5V to pin 3 of 5V/3V converted
 - connect RPI GPIO TX to ESP serial RX
 - connect RPI GPIO RX to ESP serial TX
 - connect RPI GPIO GND to ESP GND
 
+# Procedure step by step:
 
-Steps:
-
-- switch on the device with ESP GPIO0 shortcut on GND; this can be done by pressing the device button
-- run esptool and flash the firmware
-
+1. switch on the device with ESP GPIO0 shortcut on GND; this can be done by pressing the device button
+1. run esptool and flash the firmware
 
 `esptool.py erase_flash`
 
