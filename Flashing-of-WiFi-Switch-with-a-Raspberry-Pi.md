@@ -39,7 +39,10 @@ In order to make the reverse enginnering of the connection, you need to identify
 
 ### Device board
 ![1](https://user-images.githubusercontent.com/4344157/93675811-55dbab80-faac-11ea-8a5e-5cf27d72f4ed.jpg)
-The test point are the circle in the bottom right part
+The test point are the circles in the bottom right part. Let's call the A, B, C, D, E, F.
+
+To follow the path up the ESP chip, you need to sollow some soldiers on the back plate.
+See the attached photo. Note that this photo is left-right flip so to more easily correlate the point in which the connection move from the front to the back plate.
 ![3](https://user-images.githubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
 
 ### Zoom on the test points
