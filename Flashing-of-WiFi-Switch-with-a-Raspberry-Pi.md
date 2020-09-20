@@ -50,6 +50,11 @@ See the attached photo. Note that this photo is left-right flip so that it's eas
 ![3](https://user-images.githubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
 
 ### Connection to the Rasperry Pi serial
+
+The pin A is clearly solded with the button; this means that it's connected to the ESP GPIO0 pint.
+There is no further need to sold this pin. When the ESP GPIO0 need to be put on ground, this is equivalent to _pressing the button_.
+
+
 ![4](https://user-images.githubusercontent.com/4344157/93675839-583e0580-faac-11ea-99dc-b309b40f227c.jpg)
 
 
