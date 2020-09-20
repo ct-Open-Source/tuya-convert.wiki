@@ -35,7 +35,10 @@ For this device the connection scheme is:
 - connect RPI GPIO RX to ESP serial TX
 - connect RPI GPIO GND to ESP GND
 
-In order to make the reverse enginnering of the connection, you need to identify the test point and to follow the path up to the ESP pins. IN this example:
+In order to make the reverse enginnering of the connection, you need to identify the test points and to follow the path up to the ESP pins.
+The test points are tipically always present in any device as they are used by the manufactor to flash the firwmare after the HW assembly.
+The test points shall allows therefore to power the chip (ESP 0 GND, +3.3 V), to connect to its serial (ESP GPIO TX, RX), to force the flash mode (ESP GPIO0) and to test that the button works properly. Indeed we need *six* test points.
+In this example...
 
 ### Device board
 ![1](https://user-images.githubusercontent.com/4344157/93675811-55dbab80-faac-11ea-8a5e-5cf27d72f4ed.jpg)
@@ -49,11 +52,18 @@ To follow the path up the ESP chip, you need to follow some solders on the back 
 See the attached photo. Note that this photo is left-right flip so that it's easy to correlate the points in which the connection move from the front to the back plate. These points are _holes_ which are visibible in the same position on both plate.
 ![3](https://user-images.githubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
 
-### Connection to the Rasperry Pi serial
+### Follow the test points
 
-The pin A is clearly solded with the button; this means that it's connected to the ESP GPIO0 pint.
+The pin A is clearly solded with the button
+
+; this means that it's connected to the ESP GPIO0 pin.
 There is no further need to sold this pin. When the ESP GPIO0 need to be put on ground, this is equivalent to _pressing the button_.
 
+The pin F is clearly connected to the main ground (the light red present almost everywhere in the board)
+
+
+
+### Connection to the Rasperry Pi serial
 
 ![4](https://user-images.githubusercontent.com/4344157/93675839-583e0580-faac-11ea-99dc-b309b40f227c.jpg)
 
