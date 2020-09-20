@@ -40,10 +40,12 @@ In order to make the reverse enginnering of the connection, you need to identify
 ### Device board
 ![1](https://user-images.githubusercontent.com/4344157/93675811-55dbab80-faac-11ea-8a5e-5cf27d72f4ed.jpg)
 The test point are the circle in the bottom right part
+![3](https://user-images.githubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
 
 ### Zoom on the test points
 ![2](https://user-images.githubusercontent.com/4344157/93675825-570cd880-faac-11ea-86db-cab972c76687.jpg)
-![3](https://user-images.g`ithubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
+
+### Connection to the Rasperry Pi serial
 ![4](https://user-images.githubusercontent.com/4344157/93675839-583e0580-faac-11ea-99dc-b309b40f227c.jpg)
 
 
