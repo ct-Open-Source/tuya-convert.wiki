@@ -18,23 +18,36 @@ See for example:
 
 This page applyes to a specific device: ![DEVICE](https://user-images.githubusercontent.com/4344157/93678312-5294ef80-faad-11ea-891a-99ed5893b5c9.png)
 
-# Precondition:
+# Precondition
 
 ## Configure Raspberry PI switching ttyAMA and ttyS0 serials 
-Follows one of these procedures to edit /boot/config.ini and /boot/cmdline.txt
+Follow one of these procedures to edit /boot/config.ini and /boot/cmdline.txt
 https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/
 https://hallard.me/enable-serial-port-on-raspberry-pi/
 
 In alternative, you can use any USB Serial devices or an Arduino serial
 
-## Connection:
+## Connection
 
+For this device the connection scheme is:
 - connect RPI GPIO 5V to pin 3 of 5V/3V converted
 - connect RPI GPIO TX to ESP serial RX
 - connect RPI GPIO RX to ESP serial TX
 - connect RPI GPIO GND to ESP GND
 
-# Procedure step by step:
+In order to make the reverse enginnering of the connection, you need to identify the test point and to follow the path up to the ESP pins. IN this example:
+
+### Device board
+![1](https://user-images.githubusercontent.com/4344157/93675811-55dbab80-faac-11ea-8a5e-5cf27d72f4ed.jpg)
+The test point are the circle in the bottom right part
+
+### Zoom on the test points
+![2](https://user-images.githubusercontent.com/4344157/93675825-570cd880-faac-11ea-86db-cab972c76687.jpg)
+![3](https://user-images.g`ithubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
+![4](https://user-images.githubusercontent.com/4344157/93675839-583e0580-faac-11ea-99dc-b309b40f227c.jpg)
+
+
+# Procedure step by step
 
 1. switch on the device with ESP GPIO0 shortcut on GND; this can be done by pressing the device button
 1. run esptool and flash the firmware
