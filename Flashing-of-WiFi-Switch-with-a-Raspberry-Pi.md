@@ -20,9 +20,12 @@ This page applyes to a specific device: ![DEVICE](https://user-images.githubuser
 
 # Precondition:
 
-## Configure Raspberry PI inverting AMA and S0 serial in config.ini and cmdline.txt
+## Configure Raspberry PI switching ttyAMA and ttyS0 serials 
+Follows one of these procedures to edit /boot/config.ini and /boot/cmdline.txt
 https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/
 https://hallard.me/enable-serial-port-on-raspberry-pi/
+
+In alternative, you can use any USB Serial devices or an Arduino serial
 
 ## Connection:
 
@@ -42,6 +45,15 @@ https://hallard.me/enable-serial-port-on-raspberry-pi/
 
 ![1](https://user-images.githubusercontent.com/4344157/93675811-55dbab80-faac-11ea-8a5e-5cf27d72f4ed.jpg)
 ![2](https://user-images.githubusercontent.com/4344157/93675825-570cd880-faac-11ea-86db-cab972c76687.jpg)
-![3](https://user-images.githubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
+![3](https://user-images.g`ithubusercontent.com/4344157/93675832-57a56f00-faac-11ea-8e5b-db9c40ab4bd1.jpg)
 ![4](https://user-images.githubusercontent.com/4344157/93675839-583e0580-faac-11ea-99dc-b309b40f227c.jpg)
 ![DEVICE](https://user-images.githubusercontent.com/4344157/93678312-5294ef80-faad-11ea-891a-99ed5893b5c9.png)
+
+# Post firmware flashing
+
+There a couple of additional step to configure your new tasmota devices.
+For example you need to explain to the firware what is the expected action to execute when the button is pressed (i.e. seitch the relee).
+There is a procedure in the Tasmota wiki which explain how to reverse engineering the internal device GPIO connections.
+Once you have done, you can create a template to be uploaded to any equivalent device.
+For this specific device the template is:
+`{"NAME":"Switch","GPIO":[0,0,0,0,0,17,0,0,21,0,0,0,0],"FLAG":0,"BASE":18}`
