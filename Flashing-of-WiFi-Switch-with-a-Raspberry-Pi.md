@@ -27,6 +27,10 @@ https://hallard.me/enable-serial-port-on-raspberry-pi/
 
 In alternative, you can use any USB Serial devices or an Arduino serial
 
+## Install the esptool
+
+Follow this procedure https://tasmota.github.io/docs/Esptool/#download-esptool
+
 ## Connection
 
 For this device the connection scheme is:
@@ -79,7 +83,15 @@ A small caveat.
 It is not possible to connect the Raspberry +3.3V to the ESP VDDA. It will not work. You need to find another power source.
 Instead of powering directly the ESP chip, I choosed to connect the Raspberry +5V to the device internal power converter. In the photo it's the black chip AMS1117, pin Vin http://www.advanced-monolithic.com/pdf/ds1117.pdf
 
-# Procedure step by step
+# Validate the setup: esp _hello world_
+
+If everything was fine, you should be able to establish a connection with the chip
+
+`esptool.py chip_id`
+
+# Flash procedure
+
+Reference: https://nodemcu.readthedocs.io/en/master/flash/
 
 1. switch on the device with ESP GPIO0 shortcut on GND; this can be done by pressing the device button
 1. run esptool and flash the firmware
