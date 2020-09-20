@@ -62,11 +62,22 @@ The pin F is clearly connected to the main ground (the light red present almost 
 
 The other pins need a bit of attenction and checks.
 
+The result is:
+* A: one of the ESP GPIO
+* B: U0RXD Serial receive
+* C: U0TXD Serial transmit
+* D: GPIO0 needed to force the flash mode
+* E: VDDA +3.3V
+* F: GROUND 0V
 
 ### Connection to the Rasperry Pi serial
 
+Here a connection scheme
 ![4](https://user-images.githubusercontent.com/4344157/93675839-583e0580-faac-11ea-99dc-b309b40f227c.jpg)
 
+A small caveat.
+It is not possible to connect the Raspberry +3.3V to the ESP VDDA. It will not work. You need to find another power source.
+Instead of powering directly the ESP chip, I choosed to connect the Raspberry +5V to the device internal power converter. In the photo it's the black chip AMS1117, pin Vin http://www.advanced-monolithic.com/pdf/ds1117.pdf
 
 # Procedure step by step
 
