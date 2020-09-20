@@ -54,13 +54,13 @@ See the attached photo. Note that this photo is left-right flip so that it's eas
 
 ### Follow the test points
 
-The pin A is clearly solded with the button
+![scheme](https://user-images.githubusercontent.com/4344157/93706962-70089e80-fb2b-11ea-91fe-259753d1a660.png)
 
-; this means that it's connected to the ESP GPIO0 pin.
-There is no further need to sold this pin. When the ESP GPIO0 need to be put on ground, this is equivalent to _pressing the button_.
+The pin A is clearly solded with the button; there is no further need to sold this pin.
 
 The pin F is clearly connected to the main ground (the light red present almost everywhere in the board)
 
+The other pins need a bit of attenction and checks.
 
 
 ### Connection to the Rasperry Pi serial
