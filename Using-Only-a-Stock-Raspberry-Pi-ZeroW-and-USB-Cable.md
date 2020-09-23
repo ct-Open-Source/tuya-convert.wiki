@@ -99,7 +99,7 @@ The setup process for the Serial Gadget only has to be done once. The `Tuya-Conv
   ```
 * **The Wi-Fi interface (`wlan0`) is now freed up for `Tuya-Convert` to use to flash your Tuya smart devices.**  
   You will connect to the Raspberry Pi with the wired USB Serial Gadget and will no longer want it to connect to your Wi-Fi network automatically. Disable your Wi-Fi network configuration by renaming the Wi-Fi configuration file:  
-  `mv /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf-saved`  
+  `sudo mv /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf-saved`  
 
 ## Optional Housekeeping
 * Disable SSH  
