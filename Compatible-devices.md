@@ -7,6 +7,6 @@ Works as "SK03 Outdoor Modul", the relay is switching, the sensors for energy co
 Works [as described](https://blog.koehntopp.info/2020/05/20/gosund-and-tasmota.html) by @isotopp
 
 
-#Hama Wifi LED-Bulp E14 Socket
+# Hama Wifi LED-Bulp E14 Socket
 
 Works  by Tasmota   Gpio5  pwm1  Gpio 13  pwm2. Thanks 
