@@ -140,6 +140,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - AL Above Lights 810lm
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Arlec GLD060HA lamp
+- Arlec GLD120HA (Bunnings September 2020)
 - Arlec PC399HA
 - Arlec PC190HA
 - AWOW EU3S smart socket
