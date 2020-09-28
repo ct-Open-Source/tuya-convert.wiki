@@ -146,6 +146,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - AWOW EU3S smart socket
 - Bakibo TB95
 - Bakibo TP22Y
+- BENEXMART Wifi Tuya WiFi Roller Shade Driver 
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BSD29
 - BSD34 smart socket
