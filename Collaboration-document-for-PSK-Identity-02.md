@@ -297,3 +297,4 @@ Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - h
 
 ## Useful Info/Links
 - The [tuyaapi library](https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md) has interesting info including developer accounts at https://iot.tuya.com/ and although deprecated, some MITM procedure to get ID and keypairs.
+- Tools for reverse engineering of Tuya API signing algo https://github.com/nalajcie/tuya-sign-hacking
