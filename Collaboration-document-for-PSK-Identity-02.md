@@ -187,6 +187,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - SANA SW02-02 Smart Switch
 - SMRTLite (Costco) LED Panel Light DS18901
 - Sunco G25 RGBW Smart Bulb
+- SRL Glass Wallplate Touch Switches (all gang combos) https://srltech.com.au/portfolio_page/one-gang-series/
 - Teckin SB50 (firmware V1.61 new PSK, was previously TC compatible until firmware update through Tuya app).
 - Teckin SS31 Outdoor smart outlet
 - Teckin SS42 Outdoor smart outlet
@@ -293,3 +294,6 @@ Below are the following firmwares: Original + 3 different upgrades (from the sam
 - Third time: https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing
 - pcap file from the original upgrade: https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing
 Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - hit me up if any questions or something you need that I missed.
+
+## Useful Info/Links
+- The [tuyaapi library](https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md) has interesting info including developer accounts at https://iot.tuya.com/ and although deprecated, some MITM procedure to get ID and keypairs.
