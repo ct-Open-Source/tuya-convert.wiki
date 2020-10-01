@@ -143,6 +143,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Arlec GLD120HA (Bunnings September 2020)
 - Arlec PC399HA
 - Arlec PC190HA
+- AHRise AHR-083 Power Strip
 - AWOW EU3S smart socket
 - Bakibo TB95
 - Bakibo TP22Y
