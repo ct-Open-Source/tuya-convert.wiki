@@ -165,6 +165,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - FEIT OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
 - FEIT Smart Dimmer 
 - Fitop Smart Bulb E27
+- Girier 16A Power Monitoring Plug (JR-PM01)
 - Gosund 800l bulb
 - Gosund SP 112
 - Gosund WB4 bulb
