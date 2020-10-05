@@ -205,6 +205,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - UFO-R1 Smarty Wifi Infrared Controller (tested version is labeled by MOES)
 - Zemismart 6 inch 14W WiFi RGBCW
 - WiFi Smart Power Strip 4 AC - SA-P402A (Zeoota)
+- Zeoota ZLD-44EU-W - WiFi Smart Power Strip
 
 ## Firmware
 - https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
