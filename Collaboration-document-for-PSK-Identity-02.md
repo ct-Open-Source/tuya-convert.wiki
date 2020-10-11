@@ -28,6 +28,7 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
   - On OHLUX bulbs, psk begins with `03`
 - disabled most of the serial debugging output
   - unfortunate as this was a useful reverse engineering resource
+  - system_uart_swap() is called, switching uart over to GPIO2 (at least for LSC devices). There, the debug output is still shown.
 - did not respond to our `smartconfig` procedure
   - it may use a new mechanism or additional restrictions have been imposed
 - MAC address in flash appears to be compared with actual device MAC
