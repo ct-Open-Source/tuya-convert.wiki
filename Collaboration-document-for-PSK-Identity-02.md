@@ -187,6 +187,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - MoesHouse Smart Downlight
 - Nedis Wi-Fi Smart Plug WIFIP130FWT
 - Novostella 20w Smart LED Floodlight
+- Novostella 13W Smart LED Light Bulbs RGBCW
 - NX-SM112
 - NX-SM400
 - OHLUX Smart WiFi LED (ASIN B08CL2CKW3, OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12)
