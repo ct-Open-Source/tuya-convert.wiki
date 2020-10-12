@@ -17,3 +17,4 @@
 |`[SSL: NO_SHARED_CIPHER] no shared cipher` in psk log|Your phone is trying to make HTTPS connections to the outside internet, but we are capturing all HTTPS requests|It will not impact flashing, safe to ignore|
 |`start_flash` stalls at `Starting AP...` when running over SSH|You are getting disconnected when the wireless interface is used to create the AP|Connect through some other means, secondary wifi, ethernet, USB or control directly|
 |`vtrust-flash` WLAN does not give devices an IP|firewall blocks DHCP reaching dnsmasq|temporarily turn off firewall|
+|Backup Times Out|Unknown|This can happen on some devices, and may leave it in an unresponsive state until power cycled. You may need to stop the backup process from occuring to successfully flash|
