@@ -154,6 +154,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BSD29
 - BSD34 smart socket
+- BW-LT11
 - BW-LT29
 - Deltaco SH-OP01
 - Deltaco SH-P01
