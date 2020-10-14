@@ -310,3 +310,7 @@ Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - h
 ## Useful Info/Links
 - The [tuyapi library](https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md) has interesting info including developer accounts at https://iot.tuya.com/ and although deprecated, some MITM procedure to get ID and keypairs.
 - Tools for reverse engineering of Tuya API signing algo https://github.com/nalajcie/tuya-sign-hacking
+
+## more investigations in Tuya IOT plattform:
+- Cloud tokens are security encryption certificates that Tuya issues to devices. They are credentials for smart devices to connect to Tuya Cloud. Each device shall have a unique token. If you use a Tuya standard module SDK to develop your products, purchase modules and the same number of tokens.
+- Also this might be interessting: https://developer.tuya.com/en/docs/iot/device-development/tuya-development-board-kit/tuya-sandwich-evaluation-kits/development-guide/authorization-code-firmware-burning?id=K9br41pefnksv
