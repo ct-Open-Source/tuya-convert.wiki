@@ -201,6 +201,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Sunco PAR38 WIFI LED SMART (PAR38_S-13W-27K_5K-2PK)
 - SRL Glass Wallplate Touch Switches (all gang combos) https://srltech.com.au/portfolio_page/one-gang-series/
 - Teckin SB50 (firmware V1.61 new PSK, was previously TC compatible until firmware update through Tuya app).
+- Teckin SB53 (some of them, even BNIB never updated)
 - Teckin SS31 Outdoor smart outlet
 - Teckin SS42 Outdoor smart outlet
 - Treatlife A19 8W 650lm RGBCCT Bulb
