@@ -173,6 +173,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Gosund 800l bulb
 - Gosund SP 112
 - Gosund WB4 bulb
+- Gosund WP5 socket (Amazon, October 8, 2020)
 - Jinvoo SM-PW713
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb (Amazon, June 2020)
 - Kogan KASPEMHUSBA Smart Plug with Energy Meter
