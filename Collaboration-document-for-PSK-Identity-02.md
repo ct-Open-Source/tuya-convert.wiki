@@ -151,6 +151,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Bakibo TB95
 - Bakibo TP22Y
 - BENEXMART Wifi Tuya WiFi Roller Shade Driver 
+- BHT-002-GALW (Decdeal, Moes, MoesGo, etc.) room thermostat (ordered Oct 15, 2020 over Amazon - Moes Go)
 - BHT-002GBLW room thermostat (ordered Sept 16, 2020)
 - BHT-3000GBLW room thermostat (ordered Sept 28, 2020)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
