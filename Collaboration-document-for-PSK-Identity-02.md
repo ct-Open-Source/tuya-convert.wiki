@@ -137,6 +137,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 # Data
 
 ## Known Affected Devices
+- Aoycocr U3S (4 pack, Amazon - October 13, 2020)
 - Aoycocr X10S Ordered from Amazon April 21, 2020 (FCC ID 2AKBP-X10S)
 - Amzdest C168 Outdoor Plug (Amazon 1 OCT 2020)
 - AL Above Lights 810lm
@@ -147,6 +148,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Arlec PC399HA
 - Arlec PC190HA
 - AHRise AHR-083 Power Strip
+- Avatar Mini Smart Socket AWP14H (4 pack, Amazon - October 16, 2020) - note: board is marked HYS-U1S-SOCKET-V1.3 2018-09-21.
 - AWOW EU3S smart socket
 - Bakibo TB95
 - Bakibo TP22Y
