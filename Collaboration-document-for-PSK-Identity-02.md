@@ -208,7 +208,9 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Teckin SS31 Outdoor smart outlet
 - Teckin SS42 Outdoor smart outlet
 - Treatlife A19 8W 650lm RGBCCT Bulb
+- Treatlife Ceiling Fan & Light Dimmer Switch DS03
 - TreatLife Smart Dimmer Switch DS01C
+- Treatlife Smart Dimmer Switch DS02S
 - TreatLife Smart Plug-in Dimmer DP10
 - Treatlife SS01 3-Way Switch
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
