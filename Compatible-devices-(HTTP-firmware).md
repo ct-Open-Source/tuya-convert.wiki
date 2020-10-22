@@ -197,7 +197,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 
 |Vendor|Area|Device Name|Vendors device ID|GPIOs|Notes|2nd MCU|Flash size/mode
 |---------|:--------------:|:-----------:|:---------:|:------------:|:-------------------:|:-----------:|:------------:
-|Luminea|EU|WLAN-PIR-Bewegungsmelder|XMD-101.app|--|STM32 as 2nd MCU; Due to the 2nd MCU, this device is currently not supported by tasmota (06 March 2019)|Y|1M QIO @ 40MHz|
+|Luminea|EU|WLAN-PIR-Bewegungsmelder|XMD-101.app|--|STM32 as 2nd MCU; Due to the 2nd MCU, this device is currently not supported by tasmota (06 March 2019) Update: the device has successfully been flashed - see [here](https://community.home-assistant.io/t/hkwl-ms03w-motion-sensor-with-tasmota/152421/20)for more details.|Y|1M QIO @ 40MHz|
 |Luminea|EU|WLAN-Door/Window Sensor|NX-4470-675|--|?|?|?|
 
 ## Wifi Cameras
