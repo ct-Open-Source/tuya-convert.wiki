@@ -176,7 +176,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Fitop Smart Bulb E27
 - Girier 16A Power Monitoring Plug (JR-PM01)
 - Gosund 800l bulb
-- Gosund EP02 (2500W, sucessor of SP111 Plug - now glued and soldered, ESP8285. Amazon, Oct 2020)
+- Gosund EP2 (2500W, sucessor of SP111 Plug - now glued and soldered, ESP8285. Amazon, Oct 2020)
 - Gosund SP 112
 - Gosund WB4 bulb
 - Gosund WP5 socket (Amazon, October 8, 2020)
