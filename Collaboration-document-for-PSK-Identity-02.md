@@ -161,6 +161,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - BSD34 smart socket
 - BW-LT11
 - BW-LT29
+- Connect SmartHome CCT Downlight
 - Deltaco SH-OP01
 - Deltaco SH-P01
 - Deltaco SH-P01E
