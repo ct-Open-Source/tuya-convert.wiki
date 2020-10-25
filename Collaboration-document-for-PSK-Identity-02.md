@@ -217,6 +217,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Treatlife Smart Dimmer Switch DS02S
 - TreatLife Smart Plug-in Dimmer DP10
 - Treatlife SS01 3-Way Switch
+- Treatlife SS02S Single Pole Switch
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
 - UFO-R1 Smarty Wifi Infrared Controller (tested version is labeled by MOES)
 - Zemismart 6 inch 14W WiFi RGBCW
