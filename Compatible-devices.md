@@ -6,6 +6,9 @@ Works as "SK03 Outdoor Modul", the relay is switching, the sensors for energy co
 
 Works [as described](https://blog.koehntopp.info/2020/05/20/gosund-and-tasmota.html) by @isotopp
 
+# Gosund SP1
+
+Works without issues. [More details about the device over at Tasmota.](https://templates.blakadder.com/gosund_SP1.html)
 
 # Hama Wifi LED-Bulp E14 Socket
 
