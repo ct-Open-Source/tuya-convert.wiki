@@ -148,6 +148,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Arlec PC399HA
 - Arlec PC190HA
 - AHRise AHR-083 Power Strip
+- AHRise AHR-085 Power Strip (Amazon, Oct 24 2020)
 - Avatar Mini Smart Socket AWP14H (4 pack, Amazon - October 16, 2020) - note: board is marked HYS-U1S-SOCKET-V1.3 2018-09-21.
 - AWOW EU3S smart socket
 - Bakibo TB95
@@ -205,6 +206,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - QS-WIFI-S03 Module Switch
 - SANA SW02-02 Smart Switch
 - SMRTLite (Costco) LED Panel Light DS18901
+- Stitch Wireless Smart Power Strip (Monoprice.com, Oct 26 2020, P/N 34082)
 - Sunco G25 RGBW Smart Bulb
 - Sunco PAR38 WIFI LED SMART (PAR38_S-13W-27K_5K-2PK)
 - SRL Glass Wallplate Touch Switches (all gang combos) https://srltech.com.au/portfolio_page/one-gang-series/
