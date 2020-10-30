@@ -180,6 +180,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Gosund EP2 (2500W, sucessor of SP111 Plug - now glued and soldered, ESP8285. Amazon, Oct 2020)
 - Gosund SP 112
 - Gosund WB4 bulb
+- Gosund WP3 socket (newer, Amazon, October 20, 2020)
 - Gosund WP5 socket (Amazon, October 8, 2020)
 - Halonix Prime Prizm 12W RGB Bulb(Amazon.in, October 28, 2020)
 - Jinvoo SM-PW713
