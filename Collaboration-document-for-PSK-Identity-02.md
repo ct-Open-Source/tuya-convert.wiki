@@ -225,6 +225,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Treatlife SS02S Single Pole Switch
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
 - UFO-R1 Smarty Wifi Infrared Controller (tested version is labeled by MOES)
+- Zemismart 4 inch 10W Wifi RGBW
 - Zemismart 6 inch 14W WiFi RGBCW
 - WiFi Smart Power Strip 4 AC - SA-P402A (Zeoota)
 - Zeoota ZLD-44EU-W - WiFi Smart Power Strip
