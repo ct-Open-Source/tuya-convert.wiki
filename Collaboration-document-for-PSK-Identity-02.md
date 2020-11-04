@@ -183,6 +183,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Gosund WP3 socket (newer, Amazon, October 20, 2020)
 - Gosund WP5 socket (Amazon, October 8, 2020)
 - Halonix Prime Prizm 12W RGB Bulb(Amazon.in, October 28, 2020)
+- Hama 10W 1050lm RGBW E27 Bulb (Amazon, October 2020)
 - Jinvoo SM-PW713
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb (Amazon, June 2020)
 - Kogan KASPEMHUSBA Smart Plug with Energy Meter
