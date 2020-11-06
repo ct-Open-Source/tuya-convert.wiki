@@ -228,6 +228,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - UFO-R1 Smarty Wifi Infrared Controller (tested version is labeled by MOES)
 - Zemismart 4 inch 10W Wifi RGBW
 - Zemismart 6 inch 14W WiFi RGBCW
+- Zemismart Curtain Motor ZM79E-DT WiFi [here](https://www.zemismart.com/products/smart-curtain-customized-electric-curtain-motor-with-tracket-rf-remote-broadlink-control)
 - WiFi Smart Power Strip 4 AC - SA-P402A (Zeoota)
 - Zeoota ZLD-44EU-W - WiFi Smart Power Strip
 
