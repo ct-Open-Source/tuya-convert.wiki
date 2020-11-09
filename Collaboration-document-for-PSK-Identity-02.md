@@ -157,11 +157,12 @@ The question here is how are devices with old firmware being integrated into Tuy
 - BHT-002-GALW (Decdeal, Moes, MoesGo, etc.) room thermostat (ordered Oct 15, 2020 over Amazon - Moes Go)
 - BHT-002GBLW room thermostat (ordered Sept 16, 2020)
 - BHT-3000GBLW room thermostat (ordered Sept 28, 2020)
+- Blitzwolf BW-LT11
+- Blitzwolf BW-LT29
+- Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BSD29
 - BSD34 smart socket
-- BW-LT11
-- BW-LT29
 - Connect SmartHome CCT Downlight
 - Deltaco SH-OP01
 - Deltaco SH-P01
