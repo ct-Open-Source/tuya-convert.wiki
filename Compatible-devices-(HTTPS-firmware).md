@@ -22,6 +22,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|Gosund|EU|[SP1](https://blakadder.github.io/templates/gosund_SP1.html)||||
 |Yes|Gosund|EU|[SP111](https://blakadder.github.io/templates/gosund_SP111.html)|||Original version with 2300W max|
 |Yes|Gosund|EU|[SP111 v2](https://blakadder.github.io/templates/gosund_SP111_v2.html)|||"New" version of the SP111, 3450W max|
+|Yes|Gosund|UK|[UP111](https://templates.blakadder.com/gosund_UP111.html)|||Purchased from Amazon in November 2020, 2990W|
 |No|Gosund|EU|[SP112](https://blakadder.github.io/templates/gosund_SP112.html)|||Previously reported as working but a July 2020 Amazon order came with a new firmware that prevents flashing via tuya-convert|
 |Yes|Generic|EU|[ebay Mini Smart Socket - RGBW, USB](https://blakadder.github.io/templates/mini-smart-socket.html)||![Mini Smart Socket](https://user-images.githubusercontent.com/13064701/69457976-996f6700-0d6e-11ea-82fa-60e97bd85634.png)|LED night-light with USB charging socket and 10A relay|
 |No|Generic|UK|[Smart Plug with Energy Monitoring - G type plug](https://www.amazon.ae/gp/product/B07Y3YVWK3)||![Bad Type G Smart Plug](https://user-images.githubusercontent.com/35885181/69918118-62164f80-142b-11ea-8880-936cc6494536.jpg)|Purchased in UAE, Tuya-Convert failed with logs saying it isn't ESP82xx-based.|
