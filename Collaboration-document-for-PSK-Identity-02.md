@@ -202,6 +202,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Merkury MI-EW003-999W LED Light strip
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
 - MoesHouse Smart Downlight
+- NEO Coolcam NAS-WR01W
 - Nedis Wi-Fi Smart Plug WIFIP130FWT
 - Novostella 20w Smart LED Floodlight
 - Novostella 13W Smart LED Light Bulbs RGBCW
