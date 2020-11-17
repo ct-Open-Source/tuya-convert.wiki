@@ -160,6 +160,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - BHT-3000GBLW room thermostat (ordered Sept 28, 2020)
 - Blitzwolf BW-LT11
 - Blitzwolf BW-LT29
+- Blitzwolf BW-SHP8
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BSD29
