@@ -151,6 +151,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - AHRise AHR-085 Power Strip (Amazon, Oct 24 2020)
 - Avatar Mini Smart Socket AWP14H (4 pack, Amazon - October 16, 2020) - note: board is marked HYS-U1S-SOCKET-V1.3 2018-09-21.
 - AWOW EU3S smart socket
+- Bearware WDP 303899 / 20200422WZ001 (/20190809WZ001 is working!) (Amazon, Nov. 17 2020)
 - BAC-002ALW (unbranded) fan coil thermostat (H33711B-2) (Aliexpress, Oct 06 2020)
 - Bakibo TB95
 - Bakibo TP22Y
