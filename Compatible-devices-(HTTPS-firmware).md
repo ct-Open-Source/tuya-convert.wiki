@@ -11,6 +11,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|Yagala|UK|[SWB3](https://templates.blakadder.com/yagala_SWB3.html)|0,0,53,0,0,23,0,0,21,0,22,24,0|![Yagala SWB3](https://images-na.ssl-images-amazon.com/images/I/511KSaQSxWL._AC_SL1001_.jpg)|Sep. 2020 [Amazon](https://www.amazon.co.uk/gp/product/B07R7H6RT5).|
 |Yes|Aoycocr|US|[X5P](https://templates.blakadder.com/aoycocr_X5P.html)|56,0,57,0,0,0,0,0,0,17,0,21,0 / GPIO00:Led1i, GPIO02:Led2i, GPIO13:Button1, GPIO15:Relay1|![AoycocrX5P](https://images-na.ssl-images-amazon.com/images/I/5166t5gp8PL._AC_SL1100_.jpg)|Ordered Dec. 2019 from [Amazon](https://www.amazon.com/gp/product/B07N1JPPXK)|
 |Yes|AVATTO|EU|[JH-G01E](https://blakadder.github.io/templates/avatto_JH-G01E.html)|1:CSE7766Tx, 3:CSE7766Rx, 12:Button1, 13:Led1i, 14:Relay1|||
+|No|AVATTO|EU|[Mini, NAS-WR01W](https://templates.blakadder.com/avatto_NAS-WR01W-10A.html)||![NAS-WR01W](https://ae01.alicdn.com/kf/Ha1109aad67eb4f01b5d9c49a0a59c5b8n.jpeg)|2020 Nov, First phase of autoconfig restarts socket, but intermediate firmware not loaded|
 |Yes|Bakibo|EU|TP2201|||Use "Teckin" module|
 |Yes|BlitzWolf|CN|[BW-SHP5](https://blakadder.github.io/templates/blitzwolf_SHP5.html)||![Blitzwolf - BW-SHP5](https://user-images.githubusercontent.com/10838968/66516356-202ef400-eae1-11e9-9e78-317727135a4b.jpg)||
 |Yes|BlitzWolf|CN|[BW-SHP6](https://blakadder.github.io/templates/blitzwolf_SHP6.html)||![Blitzwolf - BW-SHP6](https://user-images.githubusercontent.com/10838968/66516357-20c78a80-eae1-11e9-944d-5f7c5f738189.jpg)||
