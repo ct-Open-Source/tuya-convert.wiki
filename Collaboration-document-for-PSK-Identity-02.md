@@ -215,6 +215,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - OHLUX Smart WiFi LED (ASIN B08CL2CKW3, OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12)
 - OHLUX 40W 4000LM Smart Outdoor Flood Lights (ASIN B083TZFB29)
 - Powertech SL225X (firmware V3.3.16 TC compatible, V3.3.30 new PSK)
+- Prime WiFi SmartOutlet Outdoor (Date Code: 08/20, from Costco.ca)
 - QS-WIFI-S03 Module Switch
 - SANA SW02-02 Smart Switch
 - SMRTLite (Costco) LED Panel Light DS18901
