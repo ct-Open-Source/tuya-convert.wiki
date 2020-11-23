@@ -199,6 +199,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - LOHAS RGBCW GU10 Bulb
 - Loratap sc500w curtain switch
 - Loratap SC511WSC Curtain switch module with remote
+- LSC Filament C35 Dimmable Bulb
 - Maxcio YX-L01C-E14
 - Maxcio YX-L01C-E27
 - Merkury MI-BW320-999W Light bulb
