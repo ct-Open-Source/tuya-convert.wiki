@@ -173,6 +173,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - DETA Quad Smart Switch (6904HA)
 - DETA Smart Downlight (DET902HA)
 - DETA Triple Smart Switch
+- Dogain E12 (packaging says GDT-smart bulb Q5-4) (Amazon Nov 20, 2020)
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
 - Etersky WF-CS01 Curtain Switch
 - FEIT Smart Wifi Bulb
