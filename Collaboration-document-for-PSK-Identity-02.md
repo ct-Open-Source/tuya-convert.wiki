@@ -163,6 +163,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Blitzwolf BW-LT29
 - Blitzwolf BW-SHP8
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
+- BNETA IoT Smart WiFi LED Bulb+ (IO-WIFI60-E27P)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BSD29
 - BSD34 smart socket
