@@ -165,7 +165,6 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
 - BNETA IoT Smart WiFi LED Bulb+ (IO-WIFI60-E27P)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
-- BSD29
 - BSD34 smart socket
 - Connect SmartHome CCT Downlight
 - Deltaco SH-OP01
@@ -176,6 +175,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - DETA Triple Smart Switch
 - Dogain E12 (packaging says GDT-smart bulb Q5-4) (Amazon Nov 20, 2020)
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
+- eLinkSmart BSD29 (packaging says Smart Plug eLinkSmart 16A - Amazon Nov 20, 2020)
 - Etersky WF-CS01 Curtain Switch
 - FEIT Smart Wifi Bulb
 - FEIT OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
@@ -276,6 +276,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - https://github.com/ct-Open-Source/tuya-convert/files/5080563/firmware-backup.zip
 - https://github.com/Elkropac/esp-firmware-backup/blob/master/aofo_socket/firmware-backup.bin
 - https://github.com/Elkropac/esp-firmware-backup/blob/master/zemismart_downlight/firmware-backup.bin
+- [eLinkSmart BSD29 - Stock - Nov 2020](https://drive.google.com/file/d/1VtKJz6VznqlBdR5x_OySgMEKB6OoGbIR/view?usp=sharing)
 
 > 5 firmware backups that tuya convert made. One from a smart plug and another four from smart switches.
 
@@ -332,6 +333,12 @@ AOFO Smart Power Strip ZLD-44EU-W :
 
 Zemismart 6 inch 14W WiFi RGBCW : 
 `{"mac_addr":"fcf5c4800682","prod_idx":"40426764","auz_key":"UOLjYJbk07gHZO0VBHaZshkxW65HsW0d","pskKey":"WgWAqXlPnX8qAdaD8GU2Ljoa8TYaTcD65r6Ur","prod_test":false}`
+
+eLinkSmart BSD29 :
+`{"mac_addr":"50029117b5d0","prod_idx":"07045557","auz_key":"CTuF4WV3hKInKYPt6QrJPgX9LaK9M4Bk","pskKey":"gibTC21CwXiuH4S3Wjg2wOOqj0Tx1PTtnCknc","prod_test":false}`
+
+
+``
 
 ## Full firmwares..
 Below are the following firmwares: Original + 3 different upgrades (from the same device) via reflashing original and then upgrading.
