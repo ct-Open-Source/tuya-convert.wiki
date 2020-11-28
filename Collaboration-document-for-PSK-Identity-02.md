@@ -240,6 +240,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
 - UFO-R1 Smarty Wifi Infrared Controller (tested version is labeled by MOES)
 - Ultra Link UL-P01W (Takealot, 26 November 2020)
+- Veargree Smart Timer ATMS1601
 - WiFi Smart Power Strip 4 AC - SA-P402A (Zeoota)
 - Wipro Smart Plug 16A
 - Zemismart 4 inch 10W Wifi RGBW
