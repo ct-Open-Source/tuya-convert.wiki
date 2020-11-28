@@ -337,7 +337,8 @@ Zemismart 6 inch 14W WiFi RGBCW :
 eLinkSmart BSD29 :
 `{"mac_addr":"50029117b5d0","prod_idx":"07045557","auz_key":"CTuF4WV3hKInKYPt6QrJPgX9LaK9M4Bk","pskKey":"gibTC21CwXiuH4S3Wjg2wOOqj0Tx1PTtnCknc","prod_test":false}`
 
-
+Novostella RBGWC 13W E27
+`{"mac_addr":"e098060153ad","prod_idx":"80157022","auz_key":"ksJHynYgCMs7caHDzXtvb8EwtCtFsLxC","pskKey":"eZklnPtc0xuRVn8mf6bj1Hzarr7p7uTBfgKt3","prod_test":false}`
 ``
 
 ## Full firmwares..
