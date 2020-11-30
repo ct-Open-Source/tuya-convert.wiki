@@ -209,6 +209,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
 - MoesHouse Smart Downlight
 - NEO Coolcam NAS-WR01W
+- Nedis Wi-Fi Smart Plug WIFIP110FWT
 - Nedis Wi-Fi Smart Plug WIFIP130FWT
 - Nedis Wi-Fi Smart Outdoor Plug WIFIPO120FWT (November 25 2020)
 - Novostella 20w Smart LED Floodlight
