@@ -19,10 +19,19 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 > The point is that the previous implementation *did* leak secret information through the PSK identity, which we could use to compute the PSK. Now that it does not, our job is harder.
 
 # Findings (and comments that need to be edited into findings)
-- firmware OS SDK version did not change, but the hash and build time did
-  - `OS SDK ver: 2.0.0(e8c5810) compiled @ Jan 25 2019 14:26:04`
-  - `OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12`
-    - interesting that this build date corresponds with the release of tuya-convert 2.0, coincidence?
+- firmware ESP8266 RTOS SDK version did not change, but the hash and build time did
+  - versions before PSK change are:
+    - `OS SDK ver: 2.0.0(e8c5810) compiled @ Jan 25 2019 14:26:04`
+  - versions after PSK change are:
+    - `OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12`
+      - interesting that this build date corresponds with the release of tuya-convert 2.0, coincidence?
+    - `OS SDK ver: 2.1.1(317e50f) compiled @ Dec 10 2019 11:05:04`
+- Tuya version also is changed.
+  - versions before PSK change are:
+  - versions after PSK change are:
+    - `tuya sdk compiled at Mar  6 2020 20:27:48`
+
+
 - psk begins with `02` rather than `01`
   - guessing this will tell us the psk algorithm version
   - On OHLUX bulbs, psk begins with `03`
@@ -34,6 +43,12 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 - MAC address in flash appears to be compared with actual device MAC
   - likely to foil reverse engineering attempts by running firmware on a dev board
   - this means that a given firmware backup will only run on the original device
+  - MAC address is stored at several places in flash:
+    - shuffeld at @0x79060: the ip address 11:22:33:44:55:66 is seen here as 55 44 00 B2 33 22 11 66
+    - @0xFB000 in the json string
+    - @0xFD484, this is a part of the boot- and network settings (0xFD000)
+    - @0xFE484, which contains a copy of the boot- and network settings (or the other way around) 
+      the sector at 0xFD000 is identical to 0xFE000, except when settings are changed during the last session
 - new factory written key found in flash, `"pskKey"`
   - the app never has access to the PSK, it is only used between the IoT device and the cloud
   - once written to flash it is never transmitted, period.
