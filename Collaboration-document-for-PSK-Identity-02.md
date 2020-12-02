@@ -200,7 +200,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Girier 16A Power Monitoring Plug (JR-PM01)
 - Gosund 800l bulb
 - Gosund EP2 (2500W, sucessor of SP111 Plug - now glued and soldered, ESP8285. Amazon, Oct 2020)
-- Gosund SP 1 (Amazon, Nov. 2020, 4 Pack)
+- Gosund SP 1 (new PSK: Amazon, Nov. 2020, 4 Pack)
 - Gosund SP 112
 - Gosund WB4 bulb
 - Gosund WP3 socket (old PSK: Amazon 2020-08-26; new PSK: Amazon 2020-10-20)
