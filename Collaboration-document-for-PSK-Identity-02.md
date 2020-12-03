@@ -46,9 +46,9 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
   - MAC address is stored at several places in flash:
     - shuffeld at @0x79060: the ip address 11:22:33:44:55:66 is seen here as 55 44 00 B2 33 22 11 66
     - @0xFB000 in the json string
-    - @0xFD484, this is a part of the boot- and network settings (0xFD000)
-    - @0xFE484, which contains a copy of the boot- and network settings (or the other way around) 
-      the sector at 0xFD000 is identical to 0xFE000, except when settings are changed during the last session
+    - @0xFE484, this is a part of the boot- and network settings (0xFD000)
+     - @0xFD484,which contains a copy of the boot- and network settings
+      the sector at 0xFE000 is identical to 0xFD000, except when settings are changed during the last session
 - new factory written key found in flash, `"pskKey"`
   - the app never has access to the PSK, it is only used between the IoT device and the cloud
   - once written to flash it is never transmitted, period.
