@@ -193,9 +193,10 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
 - eLinkSmart BSD29 (packaging says Smart Plug eLinkSmart 16A - Amazon Nov 20, 2020)
 - Etersky WF-CS01 Curtain Switch
-- FEIT Smart Wifi Bulb
-- FEIT OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
-- FEIT Smart Dimmer 
+- Feit Smart Wifi Bulb
+- Feit OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
+- Feit Smart Dimmer
+- Feit Smart Plug (SYW-PLUGWIFIG2)
 - Fitop Smart Bulb E27
 - Girier 16A Power Monitoring Plug (JR-PM01)
 - Gosund 800l bulb
