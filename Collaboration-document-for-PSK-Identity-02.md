@@ -254,6 +254,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - TreatLife Smart Dimmer Switch DS01C
 - Treatlife Smart Dimmer Switch DS02S
 - TreatLife Smart Plug-in Dimmer DP10
+- TreatLife SS01S (4 pack, purchased on Amazon Nov 2020)
 - Treatlife SS01 3-Way Switch
 - Treatlife SS02S Single Pole Switch
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
