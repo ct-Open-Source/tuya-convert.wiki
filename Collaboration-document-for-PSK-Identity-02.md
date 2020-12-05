@@ -314,9 +314,9 @@ The question here is how are devices with old firmware being integrated into Tuy
 [32](https://github.com/ct-Open-Source/tuya-convert/files/4881065/firmware-a068f4.bin.gz) |  | 🟢898b733 |  | 8f4 |  | 78677700 | HkXr1p695mO3YpjniaFqhR7PFd3XDHpB | 
 [33](https://github.com/ct-Open-Source/tuya-convert/files/4881066/firmware-a0709d.bin.gz) |  | 🟢898b733 |  | 09d |  | 78677700 | DAY0eL57GnmVALIvgqDm7YUVkzsWuAEh | 
 [34b](https://drive.google.com/file/d/1hp39MsYcBcs9J3TP-fvSbwExhxE9OTQ0/view?usp=sharing) |  | 🟢e8c5810 |  | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
-[34a1](https://drive.google.com/file/d/1qoh6I7l_Pod-Mqlm6ueOxtrMb65UBbuy/view?usp=sharing) | [✅](https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing) | 🟢e8c5810 | 🔴8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
-[34a2](https://drive.google.com/file/d/1vauElr2v8wzsW5nsNx5cC8XmKP_pxqJl/view?usp=sharing) |  | 🟢e8c5810 | 🔴8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
-[34a3](https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing) |  | 🟢e8c5810 | 🔴8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
+[34a1](https://drive.google.com/file/d/1qoh6I7l_Pod-Mqlm6ueOxtrMb65UBbuy/view?usp=sharing) | [✅](https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing) | 🟢e8c5810 | 🟡8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
+[34a2](https://drive.google.com/file/d/1vauElr2v8wzsW5nsNx5cC8XmKP_pxqJl/view?usp=sharing) |  | 🟢e8c5810 | 🟡8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
+[34a3](https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing) |  | 🟢e8c5810 | 🟡8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
 
 - There can be two firmware builds in a single 1MB image if the device has been updated; listed as SDK_ver_A and SDK_ver_B
 - 🟢 build doesn't know about pskKey (Tuya-Convert probably works)
