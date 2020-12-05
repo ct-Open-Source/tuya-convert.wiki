@@ -268,51 +268,69 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Zeoota ZLD-44EU-W - WiFi Smart Power Strip
 
 ## Firmware
-- https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4052386/Deltaco_SH-P01E_20200110_image1M.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4287008/moeshouse_downlight_1m.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4303944/BSD29_firmware_1M.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4732853/AOFO_ZLD-44EU-W_20200604_image1M.bin.gz
-- https://github.com/ct-Open-Source/tuya-convert/files/4732914/firmware-backup.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4743192/gosund_sp112_capture.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4755710/Merkaryv3.3.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4812333/gosund-WB4.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4875072/dxpow_WP1_original_fw.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4903594/backup_20200709_112518.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4907683/backup_20200711_210602.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4981803/firmware-backup-devices.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5011017/tuya1way_flash_1M.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5015727/firmware-baf0cc.bin.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5016179/Backup.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5018720/Tuya_Backup_20200803_134931.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5037513/old-original-fw.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5059741/backup_BW-LT29.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5067474/backup_20200812_163954.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5069154/MoesGarageDoor.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5071350/firmware-backup.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/5080563/firmware-backup.zip
-- https://github.com/Elkropac/esp-firmware-backup/blob/master/aofo_socket/firmware-backup.bin
-- https://github.com/Elkropac/esp-firmware-backup/blob/master/zemismart_downlight/firmware-backup.bin
-- [eLinkSmart BSD29 - Stock - Nov 2020](https://drive.google.com/file/d/1VtKJz6VznqlBdR5x_OySgMEKB6OoGbIR/view?usp=sharing)
+🔢 | pcap | SDK_ver_A | SDK_ver_B | mac | mac_addr | prod_idx | auz_key | pskKey
+-- | ---- | --------- | --------- | --- | -------- | -------- | ------- | ------
+ [1](https://github.com/ct-Open-Source/tuya-convert/files/4021684/BSD34--image1M.zip) |  | 🔴29f7e05 |  |  | c44f33bc1794 | 65046664 | tKzPU69mMe3ns8PmA5M2cAuUUDOtrTeA | yhULg57DUA3Uo1xTP5xhoI0C1kRpWQOwqjMO8
+ [2](https://github.com/ct-Open-Source/tuya-convert/files/4052386/Deltaco_SH-P01E_20200110_image1M.zip) |  | 🟢e8c5810 | 🟡29f7e05 | 5e1 |  | 84067851 | iyTIVyDnqiMiMfzWf5KZZsZIcn7gfvMI | 
+ [3](https://github.com/ct-Open-Source/tuya-convert/files/4287008/moeshouse_downlight_1m.zip) |  | 🔴29f7e05 |  |  | 98f4abc96ac3 | 06402221 | Yw0VAIvFe3aWlvdKEZfmBPg8xfQ3Jg4Q | kPJ6yZaAbTUqlk5fHrCN6DyWY2Flz9LLI49un
+ [4](https://github.com/ct-Open-Source/tuya-convert/files/4303944/BSD29_firmware_1M.zip) |  | 🔴29f7e05 |  |  | d8f15bd5c898 | 83203175 | JQ1YB6PV5AHHLttPZwkKDs9plRFSWpoY | x8rMeGHKE4KVEQiNyUUSyvWxc561vIIN82PMt
+ [5](https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip) | ✅ | 🔴29f7e05 |  |  | 2462ab3989fe | 08488420 | diI5mLzLQx5GBNCQQZsZ8J0dQLYMaAeT | Z9ir6z2hsTlRVJKwEZyqpfyIzfLyzkMBkwyGd
+ [6b](https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip#before4.bin) |  | 🔴29f7e05 |  |  | 98f4abc96ab3 | 06402221 | L14IZWNkHhToWQR60Q8cC2BOMSEQ42DF | ynYDVOPHIhOH7oBHvcbAIbTrlvAar8slGyNBv
+ [6a](https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip#after4.bin) | ✅ | 🔴29f7e05 |  |  | 98f4abc96ab3 | 06402221 | L14IZWNkHhToWQR60Q8cC2BOMSEQ42DF | ynYDVOPHIhOH7oBHvcbAIbTrlvAar8slGyNBv
+ [7b2](https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip#before2.bin) |  | 🔴29f7e05 |  |  | 98f4abc96ac8 | 06402221 | dhDirFfJylXSWmkpdXUhcVlY5XK97YtW | sLPbe7MDpYMdaQzEYID8gX3flbuUuUHxmQ3Mz
+ [7a2](https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip#after2.bin) | ✅ | 🔴29f7e05 |  |  | 98f4abc96ac8 | 06402221 | dhDirFfJylXSWmkpdXUhcVlY5XK97YtW | sLPbe7MDpYMdaQzEYID8gX3flbuUuUHxmQ3Mz
+ [7b3](https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip#before3.bin) |  | 🔴29f7e05 |  |  | 98f4abc96bde | 06402221 | lpb6dZ9qFwE4beS6SYepUQtPAUOdBmlI | f0xlg6wbkihLXju2ZVaXmbwJlf2qzsGvxBlqX
+ [7a3](https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip#after3.bin) | ✅ | 🔴29f7e05 |  |  | 98f4abc96bde | 06402221 | lpb6dZ9qFwE4beS6SYepUQtPAUOdBmlI | f0xlg6wbkihLXju2ZVaXmbwJlf2qzsGvxBlqX
+ [7b4](https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip#before4.bin) |  | 🔴29f7e05 |  |  | 98f4abc96ab3 | 06402221 | L14IZWNkHhToWQR60Q8cC2BOMSEQ42DF | ynYDVOPHIhOH7oBHvcbAIbTrlvAar8slGyNBv
+ [7a4](https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip#after4.bin) | ✅ | 🔴29f7e05 |  |  | 98f4abc96ab3 | 06402221 | L14IZWNkHhToWQR60Q8cC2BOMSEQ42DF | ynYDVOPHIhOH7oBHvcbAIbTrlvAar8slGyNBv
+ [8](https://github.com/ct-Open-Source/tuya-convert/files/4732853/AOFO_ZLD-44EU-W_20200604_image1M.bin.gz) |  | 🔴29f7e05 |  |  | 600194facb50 | 02063503 | oDg2MkXuvbyxqNEp1Uz1myBAyQarmnUf | 6CJRAyEyBuUzueuVBCItKRnQMfOJhdBWm4BvO
+ [9](https://github.com/ct-Open-Source/tuya-convert/files/4732914/firmware-backup.zip) |  | 🔴29f7e05 |  |  | 500291e8f141 | 26636676 | wg7xdxUcsi7W0EmnPUlEtuwoyZwcF2W2 | GUKgTWzsxGCn8UR5tIFFluuKD2qA8FYmaZwY2
+[10b](https://github.com/ct-Open-Source/tuya-convert/files/4743192/gosund_sp112_capture.zip#gosund_sp112_firmware_orig.bin) |  | 🟢e8c5810 | 🟡29f7e05 | b60 |  | 10801581 | qxm7SD7sgStYPZUBfIjlUgtDVAN6AoGP | 
+[10a](https://github.com/ct-Open-Source/tuya-convert/files/4743192/gosund_sp112_capture.zip#fw_after_onboarding_1.bin.bin) | ✅ | 🟢e8c5810 | 🟡29f7e05 | b60 |  | 10801581 | qxm7SD7sgStYPZUBfIjlUgtDVAN6AoGP | 
+[11](https://github.com/ct-Open-Source/tuya-convert/files/4755710/Merkaryv3.3.zip) |  | 🟡29f7e05 |  |  | c44f33b5ed3e | 22885450 | fMFu4XqaRa8f1HLzI9QDm7DJXSdGqJzf | 
+[12b](https://github.com/ct-Open-Source/tuya-convert/files/4812333/gosund-WB4.zip#gosund_pre_wb4.bin) |  | 🔴29f7e05 |  |  | c82b9615a3f2 | 81550705 | DWH2FCFhYROGKFyFrflC3hNAUc0HlPdX | rgHG2E1ToDyRq1d4rB1fsSaZJQn3fArLFmTGE
+[12a](https://github.com/ct-Open-Source/tuya-convert/files/4812333/gosund-WB4.zip#gosund_post_wb4.bin) | ✅ | 🔴29f7e05 |  |  | c82b9615a3f2 | 81550705 | DWH2FCFhYROGKFyFrflC3hNAUc0HlPdX | rgHG2E1ToDyRq1d4rB1fsSaZJQn3fArLFmTGE
+[13](https://github.com/ct-Open-Source/tuya-convert/files/4875072/dxpow_WP1_original_fw.zip) |  | 🟢23fbe10 |  | 2c3ae838e6e4 |  | 01200101 | opTcwaOCLL2nhutEvmdqJMgspspjiAA7 | 
+[14](https://github.com/ct-Open-Source/tuya-convert/files/4903594/backup_20200709_112518.zip) |  | 🔴29f7e05 |  |  | c82b96580af8 | 54354408 | AA8tiO3d0Mm8L1tXxVrvjxUrC4ecwjg4 | 2ncs17NzxeXXlu0rdSVuWBy1PH9CQvvhtFWPK
+[15](https://github.com/ct-Open-Source/tuya-convert/files/4907683/backup_20200711_210602.zip) |  | 🔴? |  |  | a4cf12e5b2ec | 62531570 | DAuwPH9PaBKgFzBg7Zq4CpUhYDzG4rDQ | y5Vsp5b5OTWUqLjp6kOLYxu0Z0PBByRTYuYym
+[16d1](https://github.com/ct-Open-Source/tuya-convert/files/4981803/firmware-backup-devices.zip#firmware-backup-device1.bin) |  | 🔴29f7e05 |  |  | c82b964e3b29 | 64785071 | eDOnWtAUy5gJOiKtcXkNplBMqOMjJmM3 | ggD99i71cC7R7MTVnHadCtjaK28H2f6fOJLrG
+[16d2](https://github.com/ct-Open-Source/tuya-convert/files/4981803/firmware-backup-devices.zip#firmware-backup-device2.bin) |  | 🔴29f7e05 |  |  | c82b964e3b22 | 64785071 | in18hm8DJch2NzlkjkSVHVuFJ3kpUo6k | hcXNpRfvnob0zqZWQ4zL4oxa0BHHRzC6jns3X
+[17](https://github.com/ct-Open-Source/tuya-convert/files/5011017/tuya1way_flash_1M.zip) |  | 🔴317e50f |  |  | f4cfa209f296 | 02017786 | XAQxizdPqgrnvQbOIghkjPVfKfucx57H | jJ0OviSFn83XvHf8mkcqxtDPupbv9ahGcMMOk
+[18](https://github.com/ct-Open-Source/tuya-convert/files/5015727/firmware-baf0cc.bin.zip) |  | 🟢e8c5810 |  | 0cc |  | 66058212 | lUYMJPQn6rXCboADiborfnCqTUreKyAT | 
+[19b1](https://github.com/ct-Open-Source/tuya-convert/files/5016179/Backup.zip#Backup1_20200803_140803.bin) |  | 🔴317e50f |  |  | 600194fa3ee6 | 62520020 | ra6mACgWjH95YpxmYKGOY8lBJrBOApq0 | 2addWd7o1Qv9duggcFeklHqI3A3oSaKMJMrYx
+[19b2](https://github.com/ct-Open-Source/tuya-convert/files/5016179/Backup.zip#Backup2_20200803_142458.bin) |  | 🔴317e50f |  |  | d8f15bb9ce4d | 62520020 | 54SbITkxFzL2bUPjFqijQJH3AxRdaT6e | 92JWevlzWoAHtlYEOHkX4LsCsQPGyqIWW3bEm
+[20](https://github.com/ct-Open-Source/tuya-convert/files/5018720/Tuya_Backup_20200803_134931.zip) |  | 🔴29f7e05 | 🔴317e50f |  | 2462ab3d3499 | 80340470 | yXbeuWdxJyD8IVYCvukoSvKrApH4fOaf | Tln7d8Uou2pp8TtJbe5JTfdw3b7SYj2YOkmfY
+[21](https://github.com/ct-Open-Source/tuya-convert/files/5037513/old-original-fw.zip) |  | 🟢898b733 |  | b4e |  | 27080852 | mJOBHtZuvzvAK0g8JiRaqyYHn2FOS5Cb | 
+[22](https://github.com/ct-Open-Source/tuya-convert/files/5059741/backup_BW-LT29.zip) |  | 🔴29f7e05 |  |  | 50029178b020 | 54436323 | AG1rTspXIeEv0VIciXnD8kAcGu8QUR4c | bPzGF9hhpAOCzTZ1bnyEPcLtFXnQlMJSxF1A0
+[23](https://github.com/ct-Open-Source/tuya-convert/files/5067474/backup_20200812_163954.zip) |  | 🟢898b733 |  | 133 |  | 06847238 | iL4ePi4zaV1V7TjAgOWKcyzBkdI34e2r | 
+[24](https://github.com/ct-Open-Source/tuya-convert/files/5069154/MoesGarageDoor.zip) |  | 🟢e8c5810 |  | 6ac |  | 03733058 | rlPU5cNvqskvc5TpT6tA2AfupOyLrlYl | 
+[25](https://github.com/ct-Open-Source/tuya-convert/files/5071350/firmware-backup.zip) |  | 🔴317e50f |  |  | fcf5c4800682 | 40426764 | UOLjYJbk07gHZO0VBHaZshkxW65HsW0d | WgWAqXlPnX8qAdaD8GU2Ljoa8TYaTcD65r6Ur
+[26](https://github.com/ct-Open-Source/tuya-convert/files/5080563/firmware-backup.zip) |  | 🔴317e50f |  |  | c82b96ccd0e2 | 68116280 | 3KEWyyZHNAOzqyZ8gHpu1IqLasrMlOJZ | pfQ9jVNRUArItWV4qaSUuP3ojC5vsXY0L6SIB
+[27](https://github.com/Elkropac/esp-firmware-backup/blob/master/aofo_socket/firmware-backup.bin) |  | 🔴29f7e05 |  |  | d8f15bdf7e98 | 20432477 | 5RpboSdogNamQInfsrpMeVbr01fvAd9V | eH3eYWXmNxaAxTJXPLhJSCucK0N8VkPwCxp24
+[28](https://github.com/Elkropac/esp-firmware-backup/blob/master/zemismart_downlight/firmware-backup.bin) |  | 🔴317e50f |  |  | fcf5c4800682 | 40426764 | UOLjYJbk07gHZO0VBHaZshkxW65HsW0d | WgWAqXlPnX8qAdaD8GU2Ljoa8TYaTcD65r6Ur
+[29](https://drive.google.com/file/d/1VtKJz6VznqlBdR5x_OySgMEKB6OoGbIR/view?usp=sharing) |  | 🔴317e50f |  |  | 50029117b5d0 | 07045557 | CTuF4WV3hKInKYPt6QrJPgX9LaK9M4Bk | gibTC21CwXiuH4S3Wjg2wOOqj0Tx1PTtnCknc
+[30](https://github.com/ct-Open-Source/tuya-convert/files/4881063/firmware-9c52d8.bin.gz) |  | 🟢e8c5810 |  | 2d8 |  | 56435352 | ZJO0QadxOoDTlPFbwW8Larh2r7L8AOBW | 
+[31](https://github.com/ct-Open-Source/tuya-convert/files/4881064/firmware-52a6fb.bin.gz) |  | 🟢898b733 |  | 6fb |  | 04453323 | yzCEW1vz7Y1ZvoCEeEynhxO36JVdZcKA | 
+[32](https://github.com/ct-Open-Source/tuya-convert/files/4881065/firmware-a068f4.bin.gz) |  | 🟢898b733 |  | 8f4 |  | 78677700 | HkXr1p695mO3YpjniaFqhR7PFd3XDHpB | 
+[33](https://github.com/ct-Open-Source/tuya-convert/files/4881066/firmware-a0709d.bin.gz) |  | 🟢898b733 |  | 09d |  | 78677700 | DAY0eL57GnmVALIvgqDm7YUVkzsWuAEh | 
+[34b](https://drive.google.com/file/d/1hp39MsYcBcs9J3TP-fvSbwExhxE9OTQ0/view?usp=sharing) |  | 🟢e8c5810 |  | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
+[34a1](https://drive.google.com/file/d/1qoh6I7l_Pod-Mqlm6ueOxtrMb65UBbuy/view?usp=sharing) | [✅](https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing) | 🟢e8c5810 | 🔴8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
+[34a2](https://drive.google.com/file/d/1vauElr2v8wzsW5nsNx5cC8XmKP_pxqJl/view?usp=sharing) |  | 🟢e8c5810 | 🔴8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
+[34a3](https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing) |  | 🟢e8c5810 | 🔴8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
 
-> 5 firmware backups that tuya convert made. One from a smart plug and another four from smart switches.
+- There can be two firmware builds in a single 1MB image if the device has been updated; listed as SDK_ver_A and SDK_ver_B
+- 🟢 build doesn't know about pskKey (Tuya-Convert probably works)
+- 🟡 build knows about pskKey but doesn't appear to have one set
+- 🔴 build knows about pskKey and has one set in 0xfb000 JSON blob
+- 11 is interesting because it is not upgraded and a build known to use pskKey elsewhere, but doesn't include the string literal pskKey
+- 13 is an older SDK ver (1.4.2 compiled @ Sep 22 2016 13:09:03) and has full MAC address as mac rather than mac_addr
+- 15 is missing the "OS SDK ver:" string
+- 34 are the following firmwares: Original + 3 different upgrades (from the same device) via reflashing original and then upgrading. Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - hit me up if any questions or something you need that I missed.
+- None of the images captured so far of a Tuya-Convert compatible build that are updated to an incompatible pskKey build include the pskKey in the JSON blob at 0xfb000
 
-[firmware-9c52d8.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881063/firmware-9c52d8.bin.gz)
-[firmware-52a6fb.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881064/firmware-52a6fb.bin.gz)
-[firmware-a068f4.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881065/firmware-a068f4.bin.gz)
-[firmware-a0709d.bin.gz](https://github.com/ct-Open-Source/tuya-convert/files/4881066/firmware-a0709d.bin.gz)
-
-## Network Captures
+## Additional Network Captures
 - https://github.com/ct-Open-Source/tuya-convert/files/4142919/bakibo_bulp_pcap.zip
 - https://github.com/ct-Open-Source/tuya-convert/files/4205411/bakiboT22Y.pcap.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4338606/module1.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4360647/tuya_pairing.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4364709/tuya_pairing.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4743192/gosund_sp112_capture.zip
-- https://github.com/ct-Open-Source/tuya-convert/files/4755710/Merkaryv3.3.zip
 
 ## Strings
 ```
@@ -335,40 +353,10 @@ ESP_E8F141
 vtrust-flash
 ```
 ***
-```
-{"ip":"10.42.42.16","gwId":"22885450c44f33b5ed3e","active":2,"ability":0,"mode":0,"encrypt":true,"productKey":"key75ugrk53wuycc","version":"3.3"}
-{"mac_addr":"c82b964e3b29","prod_idx":"64785071","auz_key":"eDOnWtAUy5gJOiKtcXkNplBMqOMjJmM3","pskKey":"ggD99i71cC7R7MTVnHadCtjaK28H2f6fOJLrG","prod_test":false}{"mac_addr":"c82b964e3b22","prod_idx":"64785071","auz_key":"in18hm8DJch2NzlkjkSVHVuFJ3kpUo6k","pskKey":"hcXNpRfvnob0zqZWQ4zL4oxa0BHHRzC6jns3X","prod_test":false}
-```
-
-https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-599560871 : `{"mac_addr":"2462ab3989fe","prod_idx":"08488420","auz_key":"diI5mLzLQx5GBNCQQZsZ8J0dQLYMaAeT","pskKey":"Z9ir6z2hsTlRVJKwEZyqpfyIzfLyzkMBkwyGd","prod_test":false}`
-
-https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-570766710 :
-`{"mac_addr":"c44f33bc1794","prod_idx":"65046664","auz_key":"tKzPU69mMe3ns8PmA5M2cAuUUDOtrTeA","pskKey":"yhULg57DUA3Uo1xTP5xhoI0C1kRpWQOwqjMO8","prod_test":false}`
-
-https://github.com/ct-Open-Source/tuya-convert/issues/483#issuecomment-594468592 : 
-`{"mac_addr":"98f4abc96ac3","prod_idx":"06402221","auz_key":"Yw0VAIvFe3aWlvdKEZfmBPg8xfQ3Jg4Q","pskKey":"kPJ6yZaAbTUqlk5fHrCN6DyWY2Flz9LLI49un","prod_test":false}`
-
-AOFO Smart Power Strip ZLD-44EU-W :
-`{"mac_addr":"d8f15bdf7e98","prod_idx":"20432477","auz_key":"5RpboSdogNamQInfsrpMeVbr01fvAd9V","pskKey":"eH3eYWXmNxaAxTJXPLhJSCucK0N8VkPwCxp24","prod_test":false}`
-
-Zemismart 6 inch 14W WiFi RGBCW : 
-`{"mac_addr":"fcf5c4800682","prod_idx":"40426764","auz_key":"UOLjYJbk07gHZO0VBHaZshkxW65HsW0d","pskKey":"WgWAqXlPnX8qAdaD8GU2Ljoa8TYaTcD65r6Ur","prod_test":false}`
-
-eLinkSmart BSD29 :
-`{"mac_addr":"50029117b5d0","prod_idx":"07045557","auz_key":"CTuF4WV3hKInKYPt6QrJPgX9LaK9M4Bk","pskKey":"gibTC21CwXiuH4S3Wjg2wOOqj0Tx1PTtnCknc","prod_test":false}`
 
 Novostella RBGWC 13W E27
 `{"mac_addr":"e098060153ad","prod_idx":"80157022","auz_key":"ksJHynYgCMs7caHDzXtvb8EwtCtFsLxC","pskKey":"eZklnPtc0xuRVn8mf6bj1Hzarr7p7uTBfgKt3","prod_test":false}`
 ``
-
-## Full firmwares..
-Below are the following firmwares: Original + 3 different upgrades (from the same device) via reflashing original and then upgrading.
-- Original Firmware: https://drive.google.com/file/d/1hp39MsYcBcs9J3TP-fvSbwExhxE9OTQ0/view?usp=sharing
-- First upgrade: https://drive.google.com/file/d/1qoh6I7l_Pod-Mqlm6ueOxtrMb65UBbuy/view?usp=sharing
-- Second time: https://drive.google.com/file/d/1vauElr2v8wzsW5nsNx5cC8XmKP_pxqJl/view?usp=sharing
-- Third time: https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing
-- pcap file from the original upgrade: https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing
-Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - hit me up if any questions or something you need that I missed.
 
 ## Useful Info/Links
 - The [tuyapi library](https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md) has interesting info including developer accounts at https://iot.tuya.com/ and although deprecated, some MITM procedure to get ID and keypairs.
