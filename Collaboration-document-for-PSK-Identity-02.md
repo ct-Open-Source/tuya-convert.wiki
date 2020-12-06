@@ -152,6 +152,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 # Data
 
 ## Known Affected Devices
+- Aoycocr U2S (4 pack, Amazon - December 03, 2020)
 - Aoycocr U3S (4 pack, Amazon - October 13, 2020)
 - Aoycocr X10S Ordered from Amazon April 21, 2020 (FCC ID 2AKBP-X10S)
 - Amzdest C168 Outdoor Plug (Amazon 1 OCT 2020)
