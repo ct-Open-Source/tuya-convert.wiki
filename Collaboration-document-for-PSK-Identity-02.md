@@ -183,6 +183,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BSD34 smart socket
 - Connect SmartHome CCT Downlight
+- Deltaco SH-LE27RGB (More recent units (at least since 2020 summer?) have new PSK. ESP8285 on Tuya TYWE2L)
 - Deltaco SH-LFE27G125 G125 golden globe with CCT
 - Deltaco SH-OP01
 - Deltaco SH-P01
