@@ -3,6 +3,15 @@ Here we will share and organize our findings and data from #483
 ### Please help edit this document!
 Much of this was bulk copy-pasted and needs to be transformed into a useful form
 
+# Does output in your smarthack-psk.log look like this?:
+```
+new client on port 443 from 10.42.42.25:3694
+ID: 0242416f68626d6436614739314946523126e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
+PSK: 2a9cf84b7a1b6bf1ede712edb7ee53c04b065f673e600f43627a67fea9a9d05d
+could not establish sslpsk socket: [SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:1056)
+```
+If so, you are in the right place. This is where we aim to fix the issue with `ID: 02` and we need your help!
+
 # The Goal
 - Derive the PSK from the PSK identity or other known information, if that is even possible with the information we can obtain before a TLS connection is established.
 
@@ -21,20 +30,38 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 # Findings (and comments that need to be edited into findings)
 - firmware ESP8266 RTOS SDK version did not change, but the hash and build time did
   - versions before PSK change are:
+    - `OS SDK ver: 2.0.0(898b733) compiled @ May 27 2019 18:49:04`
     - `OS SDK ver: 2.0.0(e8c5810) compiled @ Jan 25 2019 14:26:04`
   - versions after PSK change are:
     - `OS SDK ver: 2.0.0(29f7e05) compiled @ Sep 30 2019 11:19:12`
       - interesting that this build date corresponds with the release of tuya-convert 2.0, coincidence?
     - `OS SDK ver: 2.1.1(317e50f) compiled @ Dec 10 2019 11:05:04`
+    - `OS SDK ver: 2.1.1(8d30f72) compiled @ Jul 28 2020 12:33:05`
 - Tuya version also is changed.
   - versions before PSK change are:
   - versions after PSK change are:
+    - `tuya sdk compiled at Jan  4 2020 18:50:11` (oem_esp_plug)
     - `tuya sdk compiled at Mar  6 2020 20:27:48`
-
-
-- psk begins with `02` rather than `01`
-  - guessing this will tell us the psk algorithm version
-  - On OHLUX bulbs, psk begins with `03`
+    - `tuya sdk compiled at Apr  8 2020 11:36:25` (oem_esp_switch)
+    - `tuya sdk compiled at Apr  9 2020 02:33:43` (oem_esp_light_tuya)
+    - `tuya sdk compiled at Apr  9 2020 04:37:24` (oem_esp_light)
+    - `tuya sdk compiled at Apr 10 2020 14:44:10` (oem_esp_dltj)
+    - `tuya sdk compiled at Apr 12 2020 09:45:06` (oem_esp_plug)
+    - `tuya sdk compiled at Apr 13 2020 20:17:41` (oem_esp_light1_pwm_e2l_jbt_onoff)
+    - `tuya sdk compiled at Mar 19 2020 17:08:43` (smart_lamp_test2)
+- PSK ID begins with:
+  - `01` tuya-convert handles these nicely
+  - `02` This is the problem at hand
+    - Derivation:
+      - '\x02' + 'BAohbmd6aG91IFR1' + sha256(gwId)
+        - ex: 0242416f68626d6436614739314946523126e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
+        - '\x02' + 'BAohbmd6aG91IFR1' is hex 0242416f68626d64366147393149465231
+        - sha256('81550705c82b9615a3f2') is hex 26e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
+      - where gwId = prod_idx + mac_addr (ex: '81550705c82b9615a3f2')
+      - where prod_idx is an 8 digit ASCII numeric identifier for that device model (ex: '81550705')
+      - where mac_addr is the lowercase hex representation of the device MAC address (ex: 'c82b9615a3f2')
+  - `03` On OHLUX bulbs
+    - Is this device using certificate pinning?
 - disabled most of the serial debugging output
   - unfortunate as this was a useful reverse engineering resource
   - system_uart_swap() is called, switching uart over to GPIO2 (at least for LSC devices). There, the debug output is still shown.
@@ -44,15 +71,17 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
   - likely to foil reverse engineering attempts by running firmware on a dev board
   - this means that a given firmware backup will only run on the original device
   - MAC address is stored at several places in flash:
-    - shuffeld at @0x79060: the ip address 11:22:33:44:55:66 is seen here as 55 44 00 B2 33 22 11 66
+    - shuffled at @0x79060: the ip address 11:22:33:44:55:66 is seen here as 55 44 00 B2 33 22 11 66
     - @0xFB000 in the json string
-    - @0xFE484, this is a part of the boot- and network settings (0xFR000)
+    - @0xFE484, this is a part of the boot- and network settings (0xFE000)
      - @0xFD484,which contains a copy of the boot- and network settings
        - the sector at 0xFE000 is identical to 0xFD000, except when settings are changed during the last session
 - new factory written key found in flash, `"pskKey"`
   - the app never has access to the PSK, it is only used between the IoT device and the cloud
   - once written to flash it is never transmitted, period.
   - stored in JSON blob at 0xFB000
+    - from factory only; updated devices do not have pskKey at 0xFB000
+      - so where is pskKey stored on field updated devices?
   - this is indeed the PSK key, unencrypted
     - this means if you have a firmware backup you can use this to decrypt captures from the same device
     - since obtaining the firmware requires a working hack or physically opening the device, this doesn't help us for OTA purposes
@@ -65,21 +94,16 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
     - this is a very interesting new endpoint: `tuya.device.uuid.pskkey.get`
       - if we can figure out the format of this call, we could try faking it and seeing what it returns after multiple calls
       - to do this, we'll need to capture network traffic from a device upgrading to this firmware from an older one without PSK 02
-- PSK ID derivation:
-  - '\x02' + 'BAohbmd6aG91IFR1' + sha256(gwId)
-  - where gwId = prod_idx + mac_addr
-  - where prod_idx is an 8 digit ASCII identifier for that device model
-  - where mac_addr is the lowercase hex representation of the device MAC address
 - The device can request the server downgrade to the old authentication, but the server cannot ask the device to downgrade
   - Since we emulate the server, the downgrade path doesn't help us.
 - outside of updating a vulnerable device to the new firmware, the PSK never leaves Tuya's servers
   - Since this communication is encrypted by the highest version of the encryption scheme that the device supports, this isn't too helpful. Currently we can only decrypt that communication if the device is on the old firmware or we have a firmware dumps from that particular device.
 - the PSK is unique to each device, not shared among an entire model
 - there is currently unused code for what I think is certificate pinning in the Tuya SDK (the one on the device)
+  - why do they use PSK, why not do the certificate pinning to the cloud?
+    - likely answer is that the public key cryptography necessary to validate a certificate or chain is too slow on the ESP8266
 - the server cannot tell Tuya devices to turn off encryption
   - The devices will reject any connection not secured with the TLS_PSK_WITH_AES_128_CBC_SHA256 cipher suite.
-- why do they use PSK, why not do the certificate pinning to the cloud?
-  - likely answer is that the public key cryptography necessary to validate a certificate or chain is too slow on the ESP8266
 - The alphabet for both auz_key and pskKey seem to be (a-z, A-Z, 0-9)
   - We know that is it likely not base64, as we have plenty of samples and no instances of the `+/` characters
   - It is possible that it is base62, but it seems more likely that this is a random string generated at the factory and stored only on the device and the cloud.
