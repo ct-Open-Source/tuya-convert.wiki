@@ -52,16 +52,19 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 - PSK ID begins with:
   - `01` tuya-convert handles these nicely
   - `02` This is the problem at hand
-    - Derivation:
+    - derivation:
       - '\x02' + 'BAohbmd6aG91IFR1' + sha256(gwId)
-        - ex: 0242416f68626d6436614739314946523126e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
+        - where gwId = prod_idx + mac_addr
+          - where prod_idx is an 8 digit ASCII numeric identifier for that device model
+          - where mac_addr is the lowercase hex representation of the device MAC address
+      - Example: 0242416f68626d6436614739314946523126e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
         - '\x02' + 'BAohbmd6aG91IFR1' is hex 0242416f68626d64366147393149465231
+          - many smarthack-psk.log files have repeating f3 in this section; firmware bug?
         - sha256('81550705c82b9615a3f2') is hex 26e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
-      - where gwId = prod_idx + mac_addr (ex: '81550705c82b9615a3f2')
-      - where prod_idx is an 8 digit ASCII numeric identifier for that device model (ex: '81550705')
-      - where mac_addr is the lowercase hex representation of the device MAC address (ex: 'c82b9615a3f2')
+          - prod_idx = '81550705'
+          - mac_addr = 'c82b9615a3f2'
   - `03` On OHLUX bulbs
-    - Is this device using certificate pinning?
+    - is this device using certificate pinning?
 - disabled most of the serial debugging output
   - unfortunate as this was a useful reverse engineering resource
   - system_uart_swap() is called, switching uart over to GPIO2 (at least for LSC devices). There, the debug output is still shown.
