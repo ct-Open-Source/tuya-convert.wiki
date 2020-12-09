@@ -28,6 +28,7 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 > The point is that the previous implementation *did* leak secret information through the PSK identity, which we could use to compute the PSK. Now that it does not, our job is harder.
 
 # Open questions
+- How is pskKey used to decrypt identity 02 TLS sessions
 - Where does pskKey get stored on devices that have been updated from pre-pskKey versions?
 - What is with pskKey being 37 characters long? And why does it consist of a-zA-Z0-9 (like base64 but without '+' and '/')
 - How can we encourage people to check back in this section for things to help with?
@@ -122,8 +123,14 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 
 ### Decrypting network captures with known PSK
 
-1. Make a claim on the Internet that this is imposssseeeble
-2. Wait
+```
+tshark -o "ssl.psk:3ce2b65bc30c7d91bf2e50884a49f6ddc77a8c44b991a1120b298ab846e97704" -z follow,ssl,ascii,9 -r gosund-upgrade.pcap -Y null
+```
+This assumes you:
+- want to look at stream number 9
+- are reading gosund-upgrade.pcap, found below as #34
+- will replace 3ce2b65bc30c7d91bf2e50884a49f6ddc77a8c44b991a1120b298ab846e97704 with the actual psk if you want to look at a different pcap or stream using a different hint
+  - see psk-frontend.py for how to calculate psk when looking at streams using identity 01
 
 ### Creating network captures and firmware backups
 
