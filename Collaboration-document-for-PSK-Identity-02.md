@@ -27,6 +27,11 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 
 > The point is that the previous implementation *did* leak secret information through the PSK identity, which we could use to compute the PSK. Now that it does not, our job is harder.
 
+# Open questions
+- Where does pskKey get stored on devices that have been updated from pre-pskKey versions?
+- What is with pskKey being 37 characters long? And why does it consist of a-zA-Z0-9 (like base64 but without '+' and '/')
+- How can we encourage people to check back in this section for things to help with?
+
 # Findings (and comments that need to be edited into findings)
 - firmware ESP8266 RTOS SDK version did not change, but the hash and build time did
   - versions before PSK change are:
@@ -115,7 +120,12 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 
 ## Procedures
 
-### Creating network captures and firmware backups primer
+### Decrypting network captures with known PSK
+
+1. Make a claim on the Internet that this is imposssseeeble
+2. Wait
+
+### Creating network captures and firmware backups
 
 1. Install `create_ap`
 ```
@@ -124,7 +134,7 @@ cd create_ap
 sudo make install
 cd ..
 ```
-2. Setup a pass through AP (assuming your interface is `wlan0`)
+2. Setup a pass-through AP (assuming your interface is `wlan0`)
 ```
 sudo create_ap wlan0 wlan0 MyAccessPoint MyPassPhrase
 ```
@@ -153,7 +163,7 @@ The question here is how are devices with old firmware being integrated into Tuy
 - Or a random PSK is generated each time
   - this would be bad
 
-#### Requirements:
+##### Requirements:
 
 - Tuya device with
   - old firmware that works with TuyaConvert, or
@@ -164,7 +174,7 @@ The question here is how are devices with old firmware being integrated into Tuy
   - Powertech SL225X sold with new PSK firmware, but no firmware update available in Tuya app for SL225x devices with old firmware
 - ability to open the device and serial flash it
 
-#### Steps:
+##### Steps:
 
 1) take a device with pre-patched Tuya firmware and back it up
 2) step up network capture via WireShark or tcpdump
@@ -175,6 +185,8 @@ The question here is how are devices with old firmware being integrated into Tuy
 7) backup the new firmware, extract the PSK and determine if it matches the PSK from step 3)
 8) share your findings here!
 
+##### Issues:
+Several attempts have been made to follow the steps above (see files 10 and 34 in the Firmware table above). It seems that devices which ship with PSK ID 01 firmware and then are updated to firmware which uses PSK ID 02, do not store the pskKey at 0xfb000 as expected. So this experiment is stalled until we can find where pskKey is being stored on these devices, if at all. It is not found in the same 37 character base64-ish format.
 
 # Data
 
