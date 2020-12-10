@@ -273,7 +273,9 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Merkury MI-BW320-999W Light bulb
 - Merkury MI-BW944-999W 11W 1050LM Light Bulb
 - Merkury MI-EW003-999W LED Light strip
+- Mirabella Genio 9W 800lm RGBW Bulb (B22) - I002608
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
+- Mirabella Genio Christmas Wi-Fi 200 LED Colour Wheel Icicle Lights (Big W)
 - MoesHouse Smart Downlight
 - NEO Coolcam NAS-WR01W
 - Nedis Wi-Fi Smart Plug WIFIP110FWT
@@ -291,6 +293,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - QS-WIFI-S03 Module Switch
 - SANA SW02-02 Smart Switch
 - SMRTLite (Costco) LED Panel Light DS18901
+- Stirling Black Premium Fan Tower with Wi-Fi (TF4601TR-S) (Aldi)
 - Stitch Wireless Smart Power Strip (Monoprice.com, Oct 26 2020, P/N 34082)
 - Sunco G25 RGBW Smart Bulb
 - Sunco PAR38 WIFI LED SMART (PAR38_S-13W-27K_5K-2PK)
