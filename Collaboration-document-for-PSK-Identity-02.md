@@ -203,6 +203,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Aoycocr X10S Ordered from Amazon April 21, 2020 (FCC ID 2AKBP-X10S)
 - Amzdest C168 Outdoor Plug (Amazon 1 OCT 2020)
 - AL Above Lights 810lm
+- Anko HEGSM40 Fan (Kmart December 2020)
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Arlec GLD060HA lamp
 - Arlec GLD120HA (Bunnings September 2020)
