@@ -206,6 +206,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Anko HEGSM40 Fan (Kmart December 2020)
 - AOFO Smart Power Strip (ZLD-44EU-W)
 - Arlec GLD060HA lamp
+- Arlec GLD064HA E14 Bulb (November 2020)
 - Arlec GLD120HA (Bunnings September 2020)
 - Arlec GLD081HA (Bunnings October 2020)
 - Arlec PC399HA
@@ -279,6 +280,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Mirabella Genio 9W 800lm RGBW Bulb (B22) - I002608
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
 - Mirabella Genio Christmas Wi-Fi 200 LED Colour Wheel Icicle Lights (Big W)
+- Mirabella Genio 5W LED Wi-Fi Dimmable Downlight - I002943
 - MoesHouse Smart Downlight
 - NEO Coolcam NAS-WR01W
 - Nedis Wi-Fi Smart Plug WIFIP110FWT
