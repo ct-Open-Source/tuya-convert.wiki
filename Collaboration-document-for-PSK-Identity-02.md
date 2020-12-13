@@ -269,6 +269,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - LOHAS E14 bulb
 - LOHAS Candelabra LED Bulb E12 Base
 - LOHAS RGBCW GU10 Bulb
+- Lonsonho X801A-L Light Switch (No neutral)
 - Loratap sc500w curtain switch
 - Loratap SC511WSC Curtain switch module with remote
 - LSC Filament C35 Dimmable Bulb
