@@ -254,10 +254,11 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Gosund EP2 (2500W, sucessor of SP111 Plug - now glued and soldered, ESP8285. Amazon, Oct 2020)
 - Gosund SP 1 (new PSK: Amazon, Nov. 2020, 4 Pack)
 - Gosund SP 112
+- Gosund SW 1 (simple switch; new PSK: Amazon, Dec. 2020, 4 pack)
+- Gosund SW6 3-way Smart Switch
 - Gosund WB4 bulb
 - Gosund WP3 socket (old PSK: Amazon 2020-08-26; new PSK: Amazon 2020-10-20)
 - Gosund WP5 socket (Amazon, October 8, 2020)
-- Gosund SW6 3-way Smart Switch
 - Halonix Prime Prizm 12W RGB Bulb(Amazon.in, October 28, 2020)
 - Hama 10W 1050lm RGBW E27 Bulb (Amazon, October 2020)
 - iiglo Wi-Fi Smart Power Strip – IISMART0003 (Komplett, November 2020, SKU:1174244) (Shows up with ESP_xxxxxx in the DHCP lease, returns PSK 02)
