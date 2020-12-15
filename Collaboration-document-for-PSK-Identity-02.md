@@ -265,6 +265,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - iiglo Wi-Fi Smart Power Strip – IISMART0003 (Komplett, November 2020, SKU:1174244) (Shows up with ESP_xxxxxx in the DHCP lease, returns PSK 02)
 - Jinvoo SM-PW713
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb (Amazon, June 2020)
+- Klas Remo SWA11
 - Kogan KASMCDSKTLA 1.7L Smart Kettle
 - Kogan KASPEMHUSBA Smart Plug with Energy Meter
 - Kogan KAB22RGBC1A Smart Bulb (B22) 10W 806LM
