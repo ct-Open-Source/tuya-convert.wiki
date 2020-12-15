@@ -243,6 +243,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
 - eLinkSmart BSD29 (packaging says Smart Plug eLinkSmart 16A - Amazon Nov 20, 2020)
 - Etersky WF-CS01 Curtain Switch
+- Etersky Wifi Smart Bulb (LDS-WF-A60-9W-E27-RGB) (Amazon Dec 2020, 2 pack)
 - Feit Smart Wifi Bulb
 - Feit OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
 - Feit Smart Dimmer
