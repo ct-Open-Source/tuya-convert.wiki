@@ -275,6 +275,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Lonsonho X801A-L Light Switch (No neutral)
 - Loratap sc500w curtain switch
 - Loratap SC511WSC Curtain switch module with remote
+- LSC Filament B27 Dimmable Bulb
 - LSC Filament C35 Dimmable Bulb
 - LVWIT A70-3 WIFI DIM+CCT+RGB 12W E27 X-Y X0014O0801 LED Bulb 4pack (Amazon, December 2020)
 - Maxcio YX-L01C-E14
