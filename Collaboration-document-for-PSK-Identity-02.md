@@ -288,6 +288,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
 - Mirabella Genio Christmas Wi-Fi 200 LED Colour Wheel Icicle Lights (Big W, 14 Nov 2020)
 - Mirabella Genio 5W LED Wi-Fi Dimmable Downlight - I002943
+- Mirabella Genio Smart IR Controller (Kmart, 18 Dec 2020)
 - MoesHouse Smart Downlight
 - NEO Coolcam NAS-WR01W
 - Nedis Wi-Fi Smart Plug WIFIP110FWT
