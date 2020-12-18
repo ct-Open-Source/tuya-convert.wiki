@@ -284,9 +284,9 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Merkury MI-BW320-999W Light bulb
 - Merkury MI-BW944-999W 11W 1050LM Light Bulb
 - Merkury MI-EW003-999W LED Light strip
-- Mirabella Genio 9W 800lm RGBW Bulb (B22) - I002608
+- Mirabella Genio 9W 800lm RGBW Bulb (B22) - (I002608, Coles 10 Dec 2020; Note: "Sale" (AU$10.00) units bought from Coles 20 Sep 2020 and KMart approx Oct 2020 both PSK 01)
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
-- Mirabella Genio Christmas Wi-Fi 200 LED Colour Wheel Icicle Lights (Big W)
+- Mirabella Genio Christmas Wi-Fi 200 LED Colour Wheel Icicle Lights (Big W, 14 Nov 2020)
 - Mirabella Genio 5W LED Wi-Fi Dimmable Downlight - I002943
 - MoesHouse Smart Downlight
 - NEO Coolcam NAS-WR01W
