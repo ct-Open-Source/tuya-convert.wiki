@@ -385,7 +385,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 [34a1](https://drive.google.com/file/d/1qoh6I7l_Pod-Mqlm6ueOxtrMb65UBbuy/view?usp=sharing) | [✅](https://drive.google.com/file/d/1cHvrW2p7CmO9tF1GvJ1RZ2mUXha_Al3y/view?usp=sharing) | 🟢e8c5810 | 🟡8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
 [34a2](https://drive.google.com/file/d/1vauElr2v8wzsW5nsNx5cC8XmKP_pxqJl/view?usp=sharing) |  | 🟢e8c5810 | 🟡8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
 [34a3](https://drive.google.com/file/d/1CbihDyMF9bwTVEcM-JBJJPWg54fkCA57/view?usp=sharing) |  | 🟢e8c5810 | 🟡8d30f72 | 610 |  | 50135502 | 0Pefl6UBLqtAvamfrPBimHvM7Oy2AOek | 
-[ff](https://drive.google.com/file/d/1Im1MXfnPsr1JYGHsrD_wbz3NYd8o1ve_/view?usp=sharing) |  | 🔴317e50f | 2 identical devices |  | 8caab5e5a280 | 87860851 | fCAAa6f5iNYRj7NzCZGPWpnzMq4cOizF | WSWCRf3nG93ttY4j90V3HGXjB1sDeCXYBoVVa
+[35](https://drive.google.com/file/d/1Im1MXfnPsr1JYGHsrD_wbz3NYd8o1ve_/view?usp=sharing) |  | 🔴317e50f | 2 identical devices |  | 8caab5e5a280 | 87860851 | fCAAa6f5iNYRj7NzCZGPWpnzMq4cOizF | WSWCRf3nG93ttY4j90V3HGXjB1sDeCXYBoVVa
 
 - There can be two firmware builds in a single 1MB image if the device has been updated; listed as SDK_ver_A and SDK_ver_B
 - 🟢 build doesn't know about pskKey (Tuya-Convert probably works)
