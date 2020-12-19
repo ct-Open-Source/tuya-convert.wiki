@@ -49,7 +49,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
 |--------|------|----|-----------|-----|-----|-----|
 |Yes|Iotton|US|Iotton Smart Light Bulb|0,0,0,0,37,38,0,0,0,0,0,0,0|![](https://images-na.ssl-images-amazon.com/images/I/414vmIyC0eL._AC_SX679_.jpg)|Tasmota template: ``{"NAME":"Iotton Light","GPIO":[0,0,0,0,37,38,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}``|
-|Yes|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255|||
+|No|Teckin|UK|SB50|255,255,255,255,37,255,255,255,38,40,39,255,255||Firmware sold after September 2020 not vulnerable, earlier firmware did work.|
 |Yes|Bneta|ZA|A60/IO-WIFI-GU10|255,255,255,255,140,37,0,0,38,142,141,255,255|||
 |Yes|Bneta|ZA|IO-WIFI60-E27P|255,255,255,255,37,41,255,255,38,40,39,255,255|||
 |Yes|Feit|US|BPA800/RGBW/AG/2(P)|255,255,255,255,37,38,255,255,141,142,140,255,255||Used tuya-convert development branch from commit 69ea7d3d2604e00c195c615223085bba3dd605f4 [#6534](https://github.com/arendst/Sonoff-Tasmota/issues/6534#issuecomment-538788860)[Tasmota Template](https://blakadder.github.io/templates/feit_electric-BPA800RGBWAG2.html)|
@@ -72,7 +72,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |No|Twoon|US| XZ-190 |says not ESP chip in logs||[Amazon](https://www.amazon.com/dp/B07R9TWL38?ref=ppx_pop_mob_ap_share)|
 |Yes|Novostella|US|HM-FL36-RGBCW-US-2/RGBCW|0,0,0,0,37,40,0,0,38,41,39,0,0|![Novostella 20W Flood Light](https://images-na.ssl-images-amazon.com/images/I/71JV5A3kSkL._AC_SL1500_.jpg)|[Tasmota Template](https://templates.blakadder.com/novostella_20W_flood.html) To enter pairing mode turn the device on, off, on, off, on|
 |No|LUMIMAN|US|LM530||![LM530-4p-us](https://images-na.ssl-images-amazon.com/images/I/41U7q7dB1GL._SL500_AC_SS350_.jpg)|Flashing hangs after initial firmware uploads. Other folks mentioned progress [using this method](https://github.com/ct-Open-Source/tuya-convert/issues/343#issuecomment-546507831) on other devices, but I was not successful.|
-|Yes|NiteBird|US|[TT-WB4](https://templates.blakadder.com/nitebird_TT-WB4.html)|0,0,0,0,40,0,0,0,37,38,39,0,0|![TT-WB4](https://m.media-amazon.com/images/S/aplus-media/sc/b70090ee-c12e-4454-9a59-02721cb27415.__CR0,0,600,600_PT0_SX300_V1___.jpg)|Ordered Feb. 2020 from [Amazon](https://www.amazon.com/gp/product/B07MTYVSSV)|
+|No|NiteBird|US|[TT-WB4](https://templates.blakadder.com/nitebird_TT-WB4.html)|0,0,0,0,40,0,0,0,37,38,39,0,0|![TT-WB4](https://m.media-amazon.com/images/S/aplus-media/sc/b70090ee-c12e-4454-9a59-02721cb27415.__CR0,0,600,600_PT0_SX300_V1___.jpg)|Ordered from [Amazon](https://www.amazon.com/gp/product/B07MTYVSSV).  Firmware sold after September 2020 not vulnerable, earlier firmware did work|
 |NO!|Miboxer|Aliexpress|WL5|||Unsupported, based on WR3 RTL8710BN|
 |Yes|Elari|RU|[SmartLED Filament E27](https://elari.net/en/catalog/smart-home/smartled-filament-e27/)|[0,0,0,0,0,0,0,0,56,0,46,0,0,0]|![SmartLED Filament E27](https://elari.net/upload/iblock/a8a/a8a1a26479b4edf0fccbe5b599658e72.png)|To enter pairing mode switch on and off 5 times|
 |No|LVWIT|EU|GU10 RGB+CCT 5W 350lm|||firmware sold after Jun 2020 not vulnerable|
