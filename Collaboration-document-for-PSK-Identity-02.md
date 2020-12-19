@@ -395,7 +395,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - 13 is an older SDK ver (1.4.2 compiled @ Sep 22 2016 13:09:03) and has full MAC address as mac rather than mac_addr
 - 15 is missing the "OS SDK ver:" string
 - 34 are the following firmwares: Original + 3 different upgrades (from the same device) via reflashing original and then upgrading. Hope this helps. I'm available on digiBlur's discord channel @jschwalbe#6176 - hit me up if any questions or something you need that I missed.
-- 35 are images of 2 identical devices, one booted original firmware and other never booted original fw
+- 35 are images of 2 identical devices, one booted original firmware and tryed wifi flahing, other never booted original fw
 - None of the images captured so far of a Tuya-Convert compatible build that are updated to an incompatible pskKey build include the pskKey in the JSON blob at 0xfb000
 
 ## Additional Network Captures
