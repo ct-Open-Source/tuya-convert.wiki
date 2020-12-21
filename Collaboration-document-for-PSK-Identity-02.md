@@ -326,7 +326,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Treatlife SS01 3-Way Switch
 - Treatlife SS02S Single Pole Switch
 - UCOMEN Outdoor Sockets PA-GEBA-01SWP2
-- UFO-R1 Smarty Wifi Infrared Controller (tested version is labeled by MOES)
+- UFO-R1 / SRW-001 Smart Wifi Infrared Controller (tested version is labeled by MOES)
 - Ultra Link UL-P01W (Takealot, 26 November 2020)
 - Veargree Smart Timer ATMS1601
 - WiFi Smart Power Strip 4 AC - SA-P402A (Zeoota)
