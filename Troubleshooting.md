@@ -17,6 +17,5 @@
 |`[SSL: NO_SHARED_CIPHER] no shared cipher` in psk log|Your phone is trying to make HTTPS connections to the outside internet, but we are capturing all HTTPS requests|It will not impact flashing, safe to ignore|
 |`start_flash` stalls at `Starting AP...` when running over SSH|You are getting disconnected when the wireless interface is used to create the AP|Connect through some other means, secondary wifi, ethernet, USB or control directly|
 |`vtrust-flash` WLAN does not give devices an IP|firewall blocks DHCP reaching dnsmasq|temporarily turn off firewall|
-|`vtrust-flash` WLAN does not give devices an IP
-logs tell `dnsmasq[2744]: failed to create listening socket for 127.0.0.1: Address already in use`|another service is listening on the device|temporarily disable the other DNS-server, or (if the other service is dnsmasq as well) add `except-interface`|
+|`vtrust-flash` WLAN does not give devices an IP and logs tell `dnsmasq[2744]: failed to create listening socket for 127.0.0.1: Address already in use`|another service is listening on the device|temporarily disable the other DNS-server, or (if the other service is dnsmasq as well) add `except-interface`|
 |Backup Times Out|Unknown|This can happen on some devices, and may leave it in an unresponsive state until power cycled. You may need to stop the backup process from occuring to successfully flash|
