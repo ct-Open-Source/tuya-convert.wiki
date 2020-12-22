@@ -270,7 +270,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb (Amazon, June 2020)
 - Klas Remo SWA11
 - Kogan KASMCDSKTLA 1.7L Smart Kettle
-- Kogan KASPEMHUSBA Smart Plug with Energy Meter
+- Kogan SmarterHome Smart Plug with Energy Meter [KASPEMHA, KASPEMHUSBA] (Kogan, June 2020)
 - Kogan KAB22RGBC1A Smart Bulb (B22) 10W 806LM
 - LOHAS E14 bulb
 - LOHAS Candelabra LED Bulb E12 Base
