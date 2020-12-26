@@ -198,6 +198,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 # Data
 
 ## Known Affected Devices
+- AISIRER WiFi Smart Bulb 10W RGBCW (4 pack, Amazon - December 2020)
 - Aoycocr U2S (4 pack, Amazon - December 03, 2020)
 - Aoycocr U3S (4 pack, Amazon - October 13, 2020)
 - Aoycocr X10S Ordered from Amazon April 21, 2020 (FCC ID 2AKBP-X10S)
