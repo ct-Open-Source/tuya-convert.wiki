@@ -80,7 +80,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |No|LVWIT|EU|E27 A60 RGB+CCT 8.5W 806lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
 |No|Brizlabs|EU|E14 RGB+WW 5W 350lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
 |No|LedLite|UK|GU10 RGB+WW 4W 300lm|||Issue logged: https://github.com/ct-Open-Source/tuya-convert/issues/817|
-|No|AISIRER|EU|E27 RGB 10W 1000lm||![AISIRER](https://i.ibb.co/6v00mBb/aisirer.jpg)|Bought in Dec 2020, has WB3L chip|
+|No|AISIRER|EU|E27 RGB 10W 1000lm||![AISIRER](https://i.ibb.co/6v00mBb/aisirer.jpg)|Bought in Dec 2020, has WB3L chip, cannot disassemble without destroying|
 
 ## LED Strips
 
