@@ -210,8 +210,9 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Arlec GLD064HA E14 Bulb (November 2020)
 - Arlec GLD120HA (Bunnings September 2020)
 - Arlec GLD081HA (Bunnings October 2020)
-- Arlec PC399HA
 - Arlec PC190HA
+- Arlec PC389HA
+- Arlec PC399HA
 - AHRise AHR-083 Power Strip
 - AHRise AHR-085 Power Strip (Amazon, Oct 24 2020)
 - Avatar Mini Smart Socket AWP14H (4 pack, Amazon - October 16, 2020) - note: board is marked HYS-U1S-SOCKET-V1.3 2018-09-21.
