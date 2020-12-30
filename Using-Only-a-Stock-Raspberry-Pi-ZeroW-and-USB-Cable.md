@@ -8,10 +8,10 @@ The setup process for the Serial Gadget only has to be done once. The `Tuya-Conv
 * Edit config.txt & cmdline.txt
   * Find the partition labeled boot and open that folder
   * Use a text editor to open config.txt
-  * Go to the bottom and add 'dtoverlay=dwc2' (no quotation marks) as the last line in the file
+  * Go to the bottom and add `dtoverlay=dwc2` (no quotation marks) as the last line in the file
   * Save the file as plain text
   * Use a text editor to open cmdline.txt
-  * After 'rootwait', add a space and then 'modules-load=dwc2,g_serial' (no quotation marks)
+  * After `rootwait`, add a space and then `modules-load=dwc2,g_serial` (no quotation marks)
   * Save the file as plain text
 * Create a new text file on the SD card named `wpa_supplicant.conf`  
   * Add the following lines:
