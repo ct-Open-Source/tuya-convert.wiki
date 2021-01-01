@@ -322,6 +322,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Teckin SB53 (some of them, even BNIB never updated)
 - Teckin SS31 Outdoor smart outlet
 - Teckin SS42 Outdoor smart outlet
+- TopGreener TGWF15RM smart outlet with Energy Monitor  (4 pack, purchased Amazon Nov 2020)
 - Treatlife A19 8W 650lm RGBCCT Bulb
 - Treatlife Ceiling Fan & Light Dimmer Switch DS03
 - TreatLife Smart Dimmer Switch DS01C
