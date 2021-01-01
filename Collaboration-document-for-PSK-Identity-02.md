@@ -266,6 +266,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Gosund WB4 bulb
 - Gosund WP3 socket (old PSK: Amazon 2020-08-26; new PSK: Amazon 2020-10-20)
 - Gosund WP5 socket (Amazon, October 8, 2020)
+- Gosund WP6 socket (Amazon, December 31, 2020)
 - Halonix Prime Prizm 12W RGB Bulb(Amazon.in, October 28, 2020)
 - Hama 10W 1050lm RGBW E27 Bulb (Amazon, October 2020)
 - HBN Outdoor Smart WiFi Plug U151T (Amazon, December 2020)
