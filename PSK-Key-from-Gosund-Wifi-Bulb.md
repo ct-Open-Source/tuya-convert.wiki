@@ -1,4 +1,4 @@
-Hi, I had the same problem with flashing a new software over ota to my **Gosung Wifi Bulb**.
+Hi, I had the same problem with flashing a new software over ota to my **Gosund Wifi Bulb**.
 
 I didn't get it to run, so I read out the image from the esp.
 
