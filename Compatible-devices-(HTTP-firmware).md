@@ -122,7 +122,6 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |US|Unknown|X6|Wi-Fi Smart Plug|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|No Manufacturer Information on Plug.  Used Tasmota Generic Module|?|1M QIO
 |US|ZOOZEE|SA101|Smart Plug|GPIO0: LED2i-Red, GPIO2: Led1i-Blue, GPIO13: Button1, GPIO15: Relay1|Tasmota Generic|?|1M DOUT
 |US|ZOOZEE (Wide Plug)|SA102|Smart Plug with monitoring|?|Teckin US preset works<br><br>May need to configure in Smart Life, then use factory reset option before it can be flashed.|?|1M DOUT
-|US|YAGALA |SM-SO301|Smart Strip with monitoring|GPIO4=Relay1, GPIO13=Relay2, GPIO12=Relay3, GPIO16=USB Relays, GPIO3=red_led, GPIO0=blue_led, GPIO5=binary_sensor_for_button |works w/ tasmota firmware and subsequent upgrade to esphome|?|?
 
 
 ## Lights
