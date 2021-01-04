@@ -303,6 +303,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Nedis Wi-Fi Smart Plug WIFIP110FWT
 - Nedis Wi-Fi Smart Plug WIFIP130FWT
 - Nedis Wi-Fi Smart Outdoor Plug WIFIPO120FWT (November 25 2020)
+- Nedis Wi-Fi Smart Bulb WIFILT10GDA60 (December 2020)
 - Novostella 20w Smart LED Floodlight
 - Novostella 13W Smart LED Light Bulbs RGBCW
 - NX-SM112
