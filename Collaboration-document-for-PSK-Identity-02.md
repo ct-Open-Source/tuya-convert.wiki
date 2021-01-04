@@ -233,6 +233,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
 - BNETA IoT Smart WiFi LED Bulb+ (IO-WIFI60-E27P)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
+- BSD33 smart socket (ordered at Aliexpress on Dec 21, 2020)
 - BSD34 smart socket
 - Connect SmartHome CCT Downlight
 - Deltaco SH-LE27RGB (More recent units (at least since 2020 summer?) have new PSK. ESP8285 on Tuya TYWE2L)
