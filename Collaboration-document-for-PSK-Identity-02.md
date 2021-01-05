@@ -31,6 +31,7 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
 - How is pskKey used to decrypt identity 02 TLS sessions
 - Where does pskKey get stored on devices that have been updated from pre-pskKey versions?
 - What is with pskKey being 37 characters long? And why does it consist of a-zA-Z0-9 (like base64 but without '+' and '/')
+  - If it's base62, then this would be a (16+12) 28-byte value, which are 224 bits. Maybe it's a SHA-224 hash?
 - How can we encourage people to check back in this section for things to help with?
 
 # Findings (and comments that need to be edited into findings)
@@ -117,6 +118,7 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
   - We know that is it likely not base64, as we have plenty of samples and no instances of the `+/` characters
   - It is possible that it is base62, but it seems more likely that this is a random string generated at the factory and stored only on the device and the cloud.
     - That would lead me to the guess, that they are not the result of any computation (like hashing the mac_addr or the like), because converting the binary result of such a computation into the above format is not straight forward.
+    - If it's base62, then this would be a (2*8) 24-byte value, which are 192 bits. Maybe it's an AES key?
   - Does anybody have an idea, why the length of the pskKey is 37? That sounds rather random.
 
 ## Procedures
