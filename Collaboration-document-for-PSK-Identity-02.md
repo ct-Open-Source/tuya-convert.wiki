@@ -259,6 +259,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Geeni Prisma 10W 1050lm RGBCCT Bulb 
   - 17 Dec 20 - Latest firmware for GN-BW94-999 is 1.0.3.  Unable to use latest Tuya-Convert from development branch - #54277bcf.  Bulb connects to vtrust AP but that's it.  Nothing in the logs of any use).
 - Girier 16A Power Monitoring Plug (JR-PM01)
+- GoKlug WIFI Light Switch (Amazon, Jan 2021, GoKlug logo on front), but can be opened & flashed directly
 - Gosund 800l bulb
 - Gosund EP2 (2500W, sucessor of SP111 Plug - now glued and soldered, ESP8285. Amazon, Oct 2020)
 - Gosund SP 1 (new PSK: Amazon, Nov. 2020, 4 Pack)
