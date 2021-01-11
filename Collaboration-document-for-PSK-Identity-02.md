@@ -291,6 +291,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Loratap SC511WSC Curtain switch module with remote
 - LSC Filament E27 Dimmable Bulb
 - LSC Filament C35 Dimmable Bulb
+- Luminea NX-4491-675 (from Pearl)
 - LVWIT A70-3 WIFI DIM+CCT+RGB 12W E27 X-Y X0014O0801 LED Bulb 4pack (Amazon, December 2020)
 - Maxcio YX-L01C-E14
 - Maxcio YX-L01C-E27
