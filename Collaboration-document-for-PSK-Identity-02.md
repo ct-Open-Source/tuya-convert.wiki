@@ -251,6 +251,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Dogain E12 (packaging says GDT-smart bulb Q5-4) (Amazon Nov 20, 2020)
 - Eachen WiFi-IR Universal Remote (SANT-IR-01)
 - eLinkSmart BSD29 (packaging says Smart Plug eLinkSmart 16A - Amazon Nov 20, 2020)
+- EKAZA EKNX-T005 (same product as NX-SM400) (Mercado Livre / Nova Digital - Jan 2021 2 pack)
 - Etersky WF-CS01 Curtain Switch
 - Etersky Wifi Smart Bulb (LDS-WF-A60-9W-E27-RGB) (Amazon Dec 2020, 2 pack)
 - FCMILA Smart Bulb RGBW [Aliexpress](https://nl.aliexpress.com/item/33047138888.html?spm=a2g0s.9042311.0.0.58d74c4dv66XyB)
