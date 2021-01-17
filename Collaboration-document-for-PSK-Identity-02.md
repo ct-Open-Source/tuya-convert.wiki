@@ -325,6 +325,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - QS-WIFI-S03 Module Switch
 - SANA SW02-02 Smart Switch
 - SMRTLite (Costco) LED Panel Light DS18901
+- Spectrum SMART GLS LED lamp, 5W COG E-27 Wi-Fi CCT DIMM Milky
 - Stirling Black Premium Fan Tower with Wi-Fi (TF4601TR-S) (Aldi)
 - Stitch Wireless Smart Power Strip (Monoprice.com, Oct 26 2020, P/N 34082)
 - Sunco G25 RGBW Smart Bulb
