@@ -221,6 +221,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - AHRise AHR-085 Power Strip (Amazon, Oct 24 2020)
 - Avatar Mini Smart Socket AWP14H (4 pack, Amazon - October 16, 2020) - note: board is marked HYS-U1S-SOCKET-V1.3 2018-09-21.
 - AWOW EU3S smart socket
+- Avatto NAS-WR01W 10 Amps / 2300 Watt smart socket
 - Avatto NAS-WR01W 16 Amps / 3680 Watt smart socket
 - Bearware WDP 303899 / 20200422WZ001 (/20190809WZ001 is working!) (Amazon, Nov. 17 2020)
 - BAC-002ALW (unbranded) fan coil thermostat (H33711B-2) (Aliexpress, Oct 06 2020)
