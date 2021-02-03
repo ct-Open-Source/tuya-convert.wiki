@@ -122,7 +122,6 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |US|Unknown|X6|Wi-Fi Smart Plug|GPIO0 = LED2i, GPIO2 = LED1i, GPIO13 = Button1, GPIO15 = Relay1|No Manufacturer Information on Plug.  Used Tasmota Generic Module|?|1M QIO
 |US|ZOOZEE|SA101|Smart Plug|GPIO0: LED2i-Red, GPIO2: Led1i-Blue, GPIO13: Button1, GPIO15: Relay1|Tasmota Generic|?|1M DOUT
 |US|ZOOZEE (Wide Plug)|SA102|Smart Plug with monitoring|?|Teckin US preset works<br><br>May need to configure in Smart Life, then use factory reset option before it can be flashed.|?|1M DOUT
-|EU|Koogeek|KLSP1|KLSP1 Wifi Smart Plug with energy monitoring|?|<A href="https://www.koogeek.com/p-klsp1-1.html">Model</A><BR>Flashed from FW 1.0.5 & MCU 1.0.5 to tasmota 8.1.0.2 (wifiman) and everything is working just fine|?|1M DOUT @ 40MHz
 
 
 ## Lights
