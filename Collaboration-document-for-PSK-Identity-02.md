@@ -326,6 +326,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Polux WI-FI SMART LED, 400lm, 5,5W, GU10 (GU10SMDWWCW+RBG) (Model: MK-010011001067, Series: SE2006MK-1)
 - Polux WI-FI SMART LED, 400lm, 5,5W, E12 (E12SMDWWCW+RBG) (Model: MK-010052019005, Series: SE2004MK-1)
 - Polux WI-FI SMART LED, 1055lm, 13W, E27 (E27SMDWWCW+RBG) (Model: MK-010112048001, Series: SE2006MK-1)
+- Polux Wi-Fi SMART LED Strip RGB+NW 4000K 2m, 540lm, 6,5W, (Model: CL-5050RGB2835WWaaaHYbb-Wcc-WiFi, Series: SE20006CL-1)
 - Powertech SL225X (firmware V3.3.16 TC compatible, V3.3.30 new PSK)
 - Prime WiFi SmartOutlet Outdoor (Date Code: 08/20, from Costco.ca)
 - QS-WIFI-S03 Module Switch
