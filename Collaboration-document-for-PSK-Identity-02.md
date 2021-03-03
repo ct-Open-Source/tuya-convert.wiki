@@ -469,3 +469,6 @@ Novostella RBGWC 13W E27
 ## More Investigations in Tuya IoT Platform:
 - Cloud tokens are security encryption certificates that Tuya issues to devices. They are credentials for smart devices to connect to Tuya Cloud. Each device shall have a unique token. If you use a Tuya standard module SDK to develop your products, purchase modules and the same number of tokens.
 - Also this might be interesting: https://developer.tuya.com/en/docs/iot/device-development/tuya-development-board-kit/tuya-sandwich-evaluation-kits/development-guide/authorization-code-firmware-burning?id=K9br41pefnksv
+
+## Reverse Engineering Tools
+maybe this helps someone: https://github.com/xety1337/tuya-reverse
