@@ -255,7 +255,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - EKAZA EKNX-T005 (same product as NX-SM400) (Mercado Livre / Nova Digital - Jan 2021 2 pack)
 - Etersky WF-CS01 Curtain Switch
 - Etersky Wifi Smart Bulb (LDS-WF-A60-9W-E27-RGB) (Amazon Dec 2020, 2 pack)
-- FCMILA Smart Bulb RGBW [Aliexpress](https://nl.aliexpress.com/item/33047138888.html?spm=a2g0s.9042311.0.0.58d74c4dv66XyB)
+- FCMILA Smart Bulb RGBW
 - Feit Smart Wifi Bulb
 - Feit OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
 - Feit Smart Dimmer
