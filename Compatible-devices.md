@@ -10,6 +10,20 @@ Works [as described](https://blog.koehntopp.info/2020/05/20/gosund-and-tasmota.h
 
 Works without issues. [More details about the device over at Tasmota.](https://templates.blakadder.com/gosund_SP1.html)
 
+# Gosund P1 (3x Smart Plug /w USB)
+
+Works without issues.
+
+Template: `{"NAME":"Gosund_P1","GPIO":[0,145,157,146,0,32,0,0,22,23,21,0,17],"FLAG":1,"BASE":18}`
+
+Console rules:
+
+`Rule1 ON Button1#State DO Power4 2 ENDON`
+
+`Rule2 ON Analog#A0div10<30 DO Power3 2 BREAK ON Analog#A0div10<60 DO Power2 2 BREAK ON Analog#A0div10<80 DO Power1 2 ENDON`
+
+`Backlog Rule1 1; Rule2 1; Rule2 5`
+
 # Hama Wifi LED-Bulp E14 Socket
 
 Works  by Tasmota   Gpio5  pwm1  Gpio 13  pwm2. Thanks 
@@ -32,3 +46,7 @@ https://smile.amazon.de/gp/product/B085L2M9N8 (2,8M, Controller "SL1", 5V, USB P
 https://smile.amazon.de/gp/product/B07SYJC3C9
 
 {"NAME":"MOKO","GPIO":[17,0,0,0,143,144,0,0,0,0,0,0,0],"FLAG":0,"BASE":27}
+
+# Nous A1 Smart Plug
+
+Works without issues. [More details about the device over at Tasmota.](https://templates.blakadder.com/nous_A1.html)
