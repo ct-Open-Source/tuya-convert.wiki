@@ -364,6 +364,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Wipro Garnet 9W RGBCCT Bulb
 - Wipro Smart Plug 16A
 - Wofea Smart Garage Controller WG-088
+- Zebronics ZEB-SP116
 - Zemismart 4 inch 10W Wifi RGBW
 - Zemismart 6 inch 14W WiFi RGBCW
 - Zemismart Curtain Motor ZM79E-DT WiFi [here](https://www.zemismart.com/products/smart-curtain-customized-electric-curtain-motor-with-tracket-rf-remote-broadlink-control)
