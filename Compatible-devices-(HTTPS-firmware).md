@@ -27,8 +27,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|Gosund|UK|[UP111](https://templates.blakadder.com/gosund_UP111.html)|||Purchased from Amazon in November 2020, 2990W|
 |No|Gosund|EU|[SP112](https://blakadder.github.io/templates/gosund_SP112.html)|||Previously reported as working but a July 2020 Amazon order came with a new firmware that prevents flashing via tuya-convert|
 |Yes|Gosund|EU|[SP112](https://blakadder.github.io/templates/gosund_SP112.html)|||Date code 12/2020|
-|Yes|Generic|EU|[ebay Mini Smart Socket - RGBW, USB](https://blakadder.github.io/templates/mini-smart-socket.html)||![Mini Smart Socket](https://user-
-images.githubusercontent.com/13064701/69457976-996f6700-0d6e-11ea-82fa-60e97bd85634.png)|LED night-light with USB charging socket and 10A relay|
+|Yes|Generic|EU|[ebay Mini Smart Socket - RGBW, USB](https://blakadder.github.io/templates/mini-smart-socket.html)||![Mini Smart Socket](https://user-images.githubusercontent.com/13064701/69457976-996f6700-0d6e-11ea-82fa-60e97bd85634.png)|LED night-light with USB charging socket and 10A relay|
 |No|Generic|UK|[Smart Plug with Energy Monitoring - G type plug](https://www.amazon.ae/gp/product/B07Y3YVWK3)||![Bad Type G Smart Plug](https://user-images.githubusercontent.com/35885181/69918118-62164f80-142b-11ea-8880-936cc6494536.jpg)|Purchased in UAE, Tuya-Convert failed with logs saying it isn't ESP82xx-based.|
 |Yes*|LSC|EU|[Power Plug](https://blakadder.github.io/templates/lsc_smart_connect.html)|0,255,0,255,56,0,0,0,21,0,17,0,0|![LSC Smart Connect - Power Plug](https://user-images.githubusercontent.com/10838968/66515902-35efe980-eae0-11e9-9326-88b857db0b53.jpg)|The new versions do not have an ESP chip and are NOT supported!|
 |Yes|Luminea|EU|[NX-4491](https://www.luminea.info/WLAN-Steckdose-fuer-Amazon-Alexa-und-Google-Home-1-NX-4491-919.shtml)|Configure by Template; 2: LED1i, 13: Button1, 15: Relay1||Sold by Pearl as "SF-450.avs"|
