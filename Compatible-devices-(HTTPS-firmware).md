@@ -83,6 +83,9 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |No|Brizlabs|EU|E14 RGB+WW 5W 350lm|||firmware sold after Jun 2020 not vulnerable, earlier firmware did work|
 |No|LedLite|UK|GU10 RGB+WW 4W 300lm|||Issue logged: https://github.com/ct-Open-Source/tuya-convert/issues/817|
 |No|AISIRER|EU|E27 RGB 10W 1000lm||![AISIRER](https://i.ibb.co/6v00mBb/aisirer.jpg)|Bought in Dec 2020, has WB3L chip, cannot disassemble without destroying|
+|Success?|Vendor|Area|Device Name|GPIOs|Picture|Notes|
+|No|Anten|EU|LED Ceiling Floodlight RGB|-----|https://ibb.co/tQfGhbF|Bought April 2021, firm not vulnerable|
+
 
 ## LED Strips
 
