@@ -15,6 +15,12 @@ If so, you are in the right place. This is where we aim to fix the issue with `I
 # The Goal
 - Derive the PSK from the PSK identity or other known information, if that is even possible with the information we can obtain before a TLS connection is established.
 
+## How can you help?
+ 1. Grab a pcap (see below)
+ 1. Compare to other pcap signatures in this wiki
+ 1. Flag if different
+
+## Why this is hard?
 The challenge of this issue is mapping known information (ie `gwId`) to the PSK (`pskKey`), which as mentioned before is indeed unique to every device. This is not possible to extract from the firmware, because to obtain the firmware would require we already know the PSK (or open the device at which point OTA becomes moot).
 
 The previous implementation leaked information through the PSK ID (the MD5 of the `auzKey`), but this latest implementation uses already public information (the SHA256 of the `gwId`) as the PSK ID.
