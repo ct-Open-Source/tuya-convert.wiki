@@ -238,6 +238,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - BHT-002GBLW room thermostat (ordered Sept 16, 2020)
 - BHT-3000GBLW room thermostat (ordered Sept 28, 2020)
 - Blitzwolf BW-LT11
+- Blitzwolf BW-LT20
 - Blitzwolf BW-LT29
 - Blitzwolf BW-SHP8
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
