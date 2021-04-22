@@ -207,6 +207,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 # Data
 
 ## Known Affected Devices
+- AIMASON BSD34 Smart WLAN Plug (4 Pack, Amazon - March 2021)
 - AISIRER WiFi Smart Bulb 10W RGBCW (4 pack, Amazon - December 2020)
 - Aoycocr U2S (4 pack, Amazon - December 03, 2020)
 - Aoycocr U3S (4 pack, Amazon - October 13, 2020)
