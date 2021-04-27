@@ -22,8 +22,9 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|CE (Costco)|CA|[Wifi power bar LTS-6A-W5](https://blakadder.github.io/templates/ce_smart_home_LTS-6A-W5.html)|0: LED1i, 14: Relay1 (Left), 12: Relay2, 13: Relay3, 4: Relay4, 5: Relay5, 16: Button1i|||
 |No|Dwfeng|US|[Amazon Wifi smart plug 2 packs](https://www.amazon.com/Switch-Compatible-Google-Control-DWFeng/dp/B07J4QK88D)|[GPIOs](https://github.com/superm1/esphome-devices/blob/master/images/tasmota.png)||Previously reported as working, but units purchased in December 2019 were based on Realtek chips, not ESPs|
 |Yes|Gosund|EU|[SP1](https://blakadder.github.io/templates/gosund_SP1.html)||||
-|Yes|Gosund|EU|[SP111](https://blakadder.github.io/templates/gosund_SP111.html)|||Original version with 2300W max|
-|Yes|Gosund|EU|[SP111 v2](https://blakadder.github.io/templates/gosund_SP111_v2.html)|||"New" version of the SP111, 3450W max|
+|Yes|Gosund|EU|[SP111](https://templates.blakadder.com/gosund_SP111.html)|56,0,57,0,0,134,0,0,131,17,132,21,0|![Gosund SP111](https://templates.blakadder.com/assets/images/gosund_SP111.jpg)|Original version with 2300W max|
+|Yes|Gosund|EU|[SP111 v1.1](https://templates.blakadder.com/gosund_SP111_v1_1.html)|56,0,158,0,132,134,0,0,131,17,0,21,0|![Gosund SP111](https://templates.blakadder.com/assets/images/gosund_SP111.jpg)|"New" version of the SP111, 3450W max|
+|?|Gosund|EU|[SP111 v1.4](https://templates.blakadder.com/gosund_SP111_v1_4.html)|57,255,56,255,0,134,0,0,131,17,132,21,0|![Gosund SP111](https://templates.blakadder.com/assets/images/gosund_SP111.jpg)|One more "new" version of the SP111, 3450W max|
 |Yes|Gosund|UK|[UP111](https://templates.blakadder.com/gosund_UP111.html)|||Purchased from Amazon in November 2020, 2990W|
 |No|Gosund|EU|[SP112](https://blakadder.github.io/templates/gosund_SP112.html)|||Previously reported as working but a July 2020 Amazon order came with a new firmware that prevents flashing via tuya-convert|
 |Yes|Gosund|EU|[SP112](https://blakadder.github.io/templates/gosund_SP112.html)|||Date code 12/2020|
