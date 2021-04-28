@@ -245,6 +245,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
 - BNETA IoT Smart WiFi LED Bulb+ (IO-WIFI60-E27P)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
+- BN-Link Smart Wall Socket KS-604S (w/ USB, Amazon purchase April 2021)
 - BSD33 smart socket (ordered at Aliexpress on Dec 21, 2020)
 - BSD34 smart socket
 - Connect SmartHome CCT Downlight
@@ -325,6 +326,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Mirabella Genio Smart IR Controller (Kmart, 18 Dec 2020)
 - MoesHouse Smart Downlight
 - Moes WS-US1-W 1 Gang
+- Moes Wi-Fi Smart Wall Socket KS-604S (w/ USB, Amazon purchase April 2021)
 - NEO Coolcam NAS-WR01W
 - Nedis Wi-Fi Smart Plug WIFIP110FWT
 - Nedis Wi-Fi Smart Plug WIFIP130FWT
