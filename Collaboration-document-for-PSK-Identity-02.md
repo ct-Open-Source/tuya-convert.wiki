@@ -264,6 +264,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - EKAZA EKNX-T005 (same product as NX-SM400) (Mercado Livre / Nova Digital - Jan 2021 2 pack)
 - Etersky WF-CS01 Curtain Switch
 - Etersky Wifi Smart Bulb (LDS-WF-A60-9W-E27-RGB) (Amazon Dec 2020, 2 pack)
+- Esicoo Wifi Smart Plug (US package listes device model is 'YX-WS01', Amazon US May 2021, 4 pack) Suspect RelTek IC Not ESP8266 IC based
 - FCMILA Smart Bulb RGBW
 - Feit Smart Wifi Bulb
 - Feit OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
