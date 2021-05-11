@@ -355,6 +355,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Sunco G25 RGBW Smart Bulb
 - Sunco PAR38 WIFI LED SMART (PAR38_S-13W-27K_5K-2PK)
 - SRL Glass Wallplate Touch Switches (all gang combos) https://srltech.com.au/portfolio_page/one-gang-series/
+- Swisstone SH 320 (ordered from condrad.cz)
 - TCP Smart 13A Plug (WISSINWUK)
 - Teckin SB50 (firmware V1.61 new PSK, was previously TC compatible until firmware update through Tuya app).
 - Teckin SB53 (some of them, even BNIB never updated)
