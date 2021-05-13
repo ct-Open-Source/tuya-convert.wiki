@@ -439,7 +439,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 [35](https://drive.google.com/file/d/1Im1MXfnPsr1JYGHsrD_wbz3NYd8o1ve_/view?usp=sharing) |  | 🔴317e50f | |  | 8caab5e5a280 | 87860851 | fCAAa6f5iNYRj7NzCZGPWpnzMq4cOizF | WSWCRf3nG93ttY4j90V3HGXjB1sDeCXYBoVVa
 [36](https://drive.google.com/file/d/1ilAbKvsUMM1mAl-XiT2gJPrUJWhU03xM/view?usp=sharing) |  | 🔴317e50f | | | c82b966b3de4 | 05653062 | IG95zG4NOs4hKNtLHxAGz1Mu9h9UiEj1 | PeB57pbhtNUVANIstnaGUFBGWyWjwLqWf1uBk
 [37](https://github.com/ct-Open-Source/tuya-convert/files/6470124/wp5_02.bin.gz) |  | 🔴317e50f | | | 70039f8968a6 | 22057624 | x9cW1Vg3FEr6s7RKoys8FmTj5SgGHGqO | k8WTEIHdy0VBeqovXFdSo2WxwuvlwTLbMZJt1
-
+[38](https://github.com/ct-Open-Source/tuya-convert/files/6470144/wp5_03.bin.gz) |  | 🔴317e50f | | | 24a16016e177 | 00080070 | whhqiFzXBinHg33dheVvwyWhRJBBcFV4 | gIjRhFwGBgSibk8czel34IsYoWmImUi2lnjwQ
 
 - There can be two firmware builds in a single 1MB image if the device has been updated; listed as SDK_ver_A and SDK_ver_B
 - 🟢 build doesn't know about pskKey (Tuya-Convert probably works)
