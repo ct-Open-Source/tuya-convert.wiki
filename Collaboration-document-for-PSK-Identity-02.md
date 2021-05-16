@@ -220,6 +220,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Arlec GLD060HA lamp
 - Arlec GLD064HA E14 Bulb (November 2020)
 - Arlec GLD120HA (Bunnings September 2020)
+- Arlec GLD112HA (Bunnings May 2021)
 - Arlec GLD081HA (Bunnings October 2020)
 - Arlec PC190HA
 - Arlec PC389HA
