@@ -443,6 +443,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 [36](https://drive.google.com/file/d/1ilAbKvsUMM1mAl-XiT2gJPrUJWhU03xM/view?usp=sharing) |  | 🔴317e50f | | | c82b966b3de4 | 05653062 | IG95zG4NOs4hKNtLHxAGz1Mu9h9UiEj1 | PeB57pbhtNUVANIstnaGUFBGWyWjwLqWf1uBk
 [37](https://github.com/ct-Open-Source/tuya-convert/files/6470124/wp5_02.bin.gz) |  | 🔴317e50f | | | 70039f8968a6 | 22057624 | x9cW1Vg3FEr6s7RKoys8FmTj5SgGHGqO | k8WTEIHdy0VBeqovXFdSo2WxwuvlwTLbMZJt1
 [38](https://github.com/ct-Open-Source/tuya-convert/files/6470144/wp5_03.bin.gz) |  | 🔴317e50f | | | 24a16016e177 | 00080070 | whhqiFzXBinHg33dheVvwyWhRJBBcFV4 | gIjRhFwGBgSibk8czel34IsYoWmImUi2lnjwQ
+[39](https://drive.google.com/file/d/1nlIC8da5J0kvIZijlKlHp2ajeqAtyuEY/view?usp=sharing) | [✅] | 🔴29f7e05| | | e09806009aed | 35558538 | CRiNIby4WavZFUX7enncDcFK0M43WQRM | fJNQuzsUEBT8TIY88fpATIdaSka3dfZ0hp1Bu
 
 
 - There can be two firmware builds in a single 1MB image if the device has been updated; listed as SDK_ver_A and SDK_ver_B
