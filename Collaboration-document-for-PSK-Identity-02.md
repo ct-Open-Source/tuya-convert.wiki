@@ -321,6 +321,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Merkury MI-OW101 (DR-1703) Outdoor smart plug
 - Minoston MP22W Outdoor Plug
 - Milfra Smart Module TB41
+- Mirabella Genio 5W 450lm Candle RGBCCT Bulb (E14) (Kmart, May 2021)
 - Mirabella Genio 9W 800lm RGBW Bulb (B22) - (I002608, Coles 10 Dec 2020; Note: "Sale" (AU$10.00) units bought from Coles 20 Sep 2020 and KMart approx Oct 2020 both PSK 01)
 - Mirabella Genio 9W LED Wi-Fi Dimmable Downlight - I002741
 - Mirabella Genio Christmas Wi-Fi 200 LED Colour Wheel Icicle Lights (Big W, 14 Nov 2020)
