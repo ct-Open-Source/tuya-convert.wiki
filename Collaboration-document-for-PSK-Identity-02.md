@@ -502,4 +502,4 @@ Novostella RBGWC 13W E27
 maybe this helps someone: https://github.com/xety1337/tuya-reverse
 
 ## Using mitmproxy with a rooted Android device and TCP Smart
-It is possible to use mitmproxy to inspect the TLS traffic when pairing one of these devices using the Android TCP Smart application.  The application will note that it is being run on a rooted device, but will permit you to continue.  The mitmproxy certificate must be installed as a system certificate, as pretty much everything on Android will not trust a user certificate and will ignore the cert.
+It is possible to use mitmproxy to inspect the TLS traffic when pairing one of these devices using the Android TCP Smart application.  The application will note that it is being run on a rooted device, but will permit you to continue.  The mitmproxy certificate must be installed as a system certificate, as pretty much everything on Android will not trust a user certificate and will ignore the cert.  To clarify: The pairing doesn't complete.  Perhaps the app tells the server that it is running on a rooted phone?
