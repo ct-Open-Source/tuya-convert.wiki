@@ -285,6 +285,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Gosund SW 1 (1-way switch; new PSK: Amazon, Dec. 2020, 4 pack)
 - Gosund SW6 3-way Smart Switch (ESP8285-based as of Amazon Dec 2020 purchase)
 - Gosund WB4 bulb
+- Gosund WP2 socket (new PSK: Amazon 2021-06-10 (2-pack, ASIN B07F58N32V); ESP8266EX; mfg. date on device: 02/2021; prod_idx 34751287)
 - Gosund WP3 socket (old PSK: Amazon 2020-08-26; new PSK: Amazon 2020-10-20)
 - Gosund WP5 socket (Amazon, October 8, 2020)
 - Gosund WP6 socket (Amazon, December 31, 2020)
