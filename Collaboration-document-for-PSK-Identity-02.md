@@ -390,6 +390,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Zemismart 4 inch 10W Wifi RGBW
 - Zemismart 6 inch 14W WiFi RGBCW
 - Zemismart Curtain Motor ZM79E-DT WiFi [here](https://www.zemismart.com/products/smart-curtain-customized-electric-curtain-motor-with-tracket-rf-remote-broadlink-control)
+- Zemismart WiFi Roller Shutter [YH002](https://www.zemismart.com/products/zemismart-tuya-wifi-roller-shade-driver-diy-roller-yh002)
 - Zeoota ZLD-44EU-W - WiFi Smart Power Strip
 
 ## Firmware
