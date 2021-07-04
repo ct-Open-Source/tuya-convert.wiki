@@ -508,8 +508,10 @@ maybe this helps someone: https://github.com/xety1337/tuya-reverse
 * The application will note that it is being run on a rooted device, but will permit you to continue
 * The mitmproxy certificate must be installed as a system certificate, as pretty much everything on Android will not trust a user certificate and will ignore the cert
 * Note that the the smart device will need access to a DHCP server, so this may influence your proxy setup
-* To clarify: The pairing doesn't complete.  This appears to be due to the smart device not trusting the mitmproxy certificate
-* Unless there are alternative methods for configuring pinning, network_security_config.xml suggests that the application is not using certificate pinning
+* The pairing won't complete if the smart device is proxied, as the device won't trust the mitmproxy certificate
+* Unless there are alternative methods for configuring pinning, network_security_config.xml suggests that the Android app is not using certificate pinning
+* Proxying just the Android device (and not the smart device) allows the pairing process to complete
+* When decrypted, the TLS communication between the app and the servers is json encoded and appears to be encrypted and signed (I can understand the latter as an additional authentication step, but not the former)
 * Next steps:
-  * Proxy just the Android device and not the smart device
+  * Find out how the communication between the app and the servers is further encrypted
   * Attempt to build firmware for the smart device that has the mitmproxy embedded?
