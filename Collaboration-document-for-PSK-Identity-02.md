@@ -511,5 +511,5 @@ maybe this helps someone: https://github.com/xety1337/tuya-reverse
 * To clarify: The pairing doesn't complete.  This appears to be due to the smart device not trusting the mitmproxy certificate
 * Unless there are alternative methods for configuring pinning, network_security_config.xml suggests that the application is not using certificate pinning
 * Next steps:
-** Proxy just the Android device and not the smart device
-** Attempt to build firmware for the smart device that has the mitmproxy embedded?
+ * Proxy just the Android device and not the smart device
+ * Attempt to build firmware for the smart device that has the mitmproxy embedded?
