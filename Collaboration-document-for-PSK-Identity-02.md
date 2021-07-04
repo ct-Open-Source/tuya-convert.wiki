@@ -507,5 +507,9 @@ maybe this helps someone: https://github.com/xety1337/tuya-reverse
 * It is possible to use mitmproxy to inspect the TLS traffic when pairing one of these devices using the Android TCP Smart application
 * The application will note that it is being run on a rooted device, but will permit you to continue
 * The mitmproxy certificate must be installed as a system certificate, as pretty much everything on Android will not trust a user certificate and will ignore the cert
-* To clarify: The pairing doesn't complete.  Perhaps the app tells the server that it is running on a rooted phone?
+* Note that the the smart device will need access to a DHCP server, so this may influence your proxy setup
+* To clarify: The pairing doesn't complete.  This appears to be due to the smart device not trusting the mitmproxy certificate
 * Unless there are alternative methods for configuring pinning, network_security_config.xml suggests that the application is not using certificate pinning
+* Next steps:
+** Proxy just the Android device and not the smart device
+** Attempt to build firmware for the smart device that has the mitmproxy embedded?
