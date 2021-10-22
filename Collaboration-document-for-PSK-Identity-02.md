@@ -387,6 +387,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Wipro Garnet 9W RGBCCT Bulb
 - Wipro Smart Plug 16A
 - Wofea Smart Garage Controller WG-088
+- Woox r5024 (pack of 4 bought on ibood in june 2020)
 - Zebronics ZEB-SP116
 - Zemismart 4 inch 10W Wifi RGBW
 - Zemismart 6 inch 14W WiFi RGBCW
