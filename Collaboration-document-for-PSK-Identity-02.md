@@ -300,7 +300,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb (Amazon, June 2020)
 - Klas Remo SWA11
 - Kogan KASMCDSKTLA 1.7L Smart Kettle
-- Kogan SmarterHome Smart Plug with Energy Meter [KASPEMHA, KASPEMHUSBA] (Kogan, June 2020, but by Oct 2021, now an tasmota incompatible WB2S)
+- Kogan SmarterHome Smart Plug with Energy Meter [KASPEMHA, KASPEMHUSBA] (Kogan, June 2020, but by Oct 2021, KASPEMHA now WB2S, incompatible with tasmota)
 - Kogan KAB22RGBC1A Smart Bulb (B22) 10W 806LM
 - LangPlus+ 40W 3500LM Smart Outdoor Floodlight (Amazon, 16 APR 2021)
 - Legelight Smart Light Bulb (2pack - 7W 650LM - E26)
