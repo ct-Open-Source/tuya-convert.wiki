@@ -269,6 +269,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - FCMILA Smart Bulb RGBW
 - Feit Smart Wifi Bulb
 - Feit OM100/RGBW/CA/AG (fccid: SYW-A21RGBWAGT2R - non R versions seem to be unaffected)
+- Feit OM100/RGBW/CA/AG(C) (Amazon purchase in Oct 2021, `TYWE3L` module, OS SDK: `2.1.1(317e50f)`, Tuya SDK: `Apr 13 2020 10:28:31`, firmware info name: `oem_esp_light_v1_tuya version:1.1.1`, FCC ID `SYW-A12RGBWAGT2R`)
 - Feit Smart Dimmer
 - Feit Smart Plug (SYW-PLUGWIFIG2)
 - Fitop Smart Bulb E27
