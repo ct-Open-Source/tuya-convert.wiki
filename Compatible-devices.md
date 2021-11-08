@@ -51,6 +51,6 @@ https://smile.amazon.de/gp/product/B07SYJC3C9
 
 Works without issues. [More details about the device over at Tasmota.](https://templates.blakadder.com/nous_A1.html)
 
-# eMylo WIFI Smart Swtich
+# eMylo WIFI Smart Switch
 
-Works ootb. PCB type: E331298, bought in 2019
+Works ootb. PCB type: E331298, bought in 2019, not used since.
