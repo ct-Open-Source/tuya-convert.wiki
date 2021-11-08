@@ -50,3 +50,7 @@ https://smile.amazon.de/gp/product/B07SYJC3C9
 # Nous A1 Smart Plug
 
 Works without issues. [More details about the device over at Tasmota.](https://templates.blakadder.com/nous_A1.html)
+
+# eMylo WIFI Smart Swtich
+
+Works ootb. PCB type: E331298, bought in 2019
