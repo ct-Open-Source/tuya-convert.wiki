@@ -26,7 +26,7 @@ The challenge of this issue is mapping known information (ie `gwId`) to the PSK 
 The previous implementation leaked information through the PSK ID (the MD5 of the `auzKey`), but this latest implementation uses already public information (the SHA256 of the `gwId`) as the PSK ID.
 
 It may be that the `pskKey` is totally random and only stored on Tuya servers and the smart device. If this turns out to be the case, there is no solution to our challenge and this strategy of flashing firmware OTA is no longer viable.
-
+§
 > The `prod_idx` is used to compute the PSK identity. This is handed to the server by the client during the handshake, so it is not secret information.
 
 > `prod_idx` is not secret information, it is the first part of the `gwId`. The `gwId` is what is being hashed here, which is `prod_idx` + `mac`.
@@ -340,6 +340,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Nedis Wi-Fi Smart Outdoor Plug WIFIPO120FWT (November 25 2020)
 - Nedis Wi-Fi Smart Bulb WIFILT10GDA60 (December 2020)
 - Nedis Wi-Fi Smart Bulb WIFILW13WT (May 2021)
+- Nedis Wi-Fi Smart Extension Socket WIFIP311FWT (Dec 2021)
 - Novostella 20w Smart LED Floodlight
 - Novostella 13W Smart LED Light Bulbs RGBCW (Model: `UT55509`, Amazon purchase in Oct 2021, `TYWE3L` module, OS SDK: `2.1.1(317e50f)`, Tuya SDK: `Apr 9 2020 04:37:24`, firmware info name: `oem_esp_light version:1.6.1`)
 - NX-SM112
