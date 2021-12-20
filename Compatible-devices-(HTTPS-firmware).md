@@ -46,6 +46,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |No|ZooZee|EU|[SE131](https://blakadder.github.io/templates/zoozee_SE131.html)||Not using ESP82XX|
 |No|Generic|CN|AWP08L-like|-|![AWP08L-like not ESP](https://images-na.ssl-images-amazon.com/images/I/5188D2hboyL._SX679_.jpg)|Similar as AWP08L from AliExpress (shop smartgorilla dropshipping Store). Failed as not using ESP chip. May be newer version.|
 |Yes|Espressi|UK|TP24||![TP24](http://www.sowye.com/wp-content/uploads/2018/11/TP24.png)||
+|No|rdxone|EU|LSPA9||[LSPA9](https://ae01.alicdn.com/kf/Ha58f94da37144de3b8c2533f4bdf3611f.jpg)|Not an ESP chip|
 
 ## Lights
 
