@@ -342,6 +342,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Nedis Wi-Fi Smart Bulb WIFILT10GDA60 (December 2020)
 - Nedis Wi-Fi Smart Bulb WIFILW13WT (May 2021)
 - Nedis Wi-Fi Smart Extension Socket WIFIP311FWT (Dec 2021)
+- Nedis Wi-Fi Smoke Detector WIFIDS10WT (Dec 2021)
 - Novostella 20w Smart LED Floodlight
 - Novostella 13W Smart LED Light Bulbs RGBCW (Model: `UT55509`, Amazon purchase in Oct 2021, `TYWE3L` module, OS SDK: `2.1.1(317e50f)`, Tuya SDK: `Apr 9 2020 04:37:24`, firmware info name: `oem_esp_light version:1.6.1`)
 - NX-SM112
