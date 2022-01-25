@@ -359,6 +359,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - QS-WIFI-S03 Module Switch
 - SANA SW02-02 Smart Switch
 - SHENZHEN LONG SI PU TECHNOLOGY LIMITED FCCID: 2AV9Z-LSPA6, tuya product: jorlvalcdf5lz6qa, [FCCID](https://fccid.io/2AV9Z-LSPA6)
+- Sinotimer TM608 Smart Timer & Meter (from 09-2021)
 - SmartPoint Smart WIFI Universal Remote Control SPCNTRL-WM (Walmart)
 - SMRTLite (Costco) LED Panel Light DS18901
 - Spectrum SMART GLS LED lamp, 5W COG E-27 Wi-Fi CCT DIMM Milky
