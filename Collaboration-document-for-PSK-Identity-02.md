@@ -363,6 +363,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - SmartPoint Smart WIFI Universal Remote Control SPCNTRL-WM (Walmart)
 - SMRTLite (Costco) LED Panel Light DS18901
 - Spectrum SMART GLS LED lamp, 5W COG E-27 Wi-Fi CCT DIMM Milky
+- Spectrum SMART 2 LED lamp, 5W E-14 Wi-Fi CCT DIMM (WOJ14414, 1322050)
 - Stirling Black Premium Fan Tower with Wi-Fi (TF4601TR-S) (Aldi)
 - Stitch Wireless Smart Power Strip (Monoprice.com, Oct 26 2020, P/N 34082)
 - Sunco G25 RGBW Smart Bulb
@@ -456,6 +457,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 [37](https://github.com/ct-Open-Source/tuya-convert/files/6470124/wp5_02.bin.gz) |  | 🔴317e50f | | | 70039f8968a6 | 22057624 | x9cW1Vg3FEr6s7RKoys8FmTj5SgGHGqO | k8WTEIHdy0VBeqovXFdSo2WxwuvlwTLbMZJt1
 [38](https://github.com/ct-Open-Source/tuya-convert/files/6470144/wp5_03.bin.gz) |  | 🔴317e50f | | | 24a16016e177 | 00080070 | whhqiFzXBinHg33dheVvwyWhRJBBcFV4 | gIjRhFwGBgSibk8czel34IsYoWmImUi2lnjwQ
 [39](https://drive.google.com/file/d/1nlIC8da5J0kvIZijlKlHp2ajeqAtyuEY/view?usp=sharing) | [✅] | 🔴29f7e05| | | e09806009aed | 35558538 | CRiNIby4WavZFUX7enncDcFK0M43WQRM | fJNQuzsUEBT8TIY88fpATIdaSka3dfZ0hp1Bu
+[40](https://we.tl/t-TKAB7wSbwM) | [✅] | 🔴29f7e05| | | d8f15bad691d | 40014435 | KLeaREf1DijkQ5uFmPidcE0gv0A4VfQG | YR0fEdw2QVwyhCCqwJDBd4WiU1G8BhQPzd9bC
 
 
 - There can be two firmware builds in a single 1MB image if the device has been updated; listed as SDK_ver_A and SDK_ver_B
