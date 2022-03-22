@@ -1,6 +1,6 @@
-# WOOX WiFi Smart Plug.
+# eMylo WIFI Smart Switch
 
-Works as "SK03 Outdoor Modul", the relay is switching, the sensors for energy consumption are not working. 
+Works ootb. PCB type: E331298, bought in 2019, not used since.
 
 # Gosund SP111 V1.1
 
@@ -41,6 +41,11 @@ https://smile.amazon.de/gp/product/B085L2M9N8 (2,8M, Controller "SL1", 5V, USB P
 
 {"NAME":"LED Strip","GPIO":[0,0,0,0,17,38,0,0,37,39,0,0,0],"FLAG":15,"BASE":18}
 
+
+# InTempo Smart-Home-Steckdose
+
+https://www.nkd.com/de_de/steckdose-nkd-15032022.html
+
 # MoKo Smart LED Bulb, E14, 9W [RGBW]
 
 https://smile.amazon.de/gp/product/B07SYJC3C9
@@ -51,10 +56,6 @@ https://smile.amazon.de/gp/product/B07SYJC3C9
 
 Works without issues. [More details about the device over at Tasmota.](https://templates.blakadder.com/nous_A1.html)
 
-# eMylo WIFI Smart Switch
+# WOOX WiFi Smart Plug.
 
-Works ootb. PCB type: E331298, bought in 2019, not used since.
-
-# InTempo Smart-Home-Steckdose
-
-https://www.nkd.com/de_de/steckdose-nkd-15032022.html
+Works as "SK03 Outdoor Modul", the relay is switching, the sensors for energy consumption are not working. 
