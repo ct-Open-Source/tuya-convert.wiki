@@ -24,9 +24,6 @@ Console rules:
 
 `Backlog Rule1 1; Rule2 1; Rule2 5`
 
-# Hama Wifi LED-Bulp E14 Socket
-
-Works  by Tasmota   Gpio5  pwm1  Gpio 13  pwm2. Thanks 
 
 # Gosund Smart Plug SP112
 
@@ -41,6 +38,9 @@ https://smile.amazon.de/gp/product/B085L2M9N8 (2,8M, Controller "SL1", 5V, USB P
 
 {"NAME":"LED Strip","GPIO":[0,0,0,0,17,38,0,0,37,39,0,0,0],"FLAG":15,"BASE":18}
 
+# Hama Wifi LED-Bulp E14 Socket
+
+Works  by Tasmota   Gpio5  pwm1  Gpio 13  pwm2. Thanks 
 
 # InTempo Smart-Home-Steckdose
 
