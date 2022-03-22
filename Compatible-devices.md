@@ -54,3 +54,7 @@ Works without issues. [More details about the device over at Tasmota.](https://t
 # eMylo WIFI Smart Switch
 
 Works ootb. PCB type: E331298, bought in 2019, not used since.
+
+# InTempo Smart-Home-Steckdose
+
+https://www.nkd.com/de_de/steckdose-nkd-15032022.html
