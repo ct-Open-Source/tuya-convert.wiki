@@ -35,6 +35,7 @@ Since [Tasmota](https://github.com/arendst/Tasmota) version 6.4.1.16, the firmwa
 |Yes|Medion|AU|[Smart Plug S85225](https://blakadder.github.io/templates/medion_life_S85225.html)|3:Button1, 4:BL0937CF, 5:HLWBLCF1, 12:HLWBL SELi, 13: Led1i, 14: Relay1||
 |Yes|Neo|EU|[Coolcam 16A](https://blakadder.github.io/templates/neocoolcam_16a_v2.html)|||
 |No|Nooie|US|PA10|||UNSUPPORTED: Non-ESP chip (RTL8710BN)|
+|No|Nous A1|EU|[Nous A1](https://templates.blakadder.com/nous_A1.html)||![](https://templates.blakadder.com/assets/images/nous_A1.jpg)|New version with non-ESP chip on the market. Ordered in May 2022 from [Amazon](https://www.amazon.de/-/en/gp/product/B0054PSES6/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1).|
 |No*|Teckin|EU|[SP21](https://templates.blakadder.com/teckin_SP21.html)|||*New version with non-ESP chip on the market|
 |Yes*|Teckin|EU|[SP22](https://blakadder.github.io/templates/teckin_SP22.html)|||*New version with non-ESP chip on the market|
 |Yes|Teckin|UK|[SP23-2-D](https://blakadder.github.io/templates/teckin_SP23.html)||||
