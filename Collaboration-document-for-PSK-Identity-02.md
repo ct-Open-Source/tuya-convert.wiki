@@ -249,6 +249,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - BN-Link Smart Wall Socket KS-604S (w/ USB, Amazon purchase April 2021)
 - BSD33 smart socket (ordered at Aliexpress on Dec 21, 2020)
 - BSD34 smart socket
+- [Calex Multi Color Floor Lamp](https://www.calex.eu/en/products/product/CALEX-SMARTVLOERLAMP/) 
 - Connect SmartHome CCT Downlight
 - Deltaco SH-LE27RGB (More recent units (at least since 2020 summer?) have new PSK. ESP8285 on Tuya TYWE2L)
 - Deltaco SH-LFE27G125 G125 golden globe with CCT
@@ -318,6 +319,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Loratap SC511WSC Curtain switch module with remote
 - [LSC Filament E27 Dimmable Bulb](https://www.action.com/nl-nl/p/lsc-smart-connect-slimme-filament-ledlamp2/)
 - [LSC Filament C35/E14 Dimmable Bulb](https://www.action.com/nl-nl/p/lsc-smart-connect-slimme-filament-ledlamp3/)
+- [LSC Garden Spots](https://shop.action.com/nl-nl/p/8712879154488/lsc-smart-connect-tuinspots/)
 - Lumary Downlights 18W (Amazon ES, 15 Apr 2022) comes with WB2S, incompatible with tasmota)
 - Luminea NX-4491-675 (from Pearl)
 - Luminea ZX-2820-675 Smartmeter Plug (from Pearl)
