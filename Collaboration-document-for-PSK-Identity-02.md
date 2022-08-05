@@ -257,6 +257,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Deltaco SH-OP01
 - Deltaco SH-P01
 - Deltaco SH-P01E
+- Deltaco SH-LGU10W
 - [DENVER SHP-100](https://denver-electronics.com/products/smart-home-security/smart-plugs/denver-shp-100/c-1024/c-1292/p-3820) Smart home power plug
 - [DENVER PLO-109](https://denver.eu/products/smart-home-security/smart-plugs/denver-plo-109/c-1024/c-1292/p-4135) Smart home power plug
 - DETA Quad Smart Switch (6904HA)
