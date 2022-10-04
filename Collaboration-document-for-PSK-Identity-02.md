@@ -402,6 +402,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Veargree Smart Timer ATMS1601
 - WiFi Smart Power Strip 4 AC - SA-P402A (Zeoota)
 - Wipro Garnet 9W RGBCCT Bulb
+- Wipro Smart Extension DSE2150
 - Wipro Smart Plug 16A
 - Wofea Smart Garage Controller WG-088
 - Woox r5024 (pack of 4 bought on ibood in june 2020)
