@@ -326,6 +326,8 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Lumary Downlights 18W (Amazon ES, 15 Apr 2022) comes with WB2S, incompatible with tasmota)
 - Luminea NX-4491-675 (from Pearl)
 - Luminea ZX-2820-675 Smartmeter Plug (from Pearl)
+- LUMIMAN ‎LM530-4p-us
+- ‎LUMIMAN LM650-2P-CA
 - LVWIT A70-3 WIFI DIM+CCT+RGB 12W E27 X-Y X0014O0801 LED Bulb 4pack (Amazon, December 2020)
 - Maxcio YX-L01C-E14
 - Maxcio YX-L01C-E27
