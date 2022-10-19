@@ -245,6 +245,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Blitzwolf BW-SHP8
 - Blitzwolf BW-SHP11 (ordered via banggood 5th nov, 2020)
 - BNETA IoT Smart WiFi LED Bulb+ (IO-WIFI60-E27P)
+- BNETA IoT Smart WiFi Plug WITH POWER METER IO-WiFi-PlugSA (ordered via Takealot oct, 2022)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BN-Link Smart Wall Socket KS-604S (w/ USB, Amazon purchase April 2021)
 - BSD33 smart socket (ordered at Aliexpress on Dec 21, 2020)
