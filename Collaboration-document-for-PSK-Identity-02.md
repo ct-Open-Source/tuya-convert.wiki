@@ -227,6 +227,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Arlec PC399HA
 - AHRise AHR-083 Power Strip
 - AHRise AHR-085 Power Strip (Amazon, Oct 24 2020)
+- Aubees smart plug 10-240V european plug. wireless version 2.4 GHz
 - Avatar Mini Smart Socket AWP14H (4 pack, Amazon - October 16, 2020) - note: board is marked HYS-U1S-SOCKET-V1.3 2018-09-21.
 - AWOW EU3S smart socket
 - Avatto NAS-WR01W 10 Amps / 2300 Watt smart socket
