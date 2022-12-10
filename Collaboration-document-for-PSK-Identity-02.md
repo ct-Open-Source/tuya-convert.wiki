@@ -254,6 +254,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - [Calex Multi Color Floor Lamp](https://www.calex.eu/en/products/product/CALEX-SMARTVLOERLAMP/) 
 - [Calex Smart RGB Reflector](https://www.calex.eu/en/product/LEDREFGU10-5W-2200-4000SMD-RGBSMART/)
 - Connect SmartHome CCT Downlight
+- Deltaco SH-LE27W (Post-ESP8266: ESP8285 TYWE2L)
 - Deltaco SH-LE27RGB (More recent units (at least since 2020 summer?) have new PSK. ESP8285 on Tuya TYWE2L)
 - Deltaco SH-LFE27G125 G125 golden globe with CCT
 - Deltaco SH-OP01
