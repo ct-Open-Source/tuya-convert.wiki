@@ -249,7 +249,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - BNETA IoT Smart WiFi Plug WITH POWER METER IO-WiFi-PlugSA (ordered via Takealot oct, 2022)
 - BN-Link BNC-60 (ordered Amazon Sept 6, 2020)
 - BN-Link Smart Wall Socket KS-604S (w/ USB, Amazon purchase April 2021)
-- Brennenstuhl Ecolor 3AC (ordered on Amazon NL on Nov 21, 2022)
+- Brennenstuhl Ecolor 3AC (ordered at Amazon NL on Nov 21, 2022)
 - BSD33 smart socket (ordered at Aliexpress on Dec 21, 2020)
 - BSD34 smart socket
 - [Calex Multi Color Floor Lamp](https://www.calex.eu/en/products/product/CALEX-SMARTVLOERLAMP/) 
