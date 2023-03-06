@@ -309,6 +309,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Hiking DDS238-2 Wifi - Smart Meter with relay
 - Hombli Smart Socket power plug - HBPP-0204
 - iiglo Wi-Fi Smart Power Strip – IISMART0003 (Komplett, November 2020, SKU:1174244) (Shows up with ESP_xxxxxx in the DHCP lease, returns PSK 02)
+- Jasco Enbrighten Smart Plug, model WFD4105E
 - Jinvoo SM-AW713 Valve
 - Jinvoo SM-PW713
 - KHSUIN A19 E26 RGBCW 7w 800lm bulb (Amazon, June 2020)
