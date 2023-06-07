@@ -340,6 +340,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Merkury MI-BW320-999W Light bulb
 - Merkury MI-BW944-999W 11W 1050LM Light Bulb
 - Merkury MI-EW003-999W LED Light strip
+- Merkury MI-EW010-999W LED Light strip
 - Merkury MI-OW101 (DR-1703) Outdoor smart plug
 - Minoston MP22W Outdoor Plug
 - Milfra Smart Module TB41
