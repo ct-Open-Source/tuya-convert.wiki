@@ -33,8 +33,9 @@ https://smile.amazon.de/gp/product/B07PMW88L7
 
 # Gosund Smart LED Strip, 2.8M / 5M [RGB]
 
-https://smile.amazon.de/gp/product/B08CMMWSPR (5M, Controller "SL2", 12V, External Power Supply [included])
-https://smile.amazon.de/gp/product/B085L2M9N8 (2,8M, Controller "SL1", 5V, USB Power Supply)
+https://www.officehuman.com/products/gosund-nitebird-sl2-led-smart-light-strips-5m-voice-control-google-alexa-rgb-timer-app-control-music-sync (5M, Controller "SL2", 12V, External Power Supply [included])
+
+https://us.gosund.com/blog/gosund-smart-light-strip-sl1 (2,8M, Controller "SL1", 5V, USB Power Supply)
 
 {"NAME":"LED Strip","GPIO":[0,0,0,0,17,38,0,0,37,39,0,0,0],"FLAG":15,"BASE":18}
 
