@@ -59,4 +59,12 @@ Works without issues. [More details about the device over at Tasmota.](https://t
 
 # WOOX WiFi Smart Plug.
 
-Works as "SK03 Outdoor Modul", the relay is switching, the sensors for energy consumption are not working. 
+Works as "SK03 Outdoor Modul", the relay is switching, the sensors for energy consumption are not working.
+
+# Avidsen Home Plug (127006)
+
+Works, but:
+* had to switch to development branch to get the psk server up and running
+* flashing was performed via RPi3 ... I had to install the necessary python modules by hand adding the `--break-system-packages` option
+
+After that, applied config you can find [here](https://templates.blakadder.com/avidsen_127006.html) and the plug started to work. Updating to latest tasmota firmware also didn't cause any problems.
