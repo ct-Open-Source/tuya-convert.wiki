@@ -320,6 +320,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - LangPlus+ 40W 3500LM Smart Outdoor Floodlight (Amazon, 16 APR 2021)
 - Legelight Smart Light Bulb (2pack - 7W 650LM - E26)
 - Lenovo SE-241EB Smart Bulb (Mfg Date: 20/9/9)
+- [Lexi Lighting APT01](https://www.lexilighting.com.au/products/wifi-tuya-app-control-adaptor)
 - LOHAS E14 bulb
 - LOHAS Candelabra LED Bulb E12 Base
 - LOHAS RGBCW GU10 Bulb
