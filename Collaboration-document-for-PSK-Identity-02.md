@@ -71,6 +71,7 @@ It may be that the `pskKey` is totally random and only stored on Tuya servers an
         - where gwId = prod_idx + mac_addr
           - where prod_idx is an 8 digit ASCII numeric identifier for that device model
           - where mac_addr is the lowercase hex representation of the device MAC address
+        - where 'BAohbmd6aG91IFR1' is base64 of a chunk of "Hangzhou Tuya Information Technology Co." (base64(0x04,0x0a,"!ngzhou Tu"))
       - Example: 0242416f68626d6436614739314946523126e9b5b5bdabbb170482e008c373d879b5d1540ec094d09bb7d53fa3fc9645df
         - '\x02' + 'BAohbmd6aG91IFR1' is hex 0242416f68626d64366147393149465231
           - many smarthack-psk.log files have repeating f3 in this section; firmware bug?
