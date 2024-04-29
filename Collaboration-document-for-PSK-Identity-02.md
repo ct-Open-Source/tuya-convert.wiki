@@ -214,6 +214,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Aoycocr U3S (4 pack, Amazon - October 13, 2020)
 - Aoycocr X5P Ordered from (4 pack Amazon US November 23, 2020, FCC ID 2AKBP-X5)
 - Aoycocr X10S Ordered from Amazon April 21, 2020 (FCC ID 2AKBP-X10S)
+- Amico Smart LED Recessed Lighting ‎DC08-DR6-12W120-CCT+W5 (August 2023)
 - Amzdest C168 Outdoor Plug (Amazon 1 OCT 2020)
 - AL Above Lights 810lm
 - Anko HEGSM40 Fan (Kmart December 2020)
