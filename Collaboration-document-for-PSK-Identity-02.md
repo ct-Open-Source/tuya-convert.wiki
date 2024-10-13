@@ -364,6 +364,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Nedis Wi-Fi Smart Bulb WIFILW13WT (May 2021)
 - Nedis Wi-Fi Smart Extension Socket WIFIP311FWT (Dec 2021)
 - Nedis Wi-Fi Smoke Detector WIFIDS10WT (Dec 2021)
+- Nedis Wi-Fi Remote Control WIFIRC10CBK (Sep 2024)
 - Nexxt Home Smart Wi-FI LED NHB-W110 (June 9, 2023)
 - NOUS Smart WIFI Socket A1 "NOUS A1" (4 pack, Amazon.de, Feb 2022)
 - Novostella 20w Smart LED Floodlight
