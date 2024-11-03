@@ -402,6 +402,7 @@ Several attempts have been made to follow the steps above (see files 10 and 34 i
 - Teckin SR40 Wi-Fi Smart Wall Socket (Amazon Jan 2021)
 - Tellur TLL331031 (emag.ro, Jan 2021)
 - TopGreener TGWF15RM smart outlet with Energy Monitor  (4 pack, purchased Amazon Nov 2020)
+- TopGreener TGWF115PQM [4-Pack, Amazon Nov 2024]
 - Treatlife A19 8W 650lm RGBCCT Bulb
 - Treatlife Ceiling Fan & Light Dimmer Switch DS03
 - TreatLife Smart Dimmer Switch DS01C
