@@ -72,3 +72,4 @@ After that, applied config you can find [here](https://templates.blakadder.com/a
 # Teckin SP25 Smart Plug:
 * Flash succeeds with latest `tasmota-lite.bin` (http://ota.tasmota.com/tasmota/release/) as of Dec 5 2024 (Release timestamp: 20241015)
 * Wifi Configure succeeds as well, showing up as wifi client: tasmota-####X#-####
+* HTTP interface (http://device-ip) Loads. Power on/off toggle functions. Assuming rest functions.
