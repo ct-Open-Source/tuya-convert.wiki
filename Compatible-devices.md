@@ -69,6 +69,6 @@ Works, but:
 
 After that, applied config you can find [here](https://templates.blakadder.com/avidsen_127006.html) and the plug started to work. Updating to latest tasmota firmware also didn't cause any problems.
 
-#Teckin SP25 Smart Plug:
+# Teckin SP25 Smart Plug:
 * Flash succeeds with latest `tasmota-lite.bin` (http://ota.tasmota.com/tasmota/release/) as of Dec 5 2024 (Release timestamp: 20241015)
 * Wifi Configure succeeds as well, showing up as wifi client: tasmota-####X#-####
